@@ -14,6 +14,21 @@ Keep the patch ZIP intact. Supply your own original Japanese PKG and matching wo
 Both deliveries start from this original PKG, including when upgrading an older English build.
 Keep originals and back up saves before updating.
 
+## Windows converter startup error
+
+If Retro Trans logs installer exit **3221225781** (`0xC0000135`), Windows
+could not load a DLL required by its downloaded Vita3K converter. The older
+generic “check work.bin” message does not establish a license error.
+
+Install or repair the [official Microsoft Visual C++ x64 runtime](https://aka.ms/vc14/vc_redist.x64.exe),
+restart Retro Trans and retry the same original PKG, license and patch.
+[Vita3K documents this runtime requirement](https://vita3k.org/quickstart).
+The log does not name the missing DLL. If the runtime does not resolve it,
+start the official Vita3K download directly and capture the missing-DLL message.
+The 2026-11-26 tester log verified the patch download and all 19 component
+patches before both converter startup failures; no game-patch change is indicated
+by that report. A successful retry remains unconfirmed.
+
 ## Physical Vita — rePatch
 
 1. In Retro Trans's Vita tab, choose Hardware rePatch.

@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-26",
+  "reported_app_version": "0.5.23",
+  "platform": "Windows AMD64",
+  "game_build": "Vita 0.1.4",
+  "log_sha256": "6c53c0051e04055258f15e77c16659a9edfc250246202ab51f1463df320d196c",
+  "operations": [
+    {
+      "operation_id": "803411a73cd7",
+      "component_patches_verified": 19,
+      "exit_code": 3221225781,
+      "windows_status": "0xC0000135",
+      "helper_seconds": 0.211,
+      "workspace_removed": true
+    },
+    {
+      "operation_id": "3ff37ef81f51",
+      "component_patches_verified": 19,
+      "exit_code": 3221225781,
+      "windows_status": "0xC0000135",
+      "helper_seconds": 0.206,
+      "workspace_removed": true
+    }
+  ],
+  "classification": "Windows converter missing-DLL startup failure",
+  "exact_missing_dll_known": false,
+  "license_failure_established": false,
+  "game_patch_corruption_established": false,
+  "successful_retry_confirmed": false,
+  "recommended_action": "Install or repair official Microsoft Visual C++ v14 x64 runtime, restart Retro Trans and retry; if unresolved obtain the missing DLL name from official Vita3K startup",
+  "runtime_download": "https://aka.ms/vc14/vc_redist.x64.exe",
+  "references": [
+    "https://vita3k.org/quickstart",
+    "https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-erref/596a1078-e883-4972-9bbc-49e60bebca55"
+  ],
+  "local_diagnostic_correction": {
+    "worktree": "work/retro-trans-vita-loader-fix",
+    "branch": "codex/tengoku-vita-loader-error",
+    "based_on_tools_commit": "28be5b98f9f3ec33ae5bf61caa890607b8ae6ccc",
+    "tests_run": 94,
+    "tests_passed": 92,
+    "platform_skips": 2,
+    "published": false
+  },
+  "published_game_assets_changed": false,
+  "published_app_assets_changed": false
+}

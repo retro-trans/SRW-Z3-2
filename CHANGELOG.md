@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — Vita patcher startup report — 2026-11-26
+
+- Inspect the supplied Retro Trans 0.5.23 Windows log: both attempts verify the published Vita 0.1.4 profile, ZIP and all 19 component patches, then the official Vita3K converter exits with 3221225781 (`0xC0000135`, missing DLL) in about 0.21 seconds. The generic work.bin advice does not establish a license problem; the exact missing dependency and successful retry remain unconfirmed.
+- Document the official Microsoft x64 Visual C++ runtime remedy and capture sanitized report evidence. Prepare a local Retro Trans diagnostic-message correction in an isolated checkout, retaining existing process cleanup, other failures and license privacy. No published app/game asset changes or new release.
+
 ## Combined release addition — 2026-11-25
 
 - At the user's explicit request, add the unchanged validated PS3 0.5.51 RPCS3 build to the existing Vita/Vita3K 0.1.4 release. Supply the original-Japanese and public-0.5.44 xdelta routes, separate PS3 manifest/validation/checksums and installation guide. Preserve all published Vita bytes and distinguish the two platform versions.

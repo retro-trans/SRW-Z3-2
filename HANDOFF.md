@@ -1,5 +1,22 @@
 # Tengoku-hen handoff
 
+## First 0.5.54 hardware photo — 2026-11-29
+
+User asks what the diagnostic means. Photo shows ASI and
+`0.5.54 B007 H03 N0000 / O006CC0 S00130 F1C0000`.
+The actual .54 observer runs and renders on the console. Bank 7 uses the
+correct translated offset 0x6cc0 and 304-byte window; version 3, zero lines.
+It is byte-identical to the original Japanese empty bank (original offset
+0x4ff0). Fallback flag 1/cue zero is expected for this bank. This photo does
+not demonstrate the reported failure for voiced pilots or establish a fix.
+Next obtain a quote-box photo during Simon's or Banagher's opening attack
+line, before the enemy's response. Keep .54 and installed data unchanged.
+Do not ask again for audio hashes or infer a stale/original executable from
+this frame. Evidence: `work/ui/ps3_voice_diagnostic_hardware_2026-11-29.json`;
+photo under ignored `incoming/2026-11-29-ps3-voice-bank7/`.
+The sealed build-time proof/ready JSON remain immutable historical reports;
+this separate follow-up records limited hardware execution, not full gameplay.
+
 ## Prepared PS3 diagnostic — 0.5.54
 
 The user asked what comes next. Prepare the runtime diagnostic and exact

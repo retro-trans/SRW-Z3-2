@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "date": "2026-11-29",
+  "version": "0.5.54",
+  "source": "User-provided photograph of the physical-PS3 diagnostic",
+  "screenshot": "incoming/2026-11-29-ps3-voice-bank7/hardware-readout.png",
+  "screenshot_sha256": "c2d4edd7774264f9eec8008e25385d21cc31985733e3f3b293095cff673e5a1d",
+  "visible_unit_label": "ASI",
+  "readout": [
+    "0.5.54 B007 H03 N0000",
+    "O006CC0 S00130 F1C0000"
+  ],
+  "observed": {
+    "bank": 7,
+    "version_byte": 3,
+    "parsed_lines": 0,
+    "offset": 27840,
+    "window_bytes": 304,
+    "fallback_flag": 1,
+    "cue": 0
+  },
+  "verified_against_build": {
+    "bank": 7,
+    "offset": 27840,
+    "window_bytes": 304,
+    "lines": 0,
+    "original_japanese_lines": 0,
+    "bank_byte_identical_to_original": true,
+    "original_japanese_offset": 20464,
+    "translated_offset_matches_photo": true
+  },
+  "limited_hardware_execution_confirmed": true,
+  "diagnostic_readout_rendered": true,
+  "whole_executable_hash_measured_on_console": false,
+  "hardware_audio_capture_available": false,
+  "general_voice_failure_cause_confirmed": false,
+  "audio_recovery_confirmed": false,
+  "conclusion": "The observed bank is valid and intentionally empty in both Japanese and English builds. This frame does not demonstrate corruption or a missing translated line.",
+  "next_check": "Capture the same diagnostic during a named voiced pilot opening attack line, such as Simon or Banagher, before the enemy response. Keep using the verified 0.5.54 image and installed data.",
+  "game_or_sealed_release_files_modified": false
+}

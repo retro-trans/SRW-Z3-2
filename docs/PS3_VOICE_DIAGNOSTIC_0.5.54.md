@@ -1,10 +1,29 @@
 # PS3 battle quote and voice diagnostic 0.5.54
 
+## First hardware readout: 2026-11-29
+
+The user's photograph under the ASI label reads
+`0.5.54 B007 H03 N0000 / O006CC0 S00130 F1C0000`.
+It confirms the diagnostic executed and rendered on the console. Bank 7 has
+the correct translated offset/size and a valid version-3 header. Its zero
+line count is expected: the complete 304-byte bank is byte-identical to the
+original Japanese empty bank. The fallback flag and cue zero therefore do
+not establish broken voice data in this frame.
+
+A representative next capture is a named voiced pilot's opening attack
+quote (for example Simon or Banagher), before the enemy response. Keep the
+same .54 image and installed data. No further audio upload or cache reset is
+justified. This is limited hardware evidence, not general voice recovery or
+full-game validation; sealed build-time reports retain their original status.
+See `work/ui/ps3_voice_diagnostic_hardware_2026-11-29.json`.
+
+## Build purpose
+
 This diagnostic investigates the combined report: battle captions show only
 ellipses and pilot speech is absent, while music and effects work. Both installed
 voice-data files match the verified build. A controlled local execution shows
-that an invalid bank can produce the two symptoms together; the console's actual
-runtime state remains unknown. This build gathers evidence rather than claiming
+that an invalid bank can produce the two symptoms together; the runtime cause
+of the voiced-pilot report remains unknown. This build gathers evidence rather than claiming
 an audio repair.
 
 ## One tester run
@@ -74,7 +93,8 @@ existing private alphabet; it introduces no new glyphs, spacing or outlines.
 Native execution covers 379 read-observer cases, all eight side/actor bindings,
 unknown/null buffers, both ordinary/fallback caption paths, register/flag
 preservation and four converter-model cases. The focused 25-test CFW/trophy/
-native-text/ISO run passes. Physical-console execution remains pending.
+native-text/ISO run passes. The first photograph confirms limited diagnostic
+execution; representative evidence for the voiced-pilot failure remains pending.
 
 The complete original trophy package from 0.5.53 is retained. The only two
 logical disc files changed are EBOOT.BIN and EFFPS3.CPK's title-version member.
@@ -97,6 +117,7 @@ Both input images remained unchanged. The manifest, checksums and successful
 round-trip report accompany the patch. Source commit:
 `141a35a94729cd31b935e9a76f4631e4e5df7a47`.
 
-Final evidence: `work/ui/cfw_voice_diagnostic_verified_0.5.54.json` and
-`work/ui/local_release_0.5.54.json`. Preserve these sealed reports. Hardware
-execution remains pending; no new GitHub release has been created.
+Final build-time evidence: `work/ui/cfw_voice_diagnostic_verified_0.5.54.json`
+and `work/ui/local_release_0.5.54.json`. Preserve these sealed reports and their
+historical hardware status. The separate follow-up above records the first
+diagnostic photograph; no new GitHub release has been created.

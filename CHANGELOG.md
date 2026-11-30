@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased — Roger attack shout correction — 2026-11-30
+
+- Review the supplied `incoming/1130(1).mp4` against Roger's Moby Dick Anchor voice-bank entries. His final attack shout starts during Big O's punch and remains across the enemy camera cut until the soldier's destruction response. Roger's portrait, attack-slot binding and tester-confirmed voice agree; this clip does not establish a speaker-selection defect. Correct the misleading “Damn it!” to “Hyaah!” in stored string `300:1683`, covering its three line references. Preserve speaker selection, timing, cue/rule arrays and every other caption. Review 80/80 surrounding source entries, synchronize the English-only repository copy, and verify an isolated native-data rebuild against public PS3 0.5.51. Source correction only; no rebuilt or published release.
+
 ## Unreleased — Vita patcher startup report — 2026-11-26
 
 - Inspect the supplied Retro Trans 0.5.23 Windows log: both attempts verify the published Vita 0.1.4 profile, ZIP and all 19 component patches, then the official Vita3K converter exits with 3221225781 (`0xC0000135`, missing DLL) in about 0.21 seconds. The generic work.bin advice does not establish a license problem; the exact missing dependency and successful retry remain unconfirmed.

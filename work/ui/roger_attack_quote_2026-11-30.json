@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "date": "2026-11-30",
+  "reported_version": "latest public; exact platform/version not separately confirmed",
+  "local_public_baseline": "PS3 0.5.51",
+  "clip": {
+    "path": "incoming/1130(1).mp4",
+    "bytes": 11339450,
+    "sha256": "b9fabf84ea807592a2ea93e3eccc3cc82d32d69a9d00c69d70f2b7b2981bca02",
+    "duration_seconds": 9.612993,
+    "visual_sampling": "2 frames/second; timestamps approximate",
+    "audio_identity": "Tester confirms Roger voice; no independent audio transcription claimed"
+  },
+  "observations": [
+    {
+      "approx_seconds": [
+        0,
+        1
+      ],
+      "speaker": "Roger",
+      "caption": "Moby Dick Anchor, launch!"
+    },
+    {
+      "approx_seconds": [
+        1.5,
+        3
+      ],
+      "speaker": "Roger",
+      "caption": "Not my style, but force it is!"
+    },
+    {
+      "approx_seconds": [
+        3.5,
+        6.5
+      ],
+      "speaker": "Roger",
+      "caption": "Damn it!",
+      "camera": "Starts during Big O punch, persists during defender impact/camera cut"
+    },
+    {
+      "approx_seconds": [
+        7,
+        9
+      ],
+      "speaker": "Sider. Soldier",
+      "caption": "Fall back...! It's too late!",
+      "context": "Defender destruction response"
+    }
+  ],
+  "conclusion": "Misleading attack-exertion translation. This clip does not establish speaker misbinding or a new timing defect. Preserve speaker, playback cue and native caption lifetime.",
+  "correction": {
+    "id": "300:1683",
+    "source_sha256": "00850a6bef2d43dc3b09b4f81f8782e87f8d34bb689bb6aa79423e71f805653b",
+    "old_en": "「Damn it!」",
+    "new_en": "「Hyaah!」",
+    "block": 300,
+    "line_indices": [
+      116,
+      120,
+      124
+    ],
+    "cue": [
+      11755482,
+      5
+    ],
+    "slot": 37,
+    "slot_label": "weapon slot 2",
+    "rules": [
+      387,
+      388,
+      389
+    ],
+    "condition": 0,
+    "source_review": {
+      "rows_examined": 80,
+      "rows_in_slice": 80,
+      "first": "300:0",
+      "last": "300:3315",
+      "decision": "Attack exertion cry; frustration is not supported in this context"
+    },
+    "active_and_repository_copy_equal": true,
+    "only_repository_edit": "en field for 300:1683"
+  },
+  "validation": {
+    "voice_check": "48143/48143 stored strings; no errors; existing long-segment/review notices retained",
+    "native_rebuild": "in memory only, with public PS3 0.5.51 font mapping/data/executable",
+    "independent_readback_errors": [],
+    "blocks": 368,
+    "line_references": 78302,
+    "changed_references": [
+      [
+        300,
+        116
+      ],
+      [
+        300,
+        120
+      ],
+      [
+        300,
+        124
+      ]
+    ],
+    "all_slots_rules_cues_headers_unchanged": true,
+    "all_other_captions_unchanged": true,
+    "old_bytes": 4946624,
+    "new_bytes": 4946624,
+    "replacement_encoded_bytes": 16,
+    "baseline_srvc_sha256": "bf6c6947a393a2ef140bf33a263df05ff6bc626e3ce0033dda574ad93893c48d",
+    "in_memory_corrected_srvc_sha256": "516f87b94857be0e3a94689633b54a89ce1d3efbab8d113d5fea0d7e2e6897d0",
+    "baseline_executable_sha256": "fe5279157bbebcc23d3e9676488ed05ef9c5a6ec62cdede0fbb6a2a035b2dae9",
+    "in_memory_corrected_executable_sha256": "fe5279157bbebcc23d3e9676488ed05ef9c5a6ec62cdede0fbb6a2a035b2dae9"
+  },
+  "delivery": {
+    "status": "Unreleased source correction",
+    "release_assets_modified": false,
+    "new_build_or_iso_created": false,
+    "github_release_created_or_published": false,
+    "full_gameplay_retest": false
+  },
+  "separate_cfw_all_ellipsis_case": "This report does not resolve the separate 0.5.54 hardware investigation."
+}

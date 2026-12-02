@@ -12,6 +12,10 @@ def checked():
  if image['version']!=VERSION or image['files_verified_each_tree']!=82:raise ValueError('Complete ISO checks missing')
  if proof['fresh_source_widget_comparisons']!=4803 or proof['native_lookup_cases']!=36 or proof['packaged_dialogue_records_verified']!=11:raise ValueError('Incomplete screenshot verification')
  if len(proof['screenshots'])!=6 or not proof['full_font_archive_unchanged']or not proof['preview']:raise ValueError('Evidence missing')
+ cache=json.loads((ROOT/'work/ui/review56_cache_files.json').read_text('utf8'))
+ if len(cache['files'])!=5 or not any(r['installed_relative_path'].endswith('/DATA0150.DAT')for r in cache['files']):raise ValueError('Stage cache retest mapping missing')
+ for row in cache['files']:
+  if row['sha256']!=proof['outputs'][row['archive']]:raise ValueError('Cache guide target hash differs')
  path=ROOT/f'work/output/scratch/screenshot-{VERSION}-tests.log';raw=path.read_bytes();text=raw.decode('utf-16'if raw[:2]in(b'\xff\xfe',b'\xfe\xff')else'utf-8-sig')
  match=re.search(r'Ran (\d+) tests[^\r\n]*\r?\n\s*OK',text)
  if not match or int(match[1])<72:raise ValueError('72 focused passing tests required')
@@ -36,7 +40,7 @@ def seal():
   if(p['target_sha256'],p['target_bytes'])!=(image['sha256'],image['bytes']):raise ValueError('Wrong patch output')
  return dict(schema=1,version=VERSION,publication='pending_explicit_user_consent',github_release_created=False,runtime_verified=False,
   source_commit=manifest['source_commit'],iso=image,manifest=manifest,validation=json.loads((FOLDER/'artifacts/VALIDATION.json').read_text('utf8')),
-  focused_tests=tests,final_readback_sha256=sha256_file(B.PROOF),release_tool_version='0.5.4',
+  focused_tests=tests,final_readback_sha256=sha256_file(B.PROOF),release_tool_version='0.5.4',cache_map_sha256=sha256_file(ROOT/'work/ui/review56_cache_files.json'),
   install_guide='docs/SCREENSHOT_FIXES_0.5.56.md',assets=[dict(name=p.name,bytes=p.stat().st_size,sha256=sha256_file(p))for p in sorted((FOLDER/'artifacts').iterdir())])
 
 def main():

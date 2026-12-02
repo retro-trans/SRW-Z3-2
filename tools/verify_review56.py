@@ -23,7 +23,9 @@ def verify():
   if row['raw']!=want['raw']or state[4:]!=other[4:]:raise ValueError('Fresh widget differs at '+hex(at))
  for at in (0x8f144,0x8f1e4,0xa4e24,0xa4ee4):
   if actual[at][0]['text']!='Left:':raise ValueError('Inherited NT-D/AM counter fix missing')
- if actual[0x8f344][0]['text']!='In:'or actual[0x8f364][1][19]!=21:raise ValueError('Solar counter fix missing')
+ for at in (0x8f184,0x8f224,0xa4e64,0xa4f24,0x8f364):
+  if actual[at][1][19]!=20 or abs(640+struct.unpack_from('>f',actual[at][1],4)[0]*640-691.5)>.001:raise ValueError('Countdown suffix exceeds narrow panel')
+ if actual[0x8f344][0]['text']!='In:':raise ValueError('Solar counter fix missing')
  elf=(B.OUTPUT/'EBOOT.BIN').read_bytes();rd=H._reader(elf,H._headers(elf)[2]);hook=b['executable']['ui_hook'];runner=H._Runner(elf,int(hook['stub_va'],16),hook['stub_bytes'])
  for c in report['hook']['cases']:
   p,_=runner.run(bytes.fromhex(c['key_hex'])+b'\0');en=bytes.fromhex(c['encoded_hex'])
@@ -41,7 +43,7 @@ def verify():
     for line in r['after'].split('\n'):
      if line.count('《')!=line.count('》'):raise ValueError('Packaged link split')
  bounds=T.layout()['bounds']
- if bounds['number_left']-bounds['prefix_right']<8 or bounds['suffix_left']-bounds['number_right_conservative']<8 or bounds['suffix_right']>bounds['panel_right']-4:raise ValueError('Microwave interval collision')
+ if bounds['number_left']-bounds['prefix_right']<8 or bounds['suffix_left']-bounds['number_right_conservative']<8 or bounds['suffix_right']>bounds['panel_right']-8:raise ValueError('Countdown interval collision')
  if bounds['funds_left']-bounds['faction_right']<8:raise ValueError('Faction header collision')
  report.update(fresh_source_widget_comparisons=len(actual),native_lookup_cases=len(report['hook']['cases']),gold_cases=gold,
   all_four_inherited_countdowns_rechecked=True,full_font_archive_unchanged=b['outputs']['TPACKPS3.CPK']==parent['outputs']['TPACKPS3.CPK'],
@@ -64,10 +66,10 @@ def preview(b):
   return x
  d.text((24,55),'NT-D / AM — inherited fix, all four copies',font=label,fill='white')
  for y,num in ((95,'5'),(145,'99')):
-  d.rectangle((480,y-4,795,y+34),outline='#ff8ade');draw('Left:',550,y,25,'#ff976e');draw(num,627.5,y,28,'#ffff00');draw('turns',697,y,22,'#ff976e')
+  d.rectangle((525,y-4,751.5,y+34),outline='#ff8ade');draw('Left:',550,y,25,'#ff976e');draw(num,627.5,y,28,'#ffff00');draw('turns',691.5,y,20,'#ff976e')
  d.text((24,205),'Microwave arrival — digit and unavailable states',font=label,fill='white')
  for y,num in ((245,'3'),(295,'-')):
-  d.rectangle((525,y-6,751.5,y+34),outline='#bcb8ff');draw('In:',550,y,23,'#f29cf7');draw(num,627.5,y,28,'white');draw('turns',692,y,21,'#f29cf7')
+  d.rectangle((525,y-6,751.5,y+34),outline='#bcb8ff');draw('In:',550,y,23,'#f29cf7');draw(num,627.5,y,28,'white');draw('turns',691.5,y,20,'#f29cf7')
  d.text((24,355),'Get Result header / Gold formatter',font=label,fill='white')
  d.rectangle((100,391,1200,440),fill='#7a8d8b');draw('A',124,400,28,'black');draw(T.FACTION_DISPLAY,155.5,400,32,'black');draw('Funds',495.5,400,28,'#fff478');draw('15000',650,400,28,'white');draw('Z-Chips',770,400,28,'#fff478');draw('10',940,400,28,'white')
  draw('Gold 30000',495,465,28,'white')

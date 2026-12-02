@@ -1,4 +1,4 @@
-"""Refresh same-size executable/stage files in the current private candidate ISO."""
+"""Refresh same-size executable, layout or stage files in a private candidate ISO."""
 import argparse,json
 from tools.common import ROOT,sha256,sha256_file
 from tools.isoread import ISO9660,SECTOR
@@ -17,9 +17,9 @@ def main():
         for folder,report in zip((old,new),reports):
             if sha256_file(folder/name)!=report['outputs'][name]:raise ValueError('Candidate file changed: '+name)
         if reports[0]['outputs'][name]!=reports[1]['outputs'][name]:changed.append(name)
-    if set(changed)-{'EBOOT.BIN','STGZ3OF2.SDAT'}:raise ValueError('Change exceeds executable/stage refresh scope')
+    if set(changed)-{'EBOOT.BIN','STGZ3OF2.SDAT','AIDDATAPACK.CPK'}:raise ValueError('Change exceeds executable/layout/stage refresh scope')
     if 'STGZ3OF2.SDAT'in changed and sha256_file(old/'STGZ3OF2.cpk')!=sha256_file(new/'STGZ3OF2.cpk'):raise ValueError('Decoded stage content changed; rebuild the complete ISO instead')
-    paths={'EBOOT.BIN':'/PS3_GAME/USRDIR/EBOOT.BIN','STGZ3OF2.SDAT':'/PS3_GAME/USRDIR/DATA/STAGE/STGZ3OF2.SDAT'}
+    paths={'EBOOT.BIN':'/PS3_GAME/USRDIR/EBOOT.BIN','STGZ3OF2.SDAT':'/PS3_GAME/USRDIR/DATA/STAGE/STGZ3OF2.SDAT','AIDDATAPACK.CPK':'/PS3_GAME/USRDIR/DATA/AIDDATA/AIDDATAPACK.CPK'}
     updates=[]
     for name in changed:
         before=(old/name).read_bytes();after=(new/name).read_bytes()
@@ -36,7 +36,7 @@ def main():
     print('Unchanged candidate files:',len(reports[0]['outputs'])-len(changed),'; decoded stage content identical.')
     if not a.apply:print('DRY RUN: no image changed.');return
     for name,before,after,entry in updates:
-        rollback=ROOT/'work/output/scratch'/(name+'-'+VERSION+'-before-name-field.bin')
+        rollback=ROOT/'work/output/scratch'/(name+'-'+VERSION+'-before-'+sha256(before)[:12]+'.bin')
         if rollback.exists():raise ValueError('Rollback copy already exists')
         rollback.write_bytes(before)
     with image.open('r+b')as stream:

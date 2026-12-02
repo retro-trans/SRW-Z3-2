@@ -926,7 +926,7 @@
     "outside_target_blocks_preserved": true
   },
   "ui": {
-    "widgets": 3,
+    "widgets": 7,
     "appended_pool_bytes": 20,
     "original_pool_preserved": true,
     "positioned_elements": 0,
@@ -943,7 +943,7 @@
         "en": "In:",
         "source_sha256": "75a091bd34b393ee1a349ee357f9ebec59e78a0dc4ade9cd0e1d93236e6490eb",
         "source_widget_sha256": "a88debf84702b62ab477045a53abee6df82beffb8ce7866adea8f76dfea892d2",
-        "notes": "Preserve live microwave countdown and native row pitch; isolate prefix, number and suffix.",
+        "notes": "Preserve the live turn counter and native row pitch; isolate prefix, number and suffix within the narrow panel.",
         "x": -0.140625
       },
       {
@@ -951,16 +951,52 @@
         "en": "turns",
         "source_sha256": "c17c517e3f48fa7b5c14adca026c789b920010fab8ecafe73579e33cee5c3654",
         "source_widget_sha256": "31eced041b6c42e0ac6aed1346900d2846955730131a5ab1b28c0f1922ef423f",
-        "notes": "Preserve live microwave countdown and native row pitch; isolate prefix, number and suffix.",
-        "x": 0.08125,
-        "font_quad": 21
+        "notes": "Preserve the live turn counter and native row pitch; isolate prefix, number and suffix within the narrow panel.",
+        "x": 0.08046875,
+        "font_quad": 20
       },
       {
         "widget_offset": 586628,
         "en": "",
         "source_sha256": "c470b1ed305121e124a812f20cb487340b7af77926b9985c0ee4700abea21b62",
         "source_widget_sha256": "58314ddbeae2556a1f78cd4ceaa4e2861c51b5157e3412998a025ed7fd48b4b9",
-        "notes": "Preserve live microwave countdown and native row pitch; isolate prefix, number and suffix."
+        "notes": "Preserve the live turn counter and native row pitch; isolate prefix, number and suffix within the narrow panel."
+      },
+      {
+        "widget_offset": 586116,
+        "en": "turns",
+        "source_sha256": "c17c517e3f48fa7b5c14adca026c789b920010fab8ecafe73579e33cee5c3654",
+        "source_widget_sha256": "944c25fa69965484f4af6d52d002080a7d66603cdfedcc2ac7b848cccf8bf83c",
+        "notes": "Preserve the live turn counter and native row pitch; isolate prefix, number and suffix within the narrow panel.",
+        "x": 0.08046875,
+        "font_quad": 20
+      },
+      {
+        "widget_offset": 586276,
+        "en": "turns",
+        "source_sha256": "c17c517e3f48fa7b5c14adca026c789b920010fab8ecafe73579e33cee5c3654",
+        "source_widget_sha256": "ce789e6c3bd68d665fd1c323603c3e3b4734abda32357af6344f7c4021ebb11f",
+        "notes": "Preserve the live turn counter and native row pitch; isolate prefix, number and suffix within the narrow panel.",
+        "x": 0.08046875,
+        "font_quad": 20
+      },
+      {
+        "widget_offset": 675428,
+        "en": "turns",
+        "source_sha256": "c17c517e3f48fa7b5c14adca026c789b920010fab8ecafe73579e33cee5c3654",
+        "source_widget_sha256": "039ce10a1ee396382515ea3886e6aa836ae09e233422a1cd6576411b3a0d85a3",
+        "notes": "Preserve the live turn counter and native row pitch; isolate prefix, number and suffix within the narrow panel.",
+        "x": 0.08046875,
+        "font_quad": 20
+      },
+      {
+        "widget_offset": 675620,
+        "en": "turns",
+        "source_sha256": "c17c517e3f48fa7b5c14adca026c789b920010fab8ecafe73579e33cee5c3654",
+        "source_widget_sha256": "34eea10c457aeebb4f8b84597dff9d2c63da971cc8c0cc54118f49b1778262fb",
+        "notes": "Preserve the live turn counter and native row pitch; isolate prefix, number and suffix within the narrow panel.",
+        "x": 0.08046875,
+        "font_quad": 20
       }
     ],
     "source_member_sha256": "2432b3425ef264a10a311a6707f7963acd1cbe802868b07b702a51d9c62e8ad0",
@@ -969,8 +1005,8 @@
       "prefix_right": 581.625,
       "number_left": 627.5,
       "number_right_conservative": 683.5,
-      "suffix_left": 692,
-      "suffix_right": 746.46875,
+      "suffix_left": 691.5,
+      "suffix_right": 743.375,
       "panel_right": 751.5,
       "faction_left": 155.5,
       "faction_right": 472.5,
@@ -1254,7 +1290,7 @@
   ],
   "fonts_and_advances_unchanged": true,
   "runtime_verified": false,
-  "build_sha256": "4877879c6723e834db08f4053b71b59b508faaf2504871cf7383618a9dc8dd00",
+  "build_sha256": "f74c04997e79584c2d412da5185d3780513b89efd7848ee5b69c4fb37d4656a9",
   "archive_isolation": {
     "AIDDATAPACK.CPK": {
       "members": 54,
@@ -1263,7 +1299,7 @@
       "replaced_compressed": 0,
       "output_bytes": 28816048,
       "source_sha256": "501031ab0c5c69bcdcaae07778d46b34b709ce84f34137e7a49f5d9cad0b1684",
-      "output_sha256": "35a4bd035fa57b246f8d62b46b18bbb9c8de6cc73ff6ae73c3317e4e7082d632",
+      "output_sha256": "38db91d59c48f3b2f275de8a096037cbe79160d4cfd0dc57a066cad46ec242c9",
       "byte_identical": false,
       "independent_itoc_check": true
     },
@@ -1299,7 +1335,7 @@
     "MTZKN_RT.CPK": "4d48b75c6ba832ffe0172a599934912c8563f570c6f1d02908cedf16e5130f6d",
     "STGZ3OF2.SDAT": "279db88ba19f0574c08efaa8de7517e95e24807df2e2fde21c33900289d839c3",
     "SRVC.BIN": "516f87b94857be0e3a94689633b54a89ce1d3efbab8d113d5fea0d7e2e6897d0",
-    "AIDDATAPACK.CPK": "35a4bd035fa57b246f8d62b46b18bbb9c8de6cc73ff6ae73c3317e4e7082d632",
+    "AIDDATAPACK.CPK": "38db91d59c48f3b2f275de8a096037cbe79160d4cfd0dc57a066cad46ec242c9",
     "CMN.CPK": "d015a601807de74c31dbfe588e5b16f41c2e2b01fb4eef4b1851c880c95b3468",
     "EFFPS3.CPK": "5db5ade83ec0a5cc84a58948159d2a9aa722344a23190899a42167377f9b5274",
     "MTV_ALL_KEYWORD_DEF.CPK": "a9ebe0bbb7a1bc235c1ddee873fe80a91890a563423190be7c15f573a78c800d",
@@ -1355,7 +1391,7 @@
   "packaged_dialogue_records_verified": 11,
   "preview": {
     "path": "work\\ui\\0.5.56\\six-issues-native-preview.png",
-    "sha256": "8a15353bfc937317a9ca0f0594a43beca3027d09b73df1eff0ea406b37e57a7e",
+    "sha256": "b7df4549cb902eda56a363b82ba7d32475e196c89c5673629d89ecd66352cc5b",
     "not_live_gameplay": true
   },
   "screenshots": [

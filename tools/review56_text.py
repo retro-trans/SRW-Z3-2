@@ -46,16 +46,18 @@ def runtime_plan(mapping):
 
 def layout():
  source=B.source();widgets={at:r for r in U.fssa_strings(source)for at in r['widget_offsets']};edits=[]
- for at,en,x in ((0x8f344,'In:',550),(0x8f364,'turns',692),(0x8f384,'',None)):
+ targets=[(0x8f344,'In:',550),(0x8f364,'turns',691.5),(0x8f384,'',None)]
+ targets += [(at,'turns',691.5)for at in(0x8f184,0x8f224,0xa4e64,0xa4f24)]
+ for at,en,x in targets:
   row=widgets[at];e=dict(widget_offset=at,en=en,source_sha256=sha256(row['raw']),source_widget_sha256=sha256(source[at:at+32]),
-   notes='Preserve live microwave countdown and native row pitch; isolate prefix, number and suffix.')
+   notes='Preserve the live turn counter and native row pitch; isolate prefix, number and suffix within the narrow panel.')
   if x is not None:e['x']=(x-640)/640
-  if at==0x8f364:e['font_quad']=21
+  if en=='turns':e['font_quad']=20
   edits.append(e)
  if widgets[0x8f344]['text']!='到達まで' or widgets[0x8f364]['text']!='ターン':raise ValueError('Microwave source changed')
  return dict(schema=1,version=VERSION,edits=edits,source_member_sha256=sha256(source),
   bounds=dict(prefix_left=550,prefix_right=550+width('In:',23),number_left=627.5,number_right_conservative=683.5,
-   suffix_left=692,suffix_right=692+width('turns',21),panel_right=751.5,
+   suffix_left=691.5,suffix_right=691.5+width('turns',20),panel_right=751.5,
    faction_left=155.5,faction_right=155.5+width(FACTION_DISPLAY,32),funds_left=495.5),runtime_verified=False)
 
 def gold_cases(elf,mapping):

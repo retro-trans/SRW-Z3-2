@@ -108,7 +108,7 @@ def plan():
   report=dict(version=VERSION,parent_version='0.5.55',hook=hook,dialogue=dialogue,ui=ui,layout=T.layout(),
    consumable_lines=T.part_lines(),fonts_and_advances_unchanged=True,runtime_verified=False))
 
-def build(p):
+def build(p,stage_from=None):
  if OUTPUT.exists():raise ValueError('Preserve existing candidate')
  OUTPUT.mkdir(parents=True);b=copy.deepcopy(p['parent'])
  for name in b['outputs']:
@@ -119,7 +119,12 @@ def build(p):
   with CPK(BASE/name)as arc:compressed={r['id']for r in arc.files if r['id']in replacements and r['size']!=r['extract']}
   cpk_build(BASE/name,OUTPUT/name,replacements,compress=compressed);audits[name]=compare(BASE/name,OUTPUT/name,replacements)
  npdata=json.loads((ROOT/'config/tengoku.json').read_text('utf8'))['offline_sdat_tool'];cpk=OUTPUT/'STGZ3OF2.cpk';sdat=OUTPUT/'STGZ3OF2.SDAT';back=OUTPUT/'stage-roundtrip.cpk'
- subprocess.run([npdata,'-e',str(cpk),str(sdat)]+DB.NPDATA_ENCRYPT,check=True,capture_output=True)
+ if stage_from is None:
+  subprocess.run([npdata,'-e',str(cpk),str(sdat)]+DB.NPDATA_ENCRYPT,check=True,capture_output=True)
+ else:
+  prior=json.loads((stage_from/'build.json').read_text('utf8'))
+  if prior['version']!=VERSION or sha256_file(stage_from/'STGZ3OF2.cpk')!=sha256_file(cpk)or sha256_file(stage_from/'STGZ3OF2.SDAT')!=prior['outputs']['STGZ3OF2.SDAT']:raise ValueError('Refined candidate stage reuse differs')
+  shutil.copyfile(stage_from/'STGZ3OF2.SDAT',sdat)
  subprocess.run([npdata,'-d',str(sdat),str(back),'0'],check=True,capture_output=True)
  if sha256_file(cpk)!=sha256_file(back):raise ValueError('SDAT roundtrip differs')
  back.unlink();b.update(version=VERSION,title_screen=p['title_info'],review56=p['report'],runtime_verified=False,layout_verified=False)

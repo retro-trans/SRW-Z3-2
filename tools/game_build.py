@@ -27,7 +27,7 @@ from tools.library_text import GLOSSARY, load_library, load_translations, check
 from tools.source_text import library_fields
 from tools.dialogue import stage_members as dlg_stage_members
 
-VERSION = '0.5.58'
+VERSION = '0.5.59'
 LIBRARY = {kind: lc.MTDATA + 'MTZKN_%s.CPK' % code for kind, (code, _) in lc.KINDS.items()}
 
 
@@ -63,6 +63,8 @@ def plan(settings):
     voice_rows = voice_build.translations()
     voice_texts = voice_build.expanded(voice_rows, resolver)
     tokens |= voice_build.characters(voice_texts.values())
+    from tools import scenario_chart, battle_caption
+    tokens |= scenario_chart.characters()
     # Mission conditions (docs/UI_MISSION.md): expanded English; wrapped once widths are known.
     from tools import mission_text
     tokens |= mission_text.characters(lb.expand(e['en'], resolver)
@@ -239,6 +241,7 @@ def plan(settings):
     hook_entries=list({e['key']:e for e in hook_entries+review57_layout.hook_entries(elf,mapping)}.values())
     from tools import review58_text
     hook_entries=list({e['key']:e for e in hook_entries+review58_text.hook_entries(elf,mapping)}.values())
+    hook_entries=list({e['key']:e for e in hook_entries+battle_caption.hook_entries(elf,mapping)+scenario_chart.hook_entries(elf,mapping)}.values())
     from tools import ui_description_layout
     grouped_ui, translated_ui = ui_catalog.checked()
     expanded_report['description_layout'] = ui_description_layout.report(grouped_ui,translated_ui,resolver)
@@ -309,7 +312,7 @@ def plan(settings):
         voice_edits = voice_build.edits(voice_source, srvc.read_table(executable, len(voice_source)),
                                         voice_rows, voice_texts)
         voice, executable, voice_report = build_voice(voice_source, executable, voice_edits,
-                                                      lambda t: voice_build.encode(t, mapping))
+                                                      lambda t: battle_caption.encode(t, mapping))
         voice_report['voice_strings'] = len(voice_rows)
         exec_report['output_sha256'] = sha256(executable)   # VWF patch + hook + rewritten SRVC block table
     from tools import backlog_storage
@@ -324,6 +327,8 @@ def plan(settings):
     from tools import review51_build
     executable,dlc_menu_report=review51_build.executable(executable,dict(mapping=mapping,executable=exec_report))
     for key in ('entries','used_bytes','ext_size','headroom_bytes'):exec_report['ui_hook']['table'][key]=dlc_menu_report[key]
+    executable, chart_font_report = scenario_chart.native_patch(executable)
+    exec_report['scenario_chart_font'] = chart_font_report
     exec_report['output_sha256'] = sha256(executable)
     # Texture art (docs/TEXTURES.md): title cards and map badges, never the font pages.
     from tools import texture_art
@@ -340,6 +345,9 @@ def plan(settings):
     from tools import keyword_popup
     extra_art.append(('MTV_ALL_KEYWORD_DEF.CPK', keyword_popup.DISC,
                       keyword_popup.plan(settings,mapping),keyword_popup,True))
+    from tools import scenario_chart_source
+    chart_plan=scenario_chart.plan(settings,mapping,{t:w for t,(g,w)in drawn.items()})
+    extra_art.append(('KDATAPS3.CPK',scenario_chart_source.ARCHIVE,chart_plan,scenario_chart,False))
     from tools import trophy_text
     trophy,trophy_report=trophy_text.build()
     summary = {'schema': 3, 'version': VERSION, 'title_id': 'BLJS10299', 'encoding': 'vwf',

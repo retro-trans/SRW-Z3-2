@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.59 — 2026-12-02 (complete Scenario Chart and safe battle captions; prepared locally)
+
+- Translate all 220 Scenario Chart entries across Jigoku-hen and Tengoku-hen, including 206 recaps and all 14 route choices. Independently review three source-bound batches and preserve every stage/branch binding, title and semantic paragraph. Add researched glossary terms and translate the native prologue prefixes.
+- Grow both chart tables freely with bounded extraction, explicit terminators and rebuilt record links. Adjust only the summary call's glyph size and line pitch so complete English fits the measured panel. Preserve ordinary glyph shapes, advances and the font archive.
+- Reproduce Riddhe's exact `traito` cutoff in the native constructor. Prevent its 134-byte caption field from overflowing by resolving short keys to complete relocated captions; cover all 370 oversized source strings (339 distinct texts), preserving voice cues, selection rules and adjacent state. Carry sealed 0.5.58 fixes.
+- Native harness checks cover all 257 chart stage variants, 220 full body draws, 339 caption payloads and four caption channels. Independent packaged readback, ISO checks and official Retro Trans validation are recorded in the release evidence. Live RPCS3 confirmation and GitHub publication remain pending.
+
 ## 0.5.58 — 2026-12-02 (scene heading and canonical names; prepared locally)
 
 - Check Clouseau's killing-intent line against 80/80 surrounding Japanese rows; its meaning and descriptive fragments are accurate, so retain the English. Review 80/80 rows around the Merida Island heading and split it into two portrait-safe centered lines, preserving Mithril, the full Western Pacific Fleet name, HQ and Office. Execute the shipped centering helper at 28px and 32px without changing ordinary glyphs.

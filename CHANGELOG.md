@@ -6,6 +6,7 @@
 - Match the mini pilot cards' SKL/DEF/EVD/HIT captions to the existing one-cell CQB/RNG alphabet. Fit mini mech cards with Arm./Mob./Hit, an Upgrades heading, and MV movement captions in small caps and both footer templates. Fit the complete Mech/Wpn Upg command at a 25px quad. Preserve the already compact larger training cards.
 - Bind ten text widgets and one numeric element to their source fingerprints. Update four exact runtime card-text lookups to the same compact captions. Carry every sealed 0.5.56 correction; preserve fonts, advances, story, stage, voice data and RPW bytes. Inspect the actual-font constructed preview; live RPCS3 confirmation remains pending.
 - Pass all 4,803 fresh-source widget comparisons, 40 native lookup executions, twelve native counter cases and eight inherited Gold formatter cases. The focused regression suite reports 51 passed and one optional check skipped. Complete ISO and official Retro Trans delivery verification is tracked in the sealed local release metadata; GitHub publication requires separate consent.
+- Verify all 82 files through both ISO directory trees. The 5,289,738,240-byte target has SHA-256 `9b66525ed2c7190bc980540e19cd2f8f35fcd7b493ed81601d07e91f30e768c2`. Official Retro Trans 0.5.4 round trips from the original Japanese ISO, public 0.5.44 and public 0.5.51 reproduce that exact image and preserve all inputs. Seal the six delivery files, including the 21,054,130-byte update from 0.5.51; no GitHub release or draft is created.
 
 ## 0.5.56 — 2026-12-02 (six screenshot corrections; prepared locally)
 

@@ -43,3 +43,16 @@ trophies and DLC. This preparation does not alter the local RPCS3 installation.
 Retest Sub Order's counters; both pilots' compact stat cards; both mech cards;
 the complete upgrade command; movement caps and single/double footer variants.
 The screenshot's single-letter E in the mini EN bar is native shorthand.
+
+Both ISO directory trees pass all 82 file checks. The complete image is
+5,289,738,240 bytes, SHA-256
+`9b66525ed2c7190bc980540e19cd2f8f35fcd7b493ed81601d07e91f30e768c2`.
+The focused suite ran 52 checks: 51 passed and one optional check skipped.
+
+Official Retro Trans 0.5.4 passed all three full-image round trips and confirmed
+every source/target input remained unchanged. The sealed artifact folder is
+`work/output/releases/0.5.57/artifacts`. Patch sizes are 204,215,197 bytes from
+the Japanese original, 21,414,084 bytes from 0.5.44 and 21,054,130 bytes from
+0.5.51. It includes BUILD-MANIFEST.json, VALIDATION.json and SHA256SUMS.txt.
+The code source commit is `f0a09d69ce7a9e10947ea6d6de18e42b9fa63953`.
+Publication still requires the user's explicit consent for 0.5.57.

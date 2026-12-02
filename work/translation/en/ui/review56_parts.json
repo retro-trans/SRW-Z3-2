@@ -1,0 +1,1674 @@
+{
+  "schema": 1,
+  "version": "0.5.56",
+  "review_date": "2026-12-02",
+  "scope": "Native source-line aliases for consumable Power Part records 48-58, description columns 3-8.",
+  "rpw_source_sha256": "fd95a2df8ead3b3ed52c984407260b7ad2b2d9e9d0ef7f1ee2d43c39723651bf",
+  "review": {
+    "records_examined": 11,
+    "records_in_scope": 11,
+    "description_cells_examined": 66,
+    "description_cells_in_scope": 66,
+    "native_line_occurrences_examined": 155,
+    "unique_source_lines_examined": 34,
+    "unique_source_lines_in_scope": 34,
+    "translation_only": true,
+    "runtime_verified": false
+  },
+  "notes": [
+    "Source Japanese is represented by exact hashes and record/column/line bindings, not copied into the translation artifact.",
+    "Preserve existing full-description translations; these aliases cover consumers that split native source lines before lookup.",
+    "Record 52 columns 4 and 7 split grammatical meaning across native lines. Their English fragments were translated together from the source, not zipped to unrelated paragraph wrapping.",
+    "Usable once per map means reusable on a later map, not permanently consumed.",
+    "DLC only describes the DLC-specific part variant. Do not attach it to base columns 3-5.",
+    "Micro ZONE uses all regain to explicitly preserve team-wide recovery, avoiding ambiguity between HP/EN restoration and permanent stat increases. Slash separates the two recovered resources."
+  ],
+  "uncertainties": [
+    "Native footer placement and alignment have not been verified in a live game. Every alias fits the conservative 540px description-panel budget at ordinary glyph quad 28.",
+    "The proposed aliases preserve all consumable meanings; they do not claim full semantic review of all 79 part records."
+  ],
+  "strings": {
+    "14184234359343419eb2": {
+      "source_sha256": "2d619202e1e98ebcf831d12b1661a3a30cc42413e6ed5bff54e48280ff42fba2",
+      "source_utf8_sha256": "14184234359343419eb2b91fea689f2df33f9ee6e212ad37ba59f47dd46f1679",
+      "occurrences": [
+        {
+          "id": "boost-p:48:3",
+          "record": 48,
+          "column": 3,
+          "line_index": 0,
+          "cell_source_sha256": "e08ad2a0341f4fbdbd0f2bab3198c99ebb7989da8bc0b3194d3f8d5952d86716"
+        },
+        {
+          "id": "boost-p:48:5",
+          "record": 48,
+          "column": 5,
+          "line_index": 0,
+          "cell_source_sha256": "e08ad2a0341f4fbdbd0f2bab3198c99ebb7989da8bc0b3194d3f8d5952d86716"
+        },
+        {
+          "id": "boost-p:48:6",
+          "record": 48,
+          "column": 6,
+          "line_index": 0,
+          "cell_source_sha256": "c83f8bea424f459d56e5dcf755e6393c593260224bc157b4dde31d91e651eaed"
+        },
+        {
+          "id": "boost-p:48:8",
+          "record": 48,
+          "column": 8,
+          "line_index": 0,
+          "cell_source_sha256": "3eab869ab1f0323425a34aa3e00013e22bba1c56569db14595eb815ce6f8237c"
+        }
+      ],
+      "en": "Restores 250 EN to your unit.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 411.25,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "7993f528f7745104cfb3": {
+      "source_sha256": "ca6577432ecbda80fe0d04e5c0531dbc2570de0cd1f2cd7304b305008963d555",
+      "source_utf8_sha256": "7993f528f7745104cfb3284d7c937b0ce73335fe2efb03bfdda226fa3c0c4539",
+      "occurrences": [
+        {
+          "id": "boost-p:48:3",
+          "record": 48,
+          "column": 3,
+          "line_index": 1,
+          "cell_source_sha256": "e08ad2a0341f4fbdbd0f2bab3198c99ebb7989da8bc0b3194d3f8d5952d86716"
+        },
+        {
+          "id": "boost-p:48:5",
+          "record": 48,
+          "column": 5,
+          "line_index": 1,
+          "cell_source_sha256": "e08ad2a0341f4fbdbd0f2bab3198c99ebb7989da8bc0b3194d3f8d5952d86716"
+        },
+        {
+          "id": "boost-p:48:6",
+          "record": 48,
+          "column": 6,
+          "line_index": 1,
+          "cell_source_sha256": "c83f8bea424f459d56e5dcf755e6393c593260224bc157b4dde31d91e651eaed"
+        },
+        {
+          "id": "boost-p:49:3",
+          "record": 49,
+          "column": 3,
+          "line_index": 1,
+          "cell_source_sha256": "00f9284219353d2a177a2d61288994757777e76f54760290e4813bc9137c9853"
+        },
+        {
+          "id": "boost-p:49:5",
+          "record": 49,
+          "column": 5,
+          "line_index": 1,
+          "cell_source_sha256": "00f9284219353d2a177a2d61288994757777e76f54760290e4813bc9137c9853"
+        },
+        {
+          "id": "boost-p:49:6",
+          "record": 49,
+          "column": 6,
+          "line_index": 1,
+          "cell_source_sha256": "a525486a47d7df7cf76a584e3cfab62d59b4f89b43a09db700e1b191128a264b"
+        },
+        {
+          "id": "boost-p:50:3",
+          "record": 50,
+          "column": 3,
+          "line_index": 1,
+          "cell_source_sha256": "be90b142edc23f0922cd61e4cc92f40d1570f00563e2ae8e6c8578a9be459dd3"
+        },
+        {
+          "id": "boost-p:50:5",
+          "record": 50,
+          "column": 5,
+          "line_index": 1,
+          "cell_source_sha256": "be90b142edc23f0922cd61e4cc92f40d1570f00563e2ae8e6c8578a9be459dd3"
+        },
+        {
+          "id": "boost-p:50:6",
+          "record": 50,
+          "column": 6,
+          "line_index": 1,
+          "cell_source_sha256": "3606a88b9e89c4bcd71d9b37d4366b7eb4b7968fa141b042183034382fcd2301"
+        },
+        {
+          "id": "boost-p:51:3",
+          "record": 51,
+          "column": 3,
+          "line_index": 1,
+          "cell_source_sha256": "f6d355a236c9ea0a78a2ef3cb8fae79bebba4b3943024a9f8479a6cc45390012"
+        },
+        {
+          "id": "boost-p:51:5",
+          "record": 51,
+          "column": 5,
+          "line_index": 1,
+          "cell_source_sha256": "f6d355a236c9ea0a78a2ef3cb8fae79bebba4b3943024a9f8479a6cc45390012"
+        },
+        {
+          "id": "boost-p:51:6",
+          "record": 51,
+          "column": 6,
+          "line_index": 1,
+          "cell_source_sha256": "3cadbce3c12ab3752022d39a6c627f8a93dc689f9cf0708586e69972f7890768"
+        },
+        {
+          "id": "boost-p:52:3",
+          "record": 52,
+          "column": 3,
+          "line_index": 1,
+          "cell_source_sha256": "6625356580b11b6c8148dfc091ab23248c9dd5afcd0fdd7a56beb0475d361322"
+        },
+        {
+          "id": "boost-p:52:5",
+          "record": 52,
+          "column": 5,
+          "line_index": 1,
+          "cell_source_sha256": "6625356580b11b6c8148dfc091ab23248c9dd5afcd0fdd7a56beb0475d361322"
+        },
+        {
+          "id": "boost-p:52:6",
+          "record": 52,
+          "column": 6,
+          "line_index": 1,
+          "cell_source_sha256": "4a92b6fe4997eaf42c731a4ff9b737f6feb3c32f2d5ed362b1cbb1cdca490af7"
+        },
+        {
+          "id": "boost-p:53:3",
+          "record": 53,
+          "column": 3,
+          "line_index": 1,
+          "cell_source_sha256": "4d0d11bd085f73fe13ac92482992c1919733d036a1aa8392391c97dd0e49db37"
+        },
+        {
+          "id": "boost-p:53:5",
+          "record": 53,
+          "column": 5,
+          "line_index": 1,
+          "cell_source_sha256": "4d0d11bd085f73fe13ac92482992c1919733d036a1aa8392391c97dd0e49db37"
+        },
+        {
+          "id": "boost-p:53:6",
+          "record": 53,
+          "column": 6,
+          "line_index": 1,
+          "cell_source_sha256": "b85b2d7e07df305cffe91cf374f200c2c17ead260037fe051a0b5d59e438a227"
+        },
+        {
+          "id": "boost-p:54:3",
+          "record": 54,
+          "column": 3,
+          "line_index": 1,
+          "cell_source_sha256": "6182270296964518f6da71247a2913e85c46dfb02321cb6d4e0c3f4519403bb7"
+        },
+        {
+          "id": "boost-p:54:5",
+          "record": 54,
+          "column": 5,
+          "line_index": 1,
+          "cell_source_sha256": "6182270296964518f6da71247a2913e85c46dfb02321cb6d4e0c3f4519403bb7"
+        },
+        {
+          "id": "boost-p:54:6",
+          "record": 54,
+          "column": 6,
+          "line_index": 1,
+          "cell_source_sha256": "d6a08913eee0e06911651bc92815cf3c5c0d51636c4c072c3ffd6dfe091b9014"
+        },
+        {
+          "id": "boost-p:55:3",
+          "record": 55,
+          "column": 3,
+          "line_index": 1,
+          "cell_source_sha256": "83bd84dcec535b2aaa0a4a421fcdca7b9ba0b6afec93d8dcb6791826e05e3c4a"
+        },
+        {
+          "id": "boost-p:55:5",
+          "record": 55,
+          "column": 5,
+          "line_index": 1,
+          "cell_source_sha256": "83bd84dcec535b2aaa0a4a421fcdca7b9ba0b6afec93d8dcb6791826e05e3c4a"
+        },
+        {
+          "id": "boost-p:55:6",
+          "record": 55,
+          "column": 6,
+          "line_index": 1,
+          "cell_source_sha256": "58b774d5c8fe0b56616932003e07df0bdc7e3c067a3ae1e82130dfd517cfd159"
+        },
+        {
+          "id": "boost-p:56:3",
+          "record": 56,
+          "column": 3,
+          "line_index": 1,
+          "cell_source_sha256": "7f4ca6b319c8b14dd83329ba55c903a121169e71e5ddd9fc5733c787dcfff21e"
+        },
+        {
+          "id": "boost-p:56:5",
+          "record": 56,
+          "column": 5,
+          "line_index": 1,
+          "cell_source_sha256": "7f4ca6b319c8b14dd83329ba55c903a121169e71e5ddd9fc5733c787dcfff21e"
+        },
+        {
+          "id": "boost-p:56:6",
+          "record": 56,
+          "column": 6,
+          "line_index": 1,
+          "cell_source_sha256": "9c77fdebcd0a19f5758afbc1de4c72995662976de8fb7847fde3d5594b04cd75"
+        },
+        {
+          "id": "boost-p:57:3",
+          "record": 57,
+          "column": 3,
+          "line_index": 1,
+          "cell_source_sha256": "18b9bde3dedb7335364c69b7b3a07d9bf9bfcdd819d7526d6465e9fa9b2917ad"
+        },
+        {
+          "id": "boost-p:57:5",
+          "record": 57,
+          "column": 5,
+          "line_index": 1,
+          "cell_source_sha256": "18b9bde3dedb7335364c69b7b3a07d9bf9bfcdd819d7526d6465e9fa9b2917ad"
+        },
+        {
+          "id": "boost-p:57:6",
+          "record": 57,
+          "column": 6,
+          "line_index": 1,
+          "cell_source_sha256": "c831600737a71b1d037649ef006652b9ecaa599624f208f461085c3ba6081c41"
+        },
+        {
+          "id": "boost-p:58:3",
+          "record": 58,
+          "column": 3,
+          "line_index": 1,
+          "cell_source_sha256": "0492d834f92c72fe4569c1e591e979e92af40e0f69ab55eeb2fadf36bcd8cfa8"
+        },
+        {
+          "id": "boost-p:58:5",
+          "record": 58,
+          "column": 5,
+          "line_index": 1,
+          "cell_source_sha256": "0492d834f92c72fe4569c1e591e979e92af40e0f69ab55eeb2fadf36bcd8cfa8"
+        },
+        {
+          "id": "boost-p:58:6",
+          "record": 58,
+          "column": 6,
+          "line_index": 1,
+          "cell_source_sha256": "6f29eb0835e38ce70f80c976e27f20a1a871f717b41902441dc56d92103db324"
+        }
+      ],
+      "en": "Usable once per map.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 298.375,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "c4b3faa42ad4ef10c038": {
+      "source_sha256": "e97dd3583721b2ec9e5dc9142cf4191410ccd8b2dc29d60ea0a60c12f0fbfb72",
+      "source_utf8_sha256": "c4b3faa42ad4ef10c0388fb33e51b6ef61bf5f60ded229fd9787487917f1e8fc",
+      "occurrences": [
+        {
+          "id": "boost-p:48:4",
+          "record": 48,
+          "column": 4,
+          "line_index": 0,
+          "cell_source_sha256": "a6fc359ade93345bfe7832fe1d178df8aa209e57abd1f35887e53e67b2510e98"
+        },
+        {
+          "id": "boost-p:48:7",
+          "record": 48,
+          "column": 7,
+          "line_index": 0,
+          "cell_source_sha256": "404955a33c3fd5b0c39e7facd54608e8d2c756c1a08c2f42efa7e149e271a8d4"
+        }
+      ],
+      "en": "Restores 250 EN to your unit.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 411.25,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "b116b4abdfcf291d41f4": {
+      "source_sha256": "678f50f773091645f24a2482097da1eed400b71e38813e0a2b6f12a5ae8d6146",
+      "source_utf8_sha256": "b116b4abdfcf291d41f44dbc40c99216528c39acb1e7f9d417f02bcff119458c",
+      "occurrences": [
+        {
+          "id": "boost-p:48:4",
+          "record": 48,
+          "column": 4,
+          "line_index": 1,
+          "cell_source_sha256": "a6fc359ade93345bfe7832fe1d178df8aa209e57abd1f35887e53e67b2510e98"
+        },
+        {
+          "id": "boost-p:49:4",
+          "record": 49,
+          "column": 4,
+          "line_index": 1,
+          "cell_source_sha256": "e0cd6b33ecb407399552cb68cd539157fb09c501e3e32c6b52b6f28c8d14aa5f"
+        },
+        {
+          "id": "boost-p:50:4",
+          "record": 50,
+          "column": 4,
+          "line_index": 1,
+          "cell_source_sha256": "4b053620e7f5e4fa14e4c1479c6b201f54397e689a81f8012191bddd82740d9c"
+        },
+        {
+          "id": "boost-p:51:4",
+          "record": 51,
+          "column": 4,
+          "line_index": 1,
+          "cell_source_sha256": "af003073e087cf8e13d8aa751a0f58565a75c80a192d1932cf688ea0a1a815c5"
+        },
+        {
+          "id": "boost-p:52:4",
+          "record": 52,
+          "column": 4,
+          "line_index": 2,
+          "cell_source_sha256": "58fe892a29dfb4cc27c6330bab326d2b8fe56bc5fe53ba4664d68a37ebe203df"
+        },
+        {
+          "id": "boost-p:53:4",
+          "record": 53,
+          "column": 4,
+          "line_index": 1,
+          "cell_source_sha256": "3fdf418aef9614373a20ecebcbc59d40aac4e650e77cf46b489789ddc514ae53"
+        },
+        {
+          "id": "boost-p:54:4",
+          "record": 54,
+          "column": 4,
+          "line_index": 1,
+          "cell_source_sha256": "d99ec6f98c3f9ae4f62427c56af10284204404f8b81fcfd08b816c7b38a176e6"
+        },
+        {
+          "id": "boost-p:55:4",
+          "record": 55,
+          "column": 4,
+          "line_index": 1,
+          "cell_source_sha256": "14039113e345ddfcbb2a26a444381d0d424522c85a91549be8dc0fa3be008acd"
+        },
+        {
+          "id": "boost-p:56:4",
+          "record": 56,
+          "column": 4,
+          "line_index": 1,
+          "cell_source_sha256": "8b91011664a4a57973e2adca6273580bb1777b63abc95e61b673b04dce0d382a"
+        },
+        {
+          "id": "boost-p:57:4",
+          "record": 57,
+          "column": 4,
+          "line_index": 1,
+          "cell_source_sha256": "ded484e5f731d816614bc824dfac5d9bb1399c7d0cc8a6ec53d96d4a4260c744"
+        },
+        {
+          "id": "boost-p:58:4",
+          "record": 58,
+          "column": 4,
+          "line_index": 1,
+          "cell_source_sha256": "4b5b7ae3cdae2edb4969b9ad9eec7caf55e632f209c9a345e9ed0c4683b5bec6"
+        }
+      ],
+      "en": "Usable once per map.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 298.375,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "d6a103aae44207e5cbdd": {
+      "source_sha256": "3897c436db407f72ada48c215ec47dd524702b0ded0a79d965f09d7e7555db31",
+      "source_utf8_sha256": "d6a103aae44207e5cbdd5f808b0dfa559ab24cddee870bac6071f48958f4349d",
+      "occurrences": [
+        {
+          "id": "boost-p:48:6",
+          "record": 48,
+          "column": 6,
+          "line_index": 2,
+          "cell_source_sha256": "c83f8bea424f459d56e5dcf755e6393c593260224bc157b4dde31d91e651eaed"
+        },
+        {
+          "id": "boost-p:49:6",
+          "record": 49,
+          "column": 6,
+          "line_index": 2,
+          "cell_source_sha256": "a525486a47d7df7cf76a584e3cfab62d59b4f89b43a09db700e1b191128a264b"
+        },
+        {
+          "id": "boost-p:50:6",
+          "record": 50,
+          "column": 6,
+          "line_index": 2,
+          "cell_source_sha256": "3606a88b9e89c4bcd71d9b37d4366b7eb4b7968fa141b042183034382fcd2301"
+        },
+        {
+          "id": "boost-p:51:6",
+          "record": 51,
+          "column": 6,
+          "line_index": 2,
+          "cell_source_sha256": "3cadbce3c12ab3752022d39a6c627f8a93dc689f9cf0708586e69972f7890768"
+        },
+        {
+          "id": "boost-p:52:6",
+          "record": 52,
+          "column": 6,
+          "line_index": 2,
+          "cell_source_sha256": "4a92b6fe4997eaf42c731a4ff9b737f6feb3c32f2d5ed362b1cbb1cdca490af7"
+        },
+        {
+          "id": "boost-p:53:6",
+          "record": 53,
+          "column": 6,
+          "line_index": 2,
+          "cell_source_sha256": "b85b2d7e07df305cffe91cf374f200c2c17ead260037fe051a0b5d59e438a227"
+        },
+        {
+          "id": "boost-p:54:6",
+          "record": 54,
+          "column": 6,
+          "line_index": 2,
+          "cell_source_sha256": "d6a08913eee0e06911651bc92815cf3c5c0d51636c4c072c3ffd6dfe091b9014"
+        },
+        {
+          "id": "boost-p:55:6",
+          "record": 55,
+          "column": 6,
+          "line_index": 2,
+          "cell_source_sha256": "58b774d5c8fe0b56616932003e07df0bdc7e3c067a3ae1e82130dfd517cfd159"
+        },
+        {
+          "id": "boost-p:56:6",
+          "record": 56,
+          "column": 6,
+          "line_index": 2,
+          "cell_source_sha256": "9c77fdebcd0a19f5758afbc1de4c72995662976de8fb7847fde3d5594b04cd75"
+        },
+        {
+          "id": "boost-p:57:6",
+          "record": 57,
+          "column": 6,
+          "line_index": 2,
+          "cell_source_sha256": "c831600737a71b1d037649ef006652b9ecaa599624f208f461085c3ba6081c41"
+        },
+        {
+          "id": "boost-p:58:6",
+          "record": 58,
+          "column": 6,
+          "line_index": 2,
+          "cell_source_sha256": "6f29eb0835e38ce70f80c976e27f20a1a871f717b41902441dc56d92103db324"
+        }
+      ],
+      "en": "DLC only.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 133.875,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "4103a39971ef882d152d": {
+      "source_sha256": "731535243ffa61c0b7ab6877046d5300b6af7b60594520924183cc9cce49b01d",
+      "source_utf8_sha256": "4103a39971ef882d152d51ce9d39fc9f52313a5b76332d9b1d069af0a2c295f2",
+      "occurrences": [
+        {
+          "id": "boost-p:48:7",
+          "record": 48,
+          "column": 7,
+          "line_index": 1,
+          "cell_source_sha256": "404955a33c3fd5b0c39e7facd54608e8d2c756c1a08c2f42efa7e149e271a8d4"
+        },
+        {
+          "id": "boost-p:49:7",
+          "record": 49,
+          "column": 7,
+          "line_index": 1,
+          "cell_source_sha256": "d79afeec5e090aeec89d7ef6cd0f9f44c5d712f3eb6f53e2579635962f28496c"
+        },
+        {
+          "id": "boost-p:50:7",
+          "record": 50,
+          "column": 7,
+          "line_index": 1,
+          "cell_source_sha256": "c4cc8d12999997783aa815cb40bbb20df2eb0cd1da6aaf04932ce36cf110a7ab"
+        },
+        {
+          "id": "boost-p:51:7",
+          "record": 51,
+          "column": 7,
+          "line_index": 1,
+          "cell_source_sha256": "982c17d6651923451dd1a1996f04afb0d89d71c659e112bc58520361df618238"
+        },
+        {
+          "id": "boost-p:53:7",
+          "record": 53,
+          "column": 7,
+          "line_index": 1,
+          "cell_source_sha256": "37db07dd0990da600dcf5fe5eecd60d87bdd8c40fa2d2a0f6b6956442d1f4088"
+        },
+        {
+          "id": "boost-p:54:7",
+          "record": 54,
+          "column": 7,
+          "line_index": 1,
+          "cell_source_sha256": "a89ead93247303d0c0fb3d210c2ee62f8ea131637186be91a5464c8a354f26c6"
+        },
+        {
+          "id": "boost-p:55:7",
+          "record": 55,
+          "column": 7,
+          "line_index": 1,
+          "cell_source_sha256": "e03416a81be4f966a6e80dba9e009ffc7849c6119cba41bdc7d597685f6898aa"
+        },
+        {
+          "id": "boost-p:56:7",
+          "record": 56,
+          "column": 7,
+          "line_index": 1,
+          "cell_source_sha256": "772e8ab58b5479acc9efba1e55389c2e12d05e9c88f6d419c74401879fcee5d5"
+        },
+        {
+          "id": "boost-p:57:7",
+          "record": 57,
+          "column": 7,
+          "line_index": 1,
+          "cell_source_sha256": "965e33f6254a366686eb57bbcd4ba8a7020ed366b66af7d0d79d065596d18b71"
+        },
+        {
+          "id": "boost-p:58:7",
+          "record": 58,
+          "column": 7,
+          "line_index": 1,
+          "cell_source_sha256": "da6c491d972e6d9ac2e9b44d5c90bbd892019b30b1c3998c9d92ea5a2e1e1941"
+        }
+      ],
+      "en": "Usable once per map.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 298.375,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "3365aa7fda84a0e8232e": {
+      "source_sha256": "29c33300cbe4d880f9a30662d3af439a967f50030025f505409efaa0192a2c9f",
+      "source_utf8_sha256": "3365aa7fda84a0e8232e8472f8080db1a85a1add9c484ddb52736ebe1277b87d",
+      "occurrences": [
+        {
+          "id": "boost-p:48:7",
+          "record": 48,
+          "column": 7,
+          "line_index": 2,
+          "cell_source_sha256": "404955a33c3fd5b0c39e7facd54608e8d2c756c1a08c2f42efa7e149e271a8d4"
+        },
+        {
+          "id": "boost-p:49:7",
+          "record": 49,
+          "column": 7,
+          "line_index": 2,
+          "cell_source_sha256": "d79afeec5e090aeec89d7ef6cd0f9f44c5d712f3eb6f53e2579635962f28496c"
+        },
+        {
+          "id": "boost-p:50:7",
+          "record": 50,
+          "column": 7,
+          "line_index": 2,
+          "cell_source_sha256": "c4cc8d12999997783aa815cb40bbb20df2eb0cd1da6aaf04932ce36cf110a7ab"
+        },
+        {
+          "id": "boost-p:51:7",
+          "record": 51,
+          "column": 7,
+          "line_index": 2,
+          "cell_source_sha256": "982c17d6651923451dd1a1996f04afb0d89d71c659e112bc58520361df618238"
+        },
+        {
+          "id": "boost-p:53:7",
+          "record": 53,
+          "column": 7,
+          "line_index": 2,
+          "cell_source_sha256": "37db07dd0990da600dcf5fe5eecd60d87bdd8c40fa2d2a0f6b6956442d1f4088"
+        },
+        {
+          "id": "boost-p:54:7",
+          "record": 54,
+          "column": 7,
+          "line_index": 2,
+          "cell_source_sha256": "a89ead93247303d0c0fb3d210c2ee62f8ea131637186be91a5464c8a354f26c6"
+        },
+        {
+          "id": "boost-p:55:7",
+          "record": 55,
+          "column": 7,
+          "line_index": 2,
+          "cell_source_sha256": "e03416a81be4f966a6e80dba9e009ffc7849c6119cba41bdc7d597685f6898aa"
+        },
+        {
+          "id": "boost-p:56:7",
+          "record": 56,
+          "column": 7,
+          "line_index": 2,
+          "cell_source_sha256": "772e8ab58b5479acc9efba1e55389c2e12d05e9c88f6d419c74401879fcee5d5"
+        },
+        {
+          "id": "boost-p:57:7",
+          "record": 57,
+          "column": 7,
+          "line_index": 2,
+          "cell_source_sha256": "965e33f6254a366686eb57bbcd4ba8a7020ed366b66af7d0d79d065596d18b71"
+        },
+        {
+          "id": "boost-p:58:7",
+          "record": 58,
+          "column": 7,
+          "line_index": 2,
+          "cell_source_sha256": "da6c491d972e6d9ac2e9b44d5c90bbd892019b30b1c3998c9d92ea5a2e1e1941"
+        }
+      ],
+      "en": "DLC only.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 133.875,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "cd0db7df8a86dddb59ee": {
+      "source_sha256": "84b288b6feb1a07f40e00983dde0e65be5d14c19af99851f1eb7565940d442b1",
+      "source_utf8_sha256": "cd0db7df8a86dddb59eeea4a1e37fd784db32b77015dcafd9ac71c986c2743fa",
+      "occurrences": [
+        {
+          "id": "boost-p:48:8",
+          "record": 48,
+          "column": 8,
+          "line_index": 1,
+          "cell_source_sha256": "3eab869ab1f0323425a34aa3e00013e22bba1c56569db14595eb815ce6f8237c"
+        },
+        {
+          "id": "boost-p:49:8",
+          "record": 49,
+          "column": 8,
+          "line_index": 1,
+          "cell_source_sha256": "c8d677fe81d250d953ffd4cf0d4c37d26adce71cd10e024f28db86ac7f1a12d5"
+        },
+        {
+          "id": "boost-p:50:8",
+          "record": 50,
+          "column": 8,
+          "line_index": 1,
+          "cell_source_sha256": "7a0cb16ec060d5f13c18e29a114fbc06b96fcea79f87c1e81bf82011a13c04e2"
+        },
+        {
+          "id": "boost-p:51:8",
+          "record": 51,
+          "column": 8,
+          "line_index": 1,
+          "cell_source_sha256": "5250c578cb01313049d3ff1da9e6058a85fbb074fbfb311fd71a0c7b679c92f1"
+        },
+        {
+          "id": "boost-p:53:8",
+          "record": 53,
+          "column": 8,
+          "line_index": 1,
+          "cell_source_sha256": "39fe39a53d5890385aad490b7a126ffea49306cf39042dafa24d4b1240d86a02"
+        },
+        {
+          "id": "boost-p:54:8",
+          "record": 54,
+          "column": 8,
+          "line_index": 1,
+          "cell_source_sha256": "5fb56ea12666f79219d5c9d518b109edc5dc80b15638fd65ba37467b64be436a"
+        },
+        {
+          "id": "boost-p:55:8",
+          "record": 55,
+          "column": 8,
+          "line_index": 1,
+          "cell_source_sha256": "ab62fe1fb7df67e64835e9eb866523e54fa3aa82b152a1edd62b6006c09dc353"
+        },
+        {
+          "id": "boost-p:56:8",
+          "record": 56,
+          "column": 8,
+          "line_index": 1,
+          "cell_source_sha256": "da1a2a8143cb70a0ff94d2e26f86710c7c06f962f896eb482922994eb8e39f73"
+        },
+        {
+          "id": "boost-p:58:8",
+          "record": 58,
+          "column": 8,
+          "line_index": 1,
+          "cell_source_sha256": "d280919708d2bf2834e51681f68e474c895b52231aeac4c6fa05809d30065e93"
+        }
+      ],
+      "en": "Usable once per map. DLC only.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 440.125,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "ba5baa15eb2a085adfe1": {
+      "source_sha256": "5c401223384e8581ad03e298832c455dc29d8f7e4356d4253ec113b3fe392010",
+      "source_utf8_sha256": "ba5baa15eb2a085adfe1748ff75d09ceec1c1cd6d02fb0497c9ff61c8eed65a3",
+      "occurrences": [
+        {
+          "id": "boost-p:49:3",
+          "record": 49,
+          "column": 3,
+          "line_index": 0,
+          "cell_source_sha256": "00f9284219353d2a177a2d61288994757777e76f54760290e4813bc9137c9853"
+        },
+        {
+          "id": "boost-p:49:5",
+          "record": 49,
+          "column": 5,
+          "line_index": 0,
+          "cell_source_sha256": "00f9284219353d2a177a2d61288994757777e76f54760290e4813bc9137c9853"
+        },
+        {
+          "id": "boost-p:49:6",
+          "record": 49,
+          "column": 6,
+          "line_index": 0,
+          "cell_source_sha256": "a525486a47d7df7cf76a584e3cfab62d59b4f89b43a09db700e1b191128a264b"
+        },
+        {
+          "id": "boost-p:49:8",
+          "record": 49,
+          "column": 8,
+          "line_index": 0,
+          "cell_source_sha256": "c8d677fe81d250d953ffd4cf0d4c37d26adce71cd10e024f28db86ac7f1a12d5"
+        }
+      ],
+      "en": "Fully restores your unit's ammunition.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 527.625,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "a15c63c87973e453a746": {
+      "source_sha256": "6488a54896e3170f60417e3ab8a99311cab963cdbbcda6a403ba4ee3a335a644",
+      "source_utf8_sha256": "a15c63c87973e453a74686500ab3559708082fd5e85cffd6b3e8fae27cf253b7",
+      "occurrences": [
+        {
+          "id": "boost-p:49:4",
+          "record": 49,
+          "column": 4,
+          "line_index": 0,
+          "cell_source_sha256": "e0cd6b33ecb407399552cb68cd539157fb09c501e3e32c6b52b6f28c8d14aa5f"
+        },
+        {
+          "id": "boost-p:49:7",
+          "record": 49,
+          "column": 7,
+          "line_index": 0,
+          "cell_source_sha256": "d79afeec5e090aeec89d7ef6cd0f9f44c5d712f3eb6f53e2579635962f28496c"
+        }
+      ],
+      "en": "Fully restores your unit's ammunition.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 527.625,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "6b4ac0f5ba6ec8f8fdc2": {
+      "source_sha256": "4721ade7ea36be0551589d0eb00d830f31448f6f6e4d4b8117f15335e4d816c6",
+      "source_utf8_sha256": "6b4ac0f5ba6ec8f8fdc22ee7764fc1674561bd428872b7cbd600ffc599840391",
+      "occurrences": [
+        {
+          "id": "boost-p:50:3",
+          "record": 50,
+          "column": 3,
+          "line_index": 0,
+          "cell_source_sha256": "be90b142edc23f0922cd61e4cc92f40d1570f00563e2ae8e6c8578a9be459dd3"
+        },
+        {
+          "id": "boost-p:50:5",
+          "record": 50,
+          "column": 5,
+          "line_index": 0,
+          "cell_source_sha256": "be90b142edc23f0922cd61e4cc92f40d1570f00563e2ae8e6c8578a9be459dd3"
+        },
+        {
+          "id": "boost-p:50:6",
+          "record": 50,
+          "column": 6,
+          "line_index": 0,
+          "cell_source_sha256": "3606a88b9e89c4bcd71d9b37d4366b7eb4b7968fa141b042183034382fcd2301"
+        },
+        {
+          "id": "boost-p:50:8",
+          "record": 50,
+          "column": 8,
+          "line_index": 0,
+          "cell_source_sha256": "7a0cb16ec060d5f13c18e29a114fbc06b96fcea79f87c1e81bf82011a13c04e2"
+        }
+      ],
+      "en": "Restores 6000 HP to your unit.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 429.625,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "0aa2223e06b583e4a32c": {
+      "source_sha256": "ed6c9fb77d19ad2976fcdf651d4f989eeade93c690d2f3b28e0fcde50e8e925a",
+      "source_utf8_sha256": "0aa2223e06b583e4a32c0467c351da11c05464643925009502a4379c8911b5f4",
+      "occurrences": [
+        {
+          "id": "boost-p:50:4",
+          "record": 50,
+          "column": 4,
+          "line_index": 0,
+          "cell_source_sha256": "4b053620e7f5e4fa14e4c1479c6b201f54397e689a81f8012191bddd82740d9c"
+        },
+        {
+          "id": "boost-p:50:7",
+          "record": 50,
+          "column": 7,
+          "line_index": 0,
+          "cell_source_sha256": "c4cc8d12999997783aa815cb40bbb20df2eb0cd1da6aaf04932ce36cf110a7ab"
+        }
+      ],
+      "en": "Restores 6000 HP to your unit.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 429.625,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "fd81158608c3d52c559c": {
+      "source_sha256": "47569f2c99835b19776aa4602dcb5700a5eac74662c28991aa655dd853321a4e",
+      "source_utf8_sha256": "fd81158608c3d52c559ca44d8b0a1a7e66b4dfda5974e55054adc63201d75761",
+      "occurrences": [
+        {
+          "id": "boost-p:51:3",
+          "record": 51,
+          "column": 3,
+          "line_index": 0,
+          "cell_source_sha256": "f6d355a236c9ea0a78a2ef3cb8fae79bebba4b3943024a9f8479a6cc45390012"
+        },
+        {
+          "id": "boost-p:51:5",
+          "record": 51,
+          "column": 5,
+          "line_index": 0,
+          "cell_source_sha256": "f6d355a236c9ea0a78a2ef3cb8fae79bebba4b3943024a9f8479a6cc45390012"
+        },
+        {
+          "id": "boost-p:51:6",
+          "record": 51,
+          "column": 6,
+          "line_index": 0,
+          "cell_source_sha256": "3cadbce3c12ab3752022d39a6c627f8a93dc689f9cf0708586e69972f7890768"
+        },
+        {
+          "id": "boost-p:51:8",
+          "record": 51,
+          "column": 8,
+          "line_index": 0,
+          "cell_source_sha256": "5250c578cb01313049d3ff1da9e6058a85fbb074fbfb311fd71a0c7b679c92f1"
+        }
+      ],
+      "en": "Fully restores own HP, EN and ammo.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 516.25,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "3c7ef705dc2eb190a09d": {
+      "source_sha256": "24c70fe9818bbef0f33fa9ed829c993c14a7f60ae60fb7de8604acfb7c826397",
+      "source_utf8_sha256": "3c7ef705dc2eb190a09d39f7fb3fbf20f4dacdfb2711716ab131c62cddcdef65",
+      "occurrences": [
+        {
+          "id": "boost-p:51:4",
+          "record": 51,
+          "column": 4,
+          "line_index": 0,
+          "cell_source_sha256": "af003073e087cf8e13d8aa751a0f58565a75c80a192d1932cf688ea0a1a815c5"
+        },
+        {
+          "id": "boost-p:51:7",
+          "record": 51,
+          "column": 7,
+          "line_index": 0,
+          "cell_source_sha256": "982c17d6651923451dd1a1996f04afb0d89d71c659e112bc58520361df618238"
+        }
+      ],
+      "en": "Fully restores own HP, EN and ammo.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 516.25,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "45d60a9e9dd017495c36": {
+      "source_sha256": "4edc4d01639d06f31bd98a69707040a843a501d150a18aea9cf6ca3a4677512b",
+      "source_utf8_sha256": "45d60a9e9dd017495c36d07037380c913a6cd7cbee24cea6128a29c41f50ee39",
+      "occurrences": [
+        {
+          "id": "boost-p:52:3",
+          "record": 52,
+          "column": 3,
+          "line_index": 0,
+          "cell_source_sha256": "6625356580b11b6c8148dfc091ab23248c9dd5afcd0fdd7a56beb0475d361322"
+        },
+        {
+          "id": "boost-p:52:5",
+          "record": 52,
+          "column": 5,
+          "line_index": 0,
+          "cell_source_sha256": "6625356580b11b6c8148dfc091ab23248c9dd5afcd0fdd7a56beb0475d361322"
+        },
+        {
+          "id": "boost-p:52:6",
+          "record": 52,
+          "column": 6,
+          "line_index": 0,
+          "cell_source_sha256": "4a92b6fe4997eaf42c731a4ff9b737f6feb3c32f2d5ed362b1cbb1cdca490af7"
+        }
+      ],
+      "en": "Allied team: all regain 5000 HP/50 EN.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 536.375,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "ad781257d8b6aa95fbbe": {
+      "source_sha256": "5257dae4c102b84caedf1818f3c58928d7278e58f3e6d678f951036aa223ef81",
+      "source_utf8_sha256": "ad781257d8b6aa95fbbe9ed3e7b15753bf8d8bd1c971fe5a24cd7170f4fcc92e",
+      "occurrences": [
+        {
+          "id": "boost-p:52:4",
+          "record": 52,
+          "column": 4,
+          "line_index": 0,
+          "cell_source_sha256": "58fe892a29dfb4cc27c6330bab326d2b8fe56bc5fe53ba4664d68a37ebe203df"
+        }
+      ],
+      "en": "Restores 5000 HP and",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 309.75,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "1e5afe1da5a2f629cd06": {
+      "source_sha256": "949c1c7201ad5571abb79164cfb8c5853c36e51f234e56ed8e3bf2ab01bceb5c",
+      "source_utf8_sha256": "1e5afe1da5a2f629cd06d20145df0b827533dd820bb0eb5f4b8b7e348c44d746",
+      "occurrences": [
+        {
+          "id": "boost-p:52:4",
+          "record": 52,
+          "column": 4,
+          "line_index": 1,
+          "cell_source_sha256": "58fe892a29dfb4cc27c6330bab326d2b8fe56bc5fe53ba4664d68a37ebe203df"
+        }
+      ],
+      "en": "50 EN to all units in an allied team.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 481.25,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "08e2f4a04a90220f0dd7": {
+      "source_sha256": "8170874fde693d2bafe513c8970bbb18313608842efc96fa676b83ffc11ddd11",
+      "source_utf8_sha256": "08e2f4a04a90220f0dd71aa85d0b3efe939f1e526cdc591d9005b1d6cd7ff412",
+      "occurrences": [
+        {
+          "id": "boost-p:52:7",
+          "record": 52,
+          "column": 7,
+          "line_index": 0,
+          "cell_source_sha256": "6a2b4f714ca4674290b3a283e0b3aad711e4723791602e4eedf0357e07bd10b4"
+        }
+      ],
+      "en": "Allied team: all units recover 5000 HP.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 535.5,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "91b45b90200b82ba307b": {
+      "source_sha256": "73d7fd57faa27911694b95600a0f42d0dbdff3541b2adc45ae5f2f16fc4cb05f",
+      "source_utf8_sha256": "91b45b90200b82ba307b3f1217ff29116289f2417491b59b32a44f162ac375b3",
+      "occurrences": [
+        {
+          "id": "boost-p:52:7",
+          "record": 52,
+          "column": 7,
+          "line_index": 1,
+          "cell_source_sha256": "6a2b4f714ca4674290b3a283e0b3aad711e4723791602e4eedf0357e07bd10b4"
+        }
+      ],
+      "en": "Also restores 50 EN. On each map,",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 479.5,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "6365a78fa5ad20715ebb": {
+      "source_sha256": "d6bbc856576884d0a8d1b6b0e13c81b9480ffcecbf56d75bf243b3542f8b7557",
+      "source_utf8_sha256": "6365a78fa5ad20715ebb045c34c539aad0aa3dfe49d4442e712186fd2797172e",
+      "occurrences": [
+        {
+          "id": "boost-p:52:7",
+          "record": 52,
+          "column": 7,
+          "line_index": 2,
+          "cell_source_sha256": "6a2b4f714ca4674290b3a283e0b3aad711e4723791602e4eedf0357e07bd10b4"
+        }
+      ],
+      "en": "usable only once. DLC only.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 385.0,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "340d1ea90e49e17d7a86": {
+      "source_sha256": "5ccc1142ba5b257b1dc40d8068483f6afd0cc82af379cbfd7c5fd371673ba8c0",
+      "source_utf8_sha256": "340d1ea90e49e17d7a8603ad06c223126f289efc87b77e807ee5655b614534ec",
+      "occurrences": [
+        {
+          "id": "boost-p:52:8",
+          "record": 52,
+          "column": 8,
+          "line_index": 0,
+          "cell_source_sha256": "509bb2fd5b73760cff21236a1c2f3ce7ad2ec7760cb7e5399e1c15e72d5386b2"
+        }
+      ],
+      "en": "Allied team: all regain 5000 HP/50 EN.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 536.375,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "f6aae27c998fe3b273c1": {
+      "source_sha256": "efc33807b937393f25a0fa731e77d36f3ccda9d6047cb8c073f447dc273be919",
+      "source_utf8_sha256": "f6aae27c998fe3b273c134dee26fccf3067ca4acb0b5487475bcf359574d4af8",
+      "occurrences": [
+        {
+          "id": "boost-p:52:8",
+          "record": 52,
+          "column": 8,
+          "line_index": 1,
+          "cell_source_sha256": "509bb2fd5b73760cff21236a1c2f3ce7ad2ec7760cb7e5399e1c15e72d5386b2"
+        },
+        {
+          "id": "boost-p:57:8",
+          "record": 57,
+          "column": 8,
+          "line_index": 1,
+          "cell_source_sha256": "816722e067eaeed619ac13860cc1b3ab59e040e26a0e8b482db52633152a88c1"
+        }
+      ],
+      "en": "Usable once per map. DLC only.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 440.125,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "9eb9bb33997f0a18a8f9": {
+      "source_sha256": "4c69640808a5805c18823dfd4ed2dfc1bef33f4ae0fe26fa44797ec839c75d5d",
+      "source_utf8_sha256": "9eb9bb33997f0a18a8f9ec2d5a7bd1d9fd59884865341c7efb90dae98fa09041",
+      "occurrences": [
+        {
+          "id": "boost-p:53:3",
+          "record": 53,
+          "column": 3,
+          "line_index": 0,
+          "cell_source_sha256": "4d0d11bd085f73fe13ac92482992c1919733d036a1aa8392391c97dd0e49db37"
+        },
+        {
+          "id": "boost-p:53:5",
+          "record": 53,
+          "column": 5,
+          "line_index": 0,
+          "cell_source_sha256": "4d0d11bd085f73fe13ac92482992c1919733d036a1aa8392391c97dd0e49db37"
+        },
+        {
+          "id": "boost-p:53:6",
+          "record": 53,
+          "column": 6,
+          "line_index": 0,
+          "cell_source_sha256": "b85b2d7e07df305cffe91cf374f200c2c17ead260037fe051a0b5d59e438a227"
+        },
+        {
+          "id": "boost-p:53:8",
+          "record": 53,
+          "column": 8,
+          "line_index": 0,
+          "cell_source_sha256": "39fe39a53d5890385aad490b7a126ffea49306cf39042dafa24d4b1240d86a02"
+        }
+      ],
+      "en": "Restores 20 SP to the main pilot.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 454.125,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "4da4a111646504b88cc4": {
+      "source_sha256": "67ad205f509d750d4034f1f2025e9b1285276d41e1851206499ecb153dc61169",
+      "source_utf8_sha256": "4da4a111646504b88cc432c206014ee3ff0d4f2c6bdb3a957e7dd32c3b061652",
+      "occurrences": [
+        {
+          "id": "boost-p:53:4",
+          "record": 53,
+          "column": 4,
+          "line_index": 0,
+          "cell_source_sha256": "3fdf418aef9614373a20ecebcbc59d40aac4e650e77cf46b489789ddc514ae53"
+        },
+        {
+          "id": "boost-p:53:7",
+          "record": 53,
+          "column": 7,
+          "line_index": 0,
+          "cell_source_sha256": "37db07dd0990da600dcf5fe5eecd60d87bdd8c40fa2d2a0f6b6956442d1f4088"
+        }
+      ],
+      "en": "Restores 20 SP to the main pilot.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 454.125,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "3546db4e2935b7c27e9f": {
+      "source_sha256": "01c16ec9b96ac6d6947076928e765178125dfc2ee89a61f43bc13e4fb026c9f4",
+      "source_utf8_sha256": "3546db4e2935b7c27e9f4f758a5548bdfb9efeb61a6055965fd8abc753b124ae",
+      "occurrences": [
+        {
+          "id": "boost-p:54:3",
+          "record": 54,
+          "column": 3,
+          "line_index": 0,
+          "cell_source_sha256": "6182270296964518f6da71247a2913e85c46dfb02321cb6d4e0c3f4519403bb7"
+        },
+        {
+          "id": "boost-p:54:5",
+          "record": 54,
+          "column": 5,
+          "line_index": 0,
+          "cell_source_sha256": "6182270296964518f6da71247a2913e85c46dfb02321cb6d4e0c3f4519403bb7"
+        },
+        {
+          "id": "boost-p:54:6",
+          "record": 54,
+          "column": 6,
+          "line_index": 0,
+          "cell_source_sha256": "d6a08913eee0e06911651bc92815cf3c5c0d51636c4c072c3ffd6dfe091b9014"
+        },
+        {
+          "id": "boost-p:54:8",
+          "record": 54,
+          "column": 8,
+          "line_index": 0,
+          "cell_source_sha256": "5fb56ea12666f79219d5c9d518b109edc5dc80b15638fd65ba37467b64be436a"
+        }
+      ],
+      "en": "Restores 40 SP to the main pilot.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 454.125,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "cdca361858783a4d975d": {
+      "source_sha256": "2b049c01be7cb586d897ed57cd5a70c957c260918b20f4039ef051c6f6d4d302",
+      "source_utf8_sha256": "cdca361858783a4d975d0328d66dce615ed131e31784e2e1e9a83537a202d055",
+      "occurrences": [
+        {
+          "id": "boost-p:54:4",
+          "record": 54,
+          "column": 4,
+          "line_index": 0,
+          "cell_source_sha256": "d99ec6f98c3f9ae4f62427c56af10284204404f8b81fcfd08b816c7b38a176e6"
+        },
+        {
+          "id": "boost-p:54:7",
+          "record": 54,
+          "column": 7,
+          "line_index": 0,
+          "cell_source_sha256": "a89ead93247303d0c0fb3d210c2ee62f8ea131637186be91a5464c8a354f26c6"
+        }
+      ],
+      "en": "Restores 40 SP to the main pilot.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 454.125,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "3b4a5e94d0b527292be3": {
+      "source_sha256": "64999451a140fc87d68d93d6d536a28b0444b18d4dcd42eb81068cf2da1cd165",
+      "source_utf8_sha256": "3b4a5e94d0b527292be3bc2239092ff79cf3e3790fa4be72c9254fc6e4216a10",
+      "occurrences": [
+        {
+          "id": "boost-p:55:3",
+          "record": 55,
+          "column": 3,
+          "line_index": 0,
+          "cell_source_sha256": "83bd84dcec535b2aaa0a4a421fcdca7b9ba0b6afec93d8dcb6791826e05e3c4a"
+        },
+        {
+          "id": "boost-p:55:5",
+          "record": 55,
+          "column": 5,
+          "line_index": 0,
+          "cell_source_sha256": "83bd84dcec535b2aaa0a4a421fcdca7b9ba0b6afec93d8dcb6791826e05e3c4a"
+        },
+        {
+          "id": "boost-p:55:6",
+          "record": 55,
+          "column": 6,
+          "line_index": 0,
+          "cell_source_sha256": "58b774d5c8fe0b56616932003e07df0bdc7e3c067a3ae1e82130dfd517cfd159"
+        },
+        {
+          "id": "boost-p:55:8",
+          "record": 55,
+          "column": 8,
+          "line_index": 0,
+          "cell_source_sha256": "ab62fe1fb7df67e64835e9eb866523e54fa3aa82b152a1edd62b6006c09dc353"
+        }
+      ],
+      "en": "Restores 60 SP to the main pilot.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 454.125,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "610f5674f1995170c8bb": {
+      "source_sha256": "caf28010eafb10a4b664e56b473d29d313b323114ba789d934981f00d1f7bfb5",
+      "source_utf8_sha256": "610f5674f1995170c8bb6bfc176fede69c8220c0a783eabb7b0053906d166c32",
+      "occurrences": [
+        {
+          "id": "boost-p:55:4",
+          "record": 55,
+          "column": 4,
+          "line_index": 0,
+          "cell_source_sha256": "14039113e345ddfcbb2a26a444381d0d424522c85a91549be8dc0fa3be008acd"
+        },
+        {
+          "id": "boost-p:55:7",
+          "record": 55,
+          "column": 7,
+          "line_index": 0,
+          "cell_source_sha256": "e03416a81be4f966a6e80dba9e009ffc7849c6119cba41bdc7d597685f6898aa"
+        }
+      ],
+      "en": "Restores 60 SP to the main pilot.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 454.125,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "a02dbcdea484de354de6": {
+      "source_sha256": "e8102a84218dd8b4ac2b7b3173622f13d411e3e4791233ef058715e2f6157ef9",
+      "source_utf8_sha256": "a02dbcdea484de354de6d0410f16aad4508b5bb1d3a2b057b291fbd0b754c1ec",
+      "occurrences": [
+        {
+          "id": "boost-p:56:3",
+          "record": 56,
+          "column": 3,
+          "line_index": 0,
+          "cell_source_sha256": "7f4ca6b319c8b14dd83329ba55c903a121169e71e5ddd9fc5733c787dcfff21e"
+        },
+        {
+          "id": "boost-p:56:5",
+          "record": 56,
+          "column": 5,
+          "line_index": 0,
+          "cell_source_sha256": "7f4ca6b319c8b14dd83329ba55c903a121169e71e5ddd9fc5733c787dcfff21e"
+        },
+        {
+          "id": "boost-p:56:6",
+          "record": 56,
+          "column": 6,
+          "line_index": 0,
+          "cell_source_sha256": "9c77fdebcd0a19f5758afbc1de4c72995662976de8fb7847fde3d5594b04cd75"
+        },
+        {
+          "id": "boost-p:56:8",
+          "record": 56,
+          "column": 8,
+          "line_index": 0,
+          "cell_source_sha256": "da1a2a8143cb70a0ff94d2e26f86710c7c06f962f896eb482922994eb8e39f73"
+        }
+      ],
+      "en": "Restores 100 SP to the main pilot.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 472.5,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "44d67a7dd2277b85c19d": {
+      "source_sha256": "bc96ab199ff0d9d10c684bd3037156bb4aec16503b38e371f46f28aa58d0df75",
+      "source_utf8_sha256": "44d67a7dd2277b85c19dc038b2164df8eef5a11624b8087b6943ccae37a8aea5",
+      "occurrences": [
+        {
+          "id": "boost-p:56:4",
+          "record": 56,
+          "column": 4,
+          "line_index": 0,
+          "cell_source_sha256": "8b91011664a4a57973e2adca6273580bb1777b63abc95e61b673b04dce0d382a"
+        },
+        {
+          "id": "boost-p:56:7",
+          "record": 56,
+          "column": 7,
+          "line_index": 0,
+          "cell_source_sha256": "772e8ab58b5479acc9efba1e55389c2e12d05e9c88f6d419c74401879fcee5d5"
+        }
+      ],
+      "en": "Restores 100 SP to the main pilot.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 472.5,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "949382b3c018df1a6edc": {
+      "source_sha256": "044796501c233dce198ac2540c0829592018603898675f0b46c75fe4ba7c4398",
+      "source_utf8_sha256": "949382b3c018df1a6edc3b34668a3191e43623197d6e5623f3e465cca4a3990b",
+      "occurrences": [
+        {
+          "id": "boost-p:57:3",
+          "record": 57,
+          "column": 3,
+          "line_index": 0,
+          "cell_source_sha256": "18b9bde3dedb7335364c69b7b3a07d9bf9bfcdd819d7526d6465e9fa9b2917ad"
+        },
+        {
+          "id": "boost-p:57:5",
+          "record": 57,
+          "column": 5,
+          "line_index": 0,
+          "cell_source_sha256": "18b9bde3dedb7335364c69b7b3a07d9bf9bfcdd819d7526d6465e9fa9b2917ad"
+        },
+        {
+          "id": "boost-p:57:6",
+          "record": 57,
+          "column": 6,
+          "line_index": 0,
+          "cell_source_sha256": "c831600737a71b1d037649ef006652b9ecaa599624f208f461085c3ba6081c41"
+        }
+      ],
+      "en": "Applies Daunt to all enemies.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 402.5,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "5fd9ebcdf48e6ac7deb6": {
+      "source_sha256": "d3e804ff85530069801abd141946a57f970e54dadeeb007018d2937ad01ae3c8",
+      "source_utf8_sha256": "5fd9ebcdf48e6ac7deb6caef93d2fa2bf0a390dfdb9d4ffa579b49c00dfde1f8",
+      "occurrences": [
+        {
+          "id": "boost-p:57:4",
+          "record": 57,
+          "column": 4,
+          "line_index": 0,
+          "cell_source_sha256": "ded484e5f731d816614bc824dfac5d9bb1399c7d0cc8a6ec53d96d4a4260c744"
+        },
+        {
+          "id": "boost-p:57:7",
+          "record": 57,
+          "column": 7,
+          "line_index": 0,
+          "cell_source_sha256": "965e33f6254a366686eb57bbcd4ba8a7020ed366b66af7d0d79d065596d18b71"
+        },
+        {
+          "id": "boost-p:57:8",
+          "record": 57,
+          "column": 8,
+          "line_index": 0,
+          "cell_source_sha256": "816722e067eaeed619ac13860cc1b3ab59e040e26a0e8b482db52633152a88c1"
+        }
+      ],
+      "en": "Applies Daunt to all enemies.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 402.5,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "60fcd3d40d9654ed2d57": {
+      "source_sha256": "86bc10823c80c6f5ac417ffc96d356603cf26def2b7144bf5419e35fd1a2435e",
+      "source_utf8_sha256": "60fcd3d40d9654ed2d5757e32ff1e26fadd8a14dd88eaeb28f40d510a3cf6c20",
+      "occurrences": [
+        {
+          "id": "boost-p:58:3",
+          "record": 58,
+          "column": 3,
+          "line_index": 0,
+          "cell_source_sha256": "0492d834f92c72fe4569c1e591e979e92af40e0f69ab55eeb2fadf36bcd8cfa8"
+        },
+        {
+          "id": "boost-p:58:5",
+          "record": 58,
+          "column": 5,
+          "line_index": 0,
+          "cell_source_sha256": "0492d834f92c72fe4569c1e591e979e92af40e0f69ab55eeb2fadf36bcd8cfa8"
+        },
+        {
+          "id": "boost-p:58:6",
+          "record": 58,
+          "column": 6,
+          "line_index": 0,
+          "cell_source_sha256": "6f29eb0835e38ce70f80c976e27f20a1a871f717b41902441dc56d92103db324"
+        },
+        {
+          "id": "boost-p:58:8",
+          "record": 58,
+          "column": 8,
+          "line_index": 0,
+          "cell_source_sha256": "d280919708d2bf2834e51681f68e474c895b52231aeac4c6fa05809d30065e93"
+        }
+      ],
+      "en": "Grants the Love Spirit effect.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 399.875,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    },
+    "822423b9c345d4a09e53": {
+      "source_sha256": "72221db03e2d324a7b6583b7b619cfb10f0aaca5d90ea05c7327b9de2013886e",
+      "source_utf8_sha256": "822423b9c345d4a09e5317bf47e7fb9e27f5d383a9b31c12f25331c451f29ed8",
+      "occurrences": [
+        {
+          "id": "boost-p:58:4",
+          "record": 58,
+          "column": 4,
+          "line_index": 0,
+          "cell_source_sha256": "4b5b7ae3cdae2edb4969b9ad9eec7caf55e632f209c9a345e9ed0c4683b5bec6"
+        },
+        {
+          "id": "boost-p:58:7",
+          "record": 58,
+          "column": 7,
+          "line_index": 0,
+          "cell_source_sha256": "da6c491d972e6d9ac2e9b44d5c90bbd892019b30b1c3998c9d92ea5a2e1e1941"
+        }
+      ],
+      "en": "Grants the Love Spirit effect.",
+      "reviewed": true,
+      "layout": {
+        "quad": 28,
+        "width_pixels": 399.875,
+        "budget_pixels": 540,
+        "condensed": false,
+        "inserted_line_breaks": 0
+      }
+    }
+  },
+  "layout_audit": {
+    "budget_pixels": 540,
+    "glyph_quad": 28,
+    "aliases_measured": 34,
+    "maximum_width_pixels": 536.375,
+    "over_budget": 0,
+    "ordinary_glyph_shapes_unchanged": true,
+    "condensed_aliases": 0,
+    "runtime_verified": false,
+    "method": "tools.review19_layout.width; ordinary native glyph advances at quad 28.",
+    "widths_pixels": {
+      "14184234359343419eb2": 411.25,
+      "7993f528f7745104cfb3": 298.375,
+      "c4b3faa42ad4ef10c038": 411.25,
+      "b116b4abdfcf291d41f4": 298.375,
+      "d6a103aae44207e5cbdd": 133.875,
+      "4103a39971ef882d152d": 298.375,
+      "3365aa7fda84a0e8232e": 133.875,
+      "cd0db7df8a86dddb59ee": 440.125,
+      "ba5baa15eb2a085adfe1": 527.625,
+      "a15c63c87973e453a746": 527.625,
+      "6b4ac0f5ba6ec8f8fdc2": 429.625,
+      "0aa2223e06b583e4a32c": 429.625,
+      "fd81158608c3d52c559c": 516.25,
+      "3c7ef705dc2eb190a09d": 516.25,
+      "45d60a9e9dd017495c36": 536.375,
+      "ad781257d8b6aa95fbbe": 309.75,
+      "1e5afe1da5a2f629cd06": 481.25,
+      "08e2f4a04a90220f0dd7": 535.5,
+      "91b45b90200b82ba307b": 479.5,
+      "6365a78fa5ad20715ebb": 385.0,
+      "340d1ea90e49e17d7a86": 536.375,
+      "f6aae27c998fe3b273c1": 440.125,
+      "9eb9bb33997f0a18a8f9": 454.125,
+      "4da4a111646504b88cc4": 454.125,
+      "3546db4e2935b7c27e9f": 454.125,
+      "cdca361858783a4d975d": 454.125,
+      "3b4a5e94d0b527292be3": 454.125,
+      "610f5674f1995170c8bb": 454.125,
+      "a02dbcdea484de354de6": 472.5,
+      "44d67a7dd2277b85c19d": 472.5,
+      "949382b3c018df1a6edc": 402.5,
+      "5fd9ebcdf48e6ac7deb6": 402.5,
+      "60fcd3d40d9654ed2d57": 399.875,
+      "822423b9c345d4a09e53": 399.875
+    }
+  }
+}

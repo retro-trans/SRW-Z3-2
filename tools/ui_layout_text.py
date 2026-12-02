@@ -285,6 +285,8 @@ def plan(settings,mapping):
     overlap55=json.loads(review55_layout.DEST.read_text(encoding='utf8'))
     if overlap55!=review55_layout.plan():raise ValueError('Review55 layout plan is stale')
     catalog['edits']=status_layout.merge(catalog['edits'],overlap55['edits'])
+    from tools import review56_text
+    catalog['edits']=status_layout.merge(catalog['edits'],review56_text.layout()['edits'])
     art = aid_art.plan(settings)
     original = member(art['source_path'])
     if sha256(original)!=catalog['source_member_sha256']:

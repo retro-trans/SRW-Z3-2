@@ -61,7 +61,7 @@ def wrap_speech(speech, width_of):
     units = lambda s: sum(0 if c in LINK_MARKS else width_of(c) for c in s)
     measure = lambda s: dlg.speech_units(s, lambda c: 0 if c in LINK_MARKS else width_of(c))
     lines, line = [], ''
-    for word in speech.split(' '):
+    for word in speech_words(speech):
         lead = lb.FULLWIDTH if lines else 0
         trial = (line + ' ' + word) if line else word
         if line and measure(trial) > dlg.BOX_UNITS - lead:
@@ -71,6 +71,27 @@ def wrap_speech(speech, width_of):
             line = trial
     lines.append(line)
     return lines
+
+
+def speech_words(speech):
+    """Break at spaces outside native clickable terms; keep each link intact."""
+    words, word, linked = [], [], False
+    for char in speech:
+        if char == '《':
+            if linked:
+                raise ValueError('Nested dialogue link')
+            linked = True
+        elif char == '》':
+            if not linked:
+                raise ValueError('Unmatched dialogue link end')
+            linked = False
+        if char == ' ' and not linked:
+            words.append(''.join(word)); word = []
+        else:
+            word.append(char)
+    if linked:
+        raise ValueError('Unclosed dialogue link')
+    return words + [''.join(word)]
 
 
 def characters(texts):

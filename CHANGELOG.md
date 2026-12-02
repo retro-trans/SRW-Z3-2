@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.56 — 2026-12-02 (six screenshot corrections; prepared locally)
+
+- Keep clickable terms intact during wrapping. The source names the prior conflict Time Prison War; Jeffrey's linked term no longer splits across lines. Check all 223 linked dialogue records and correct wrapping in ten records. Correct Rand's missing “L” and final period while preserving the player-name placeholder. Rebuild only eleven dialogue blocks in ten stage members; preserve unrelated compiled text and script bytes.
+- Add 34 reviewed native-line translations for all eleven consumables in part records 48–58, covering 66 description cells and 155 line occurrences. Translate Insaraum's Treasure's Love effect and once-per-map footer, optional DLC qualifiers and related consumable lines. Preserve source-line meaning, recovery amounts and targets.
+- Separate the microwave countdown prefix, live number and turn suffix. Fit standalone result faction labels as “Human Gal. Alliance” while retaining the full canonical name in story, glossary and stored team names. Translate the native Gold prefix before its live numeral assembly; preserve every reward amount and the shared fallback zero. Carry all 0.5.55 overlap and Roger corrections into the new public-compatible candidate.
+- Pass 72 focused tests, all 4,803 fresh-source widget comparisons, 36 native lookup executions, eight native Gold amount cases and eleven compiled dialogue block checks. The stage SDAT passes a full decrypt round trip. Inspect the constructed native-font preview; live RPCS3 confirmation remains pending. No emulator installation or GitHub publication is included; Retro Trans delivery validation is tracked separately.
+- Fit all 34 consumable aliases within the conservative 540px panel at a 28px quad (maximum 536.375px), using regular glyphs and no additional line breaks. Verify all 82 ISO files through both directory trees. The complete 5,289,738,240-byte image has SHA-256 `698c228bec520c5f0263179eca62ca015ab0970d3f8651cf341c36ce3d661260`.
+
 ## 0.5.55 — 2026-12-02 (UI overlap corrections; prepared locally)
 
 - Fit the Z-Crystal header, Full Upgrade Bonus heading, terrain-rating labels and separate Barrier/Armor EN result. Fit all eight Team Setup support buttons and all four AM/NT-D countdown copies, keeping live numbers, states, icons and row spacing. Preserve and recheck the existing nine Crystal effect/cost labels and both Team Setup/Next counter arrangements.

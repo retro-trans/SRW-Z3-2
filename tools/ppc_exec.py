@@ -111,7 +111,7 @@ def decode(w, pc=0):
                   27: 'sld', 539: 'srd', 792: 'sraw'}
         # XO forms (OE=0 only). None of these 9-bit codes equals a 10-bit X-form code used here.
         xo_names = {266: 'add', 40: 'subf', 104: 'neg', 202: 'addze', 235: 'mullw', 233: 'mulld',
-                    8: 'subfc', 10: 'addc'}
+                    8: 'subfc', 10: 'addc', 491: 'divw'}
         if xo10 in xo_names:
             return (xo_names[xo10], rt, ra, rb, rc)
         if xo9 in xo_names:
@@ -300,7 +300,7 @@ class Machine:
             else:
                 mk = mask64(m, 63 - sh); r[a] = (rot & mk) | (r[a] & ~mk & M64)
             if rc: self.rc(r[a])
-        elif n in ('add', 'subf', 'neg', 'addze', 'mullw', 'mulld', 'mulhw', 'subfc', 'addc'):
+        elif n in ('add', 'subf', 'neg', 'addze', 'mullw', 'mulld', 'mulhw', 'subfc', 'addc', 'divw'):
             _, t, a, b, rc = ins
             if n == 'add': r[t] = (r[a] + r[b]) & M64
             elif n == 'subf': r[t] = (r[b] - r[a]) & M64
@@ -310,6 +310,10 @@ class Machine:
             elif n == 'mullw': r[t] = (sext(r[a], 32) * sext(r[b], 32)) & M64
             elif n == 'mulld': r[t] = (sext(r[a], 64) * sext(r[b], 64)) & M64
             elif n == 'mulhw': r[t] = ((sext(r[a],32)*sext(r[b],32))>>32)&M64
+            elif n == 'divw':
+                x,y=sext(r[a],32),sext(r[b],32)
+                if not y or (x==-(1<<31) and y==-1):raise Unsupported('divw undefined result')
+                r[t]=((abs(x)//abs(y))*(-1 if (x<0)!=(y<0) else 1))&M64
             elif n == 'subfc':
                 s = (~r[a] & M64) + r[b] + 1; self.ca = s >> 64; r[t] = s & M64
             else:

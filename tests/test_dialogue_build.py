@@ -9,6 +9,22 @@ class _Resolver:
 
 
 class WrapSpeech(unittest.TestCase):
+    def test_named_war_link_stays_on_one_line(self):
+        speech = '「' + 'a' * 45 + ' 《Time Prison War》.」'
+        lines = db.wrap_speech(speech, lambda c: 16)
+        self.assertTrue(any('《Time Prison War》' in line for line in lines))
+        self.assertTrue(all(line.count('《') == line.count('》') for line in lines))
+        self.assertEqual(' '.join(lines), speech)
+
+    def test_adjacent_link_punctuation_and_multiple_spaces_survive(self):
+        speech = '「《New Earth Empire》,  then 《Time Prison War》!」'
+        self.assertEqual(' '.join(db.speech_words(speech)), speech)
+
+    def test_unbalanced_links_are_rejected(self):
+        for speech in ('《Time Prison', 'War》', '《Time 《Prison》》'):
+            with self.subTest(speech=speech), self.assertRaises(ValueError):
+                db.wrap_speech(speech, lambda c: 16)
+
     def test_wraps_within_box(self):
         lines = db.wrap_speech('「' + ' '.join(['word'] * 40) + '」', lambda c: 16 if ord(c) < 128 else 32)
         self.assertGreater(len(lines), 1)

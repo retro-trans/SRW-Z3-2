@@ -27,7 +27,7 @@ from tools.library_text import GLOSSARY, load_library, load_translations, check
 from tools.source_text import library_fields
 from tools.dialogue import stage_members as dlg_stage_members
 
-VERSION = '0.5.55'
+VERSION = '0.5.56'
 LIBRARY = {kind: lc.MTDATA + 'MTZKN_%s.CPK' % code for kind, (code, _) in lc.KINDS.items()}
 
 
@@ -233,6 +233,8 @@ def plan(settings):
     hook_entries=list({e['key']:e for e in hook_entries+purchase47}.values())
     from tools import review48_content
     hook_entries=list({e['key']:e for e in hook_entries+review48_content.hook_entries(elf,mapping)}.values())
+    from tools import review56_text
+    hook_entries=list({e['key']:e for e in hook_entries+review56_text.hook_entries(elf,mapping)}.values())
     from tools import ui_description_layout
     grouped_ui, translated_ui = ui_catalog.checked()
     expanded_report['description_layout'] = ui_description_layout.report(grouped_ui,translated_ui,resolver)
@@ -240,6 +242,9 @@ def plan(settings):
     expanded_report['tutorial_layout']=tutorial_layout.report(grouped_ui,translated_ui,resolver)
     from tools import ui_runtime
     runtime_plan = ui_runtime.plan(elf,mapping)
+    screenshot56=review56_text.runtime_plan(mapping)
+    runtime_plan['payloads']+=screenshot56['payloads']
+    runtime_plan['pointers']+=screenshot56['pointers']
     news42_plan=review42_news.runtime_plan(mapping)
     from tools import review24_report
     report24_plan=review24_report.plan(elf,mapping)

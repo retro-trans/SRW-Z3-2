@@ -10,8 +10,8 @@ from tools.cpk import CPK
 CATALOG = ROOT/'work/translation/en/ui/expanded_fragments.json'
 
 
-def fssa_patch(source, edits, mapping, element_edits=()):
-    rows = ui_catalog.fssa_strings(source)
+def fssa_patch(source, edits, mapping, element_edits=(), source_decode=None):
+    rows = ui_catalog.fssa_strings(source, decode=source_decode)
     widgets = {at:r for r in rows for at in r['widget_offsets']}
     base,end = struct.unpack_from('>II',source,0x20)
     pool_size = end-base
@@ -281,6 +281,10 @@ def plan(settings,mapping):
     from tools import review51_text
     review51_text.checked()
     catalog['edits']=status_layout.merge(catalog['edits'],review51_text.layout()['edits'])
+    from tools import review55_layout
+    overlap55=json.loads(review55_layout.DEST.read_text(encoding='utf8'))
+    if overlap55!=review55_layout.plan():raise ValueError('Review55 layout plan is stale')
+    catalog['edits']=status_layout.merge(catalog['edits'],overlap55['edits'])
     art = aid_art.plan(settings)
     original = member(art['source_path'])
     if sha256(original)!=catalog['source_member_sha256']:

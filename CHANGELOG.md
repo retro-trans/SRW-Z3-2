@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.55 — 2026-12-02 (UI overlap corrections; prepared locally)
+
+- Fit the Z-Crystal header, Full Upgrade Bonus heading, terrain-rating labels and separate Barrier/Armor EN result. Fit all eight Team Setup support buttons and all four AM/NT-D countdown copies, keeping live numbers, states, icons and row spacing. Preserve and recheck the existing nine Crystal effect/cost labels and both Team Setup/Next counter arrangements.
+- Review all 79 part-name records. Give the Mech Stats part column a uniform 23-pixel text size with its original row pitch. Keep every other part name; abbreviate the signature-food name as “Nyan-Nyan Sp. Tuna Bun” for display, retaining its complete source translation in the review metadata. Preserve item identities, effects and statistics. Carry Roger's reviewed “Hyaah!” attack-shout correction through all three existing cue references.
+- Build incrementally from public PS3 0.5.51, preserving its fonts, spacing tables, story, DLC, trophies and RPCS3 executable format. No Vita rebuild, CFW diagnostic change, local emulator installation or GitHub publication is included. Public delivery and gameplay confirmation remain pending.
+
 ## Unreleased — Roger attack shout correction — 2026-11-30
 
 - Review the supplied `incoming/1130(1).mp4` against Roger's Moby Dick Anchor voice-bank entries. His final attack shout starts during Big O's punch and remains across the enemy camera cut until the soldier's destruction response. Roger's portrait, attack-slot binding and tester-confirmed voice agree; this clip does not establish a speaker-selection defect. Correct the misleading “Damn it!” to “Hyaah!” in stored string `300:1683`, covering its three line references. Preserve speaker selection, timing, cue/rule arrays and every other caption. Review 80/80 surrounding source entries, synchronize the English-only repository copy, and verify an isolated native-data rebuild against public PS3 0.5.51. Source correction only; no rebuilt or published release.

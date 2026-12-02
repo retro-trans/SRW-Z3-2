@@ -16,6 +16,8 @@ incoming - outside files that need agent to look into
 - Consider using https://github.com/nationalsecurityagency/ghidra if applicable
 
 ** REMEMBER **
+- Canonical ability names requested on 2026-12-02: 絶対守護領域 is Absolute Defense System; サイコ・フレーム / サイコフレーム is Psycho-Frame. Preserve the separate established term Psyco Waves unchanged.
+- Canonical Rei naming requested on 2026-11-27: unqualified アヤナミレイ is Rei Ayanami in speaker labels and speech. Do not add (Tentative Name); retain that qualifier only for the explicitly qualified full name アヤナミレイ（仮称）. Preserve this distinction during proofreading.
 - Canonical character spellings requested on 2026-10-17: Lowen (not Leben), Schlan (not Schran), including full names and linked dialogue/Library references. Preserve these spellings during proofreading.
 - Canonical faction terminology requested on 2026-10-17: 御使い is Herald (singular), Heralds (plural). Preserve Evangelion Angels, Aquarion Shadow Angels / 天翅, the pilot Angel and Tenshi as distinct terms.
 - Canonical mech spelling requested on 2026-10-16: Chaos Caper, not Chaos Kapel. Preserve it in dialogue and during proofreading.

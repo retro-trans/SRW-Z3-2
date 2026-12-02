@@ -8,7 +8,7 @@
    "en": "Rei Ayanami (Tentative Name)",
    "status": "official",
    "source": "https://www.goodsmile.info/en/product/13483/Rei+Ayanami+tentative+name.html : product title 'Rei Ayanami (Tentative Name)' (Khara-licensed figure); same form on otakumode.com 3.0+1.0 merchandise",
-   "note": "Evangelion 3.0 character (clone-like being, same voice actor Hayashibara as Rei). Parentheses are part of the official name (the glossary already has '(Kai)', '(Pre-Production Unit)'). 28 characters: check the CHFN width; a fallback is 'Rei (Tentative Name)'. Not the same being as 綾波レイ = Rei Ayanami.",
+   "note": "Evangelion 3.0 character (clone-like being, same voice actor Hayashibara as Rei). Parentheses are part of the official name (the glossary already has '(Kai)', '(Pre-Production Unit)'). 28 characters: check the CHFN width; this qualified full name is distinct from the user-corrected unqualified short name Rei Ayanami. Not the same being as 綾波レイ = Rei Ayanami.",
    "profile": {
     "gender": "female",
     "gender_evidence": "library pilot 395 DSCR: 少女 (girl); looks exactly like 綾波レイ; same voice actor 林原めぐみ (ACTR)",
@@ -25,10 +25,10 @@
   {
    "jp": "アヤナミレイ",
    "kind": "pilot",
-   "en": "Rei (Tentative Name)",
-   "status": "proposed",
-   "source": "CHNN of pilot 395; short form of the official 'Rei Ayanami (Tentative Name)' (https://www.goodsmile.info/en/product/13483/Rei+Ayanami+tentative+name.html); glossary pattern: CHNN = given name only (アスカ = Asuka)",
-   "note": "Name-box short form. A bare 'Rei' would clash with レイ#pt394 = Rei (different being), so the qualifier is kept. Alternative if space is short: 'Tentative Rei' (fan usage, no official source). Note the Japanese is the full katakana name アヤナミレイ, not just レイ."
+   "en": "Rei Ayanami",
+   "status": "user",
+   "source": "User correction 2026-11-27: render the unqualified source name アヤナミレイ as Rei Ayanami in speaker labels and speech. Retain Tentative Name only for the explicitly qualified full token アヤナミレイ（仮称）.",
+   "note": "Unqualified katakana name: use Rei Ayanami for speaker labels and speech. User correction supersedes the earlier short-form proposal; do not add a qualifier absent from the Japanese."
   },
   {
    "jp": "エヴァンゲリオン　Ｍａｒｋ．６",
@@ -475,8 +475,8 @@
   "uncertain": [
    "エヴァンゲリオン改２号機 / long 改２号機γ name: 'Kai' follows the akurasu mech list and the glossary's '(Kai)', but the official Rebuild English is 'Revised' (Fandom: 'Unit Two Revised Gamma'; akurasu pilot database: 'Evangelion Revised Unit-02γ'). The two akurasu files disagree; if the user prefers official English, use 'Evangelion Unit-02 Revised' style for both. Also 'Production Model' (glossary) vs the film's 'Utility Model'.",
    "Long names for 改２号機γ and ８号機β are assembled from the glossary pattern, not attested as strings: marked proposed.",
-   "アヤナミレイ (CHNN): 'Rei (Tentative Name)' is my short-form proposal (proposed). Official form is only attested for the full 'Rei Ayanami (Tentative Name)' (Good Smile). Width of both should be checked in the pilot name fields; no bare 'Rei' because レイ#pt394 = Rei is a different being.",
-   "'(Tentative Name)' uses brackets although NAME_RESEARCH forbids brackets in en: the parentheses are part of the official name and the glossary already holds bracketed official names. Orchestrator may want an unbracketed form such as 'Tentative Rei'.",
+    "Resolved 2026-11-27 by user: unqualified アヤナミレイ (CHNN) is Rei Ayanami; preserve Tentative Name only where the Japanese name itself is qualified.",
+   "'(Tentative Name)' uses brackets although NAME_RESEARCH forbids brackets in en: the parentheses are part of the official name and the glossary already holds bracketed official names. The user retains the qualifier for explicitly qualified Japanese names only (2026-11-27).",
    "第３新東京市 = 'Tokyo-3' (official everywhere) vs original_1c 第２新東京市 = 'Neo Tokyo-2': same 新東京市 pattern, inconsistent English. Official Evangelion English calls the second one 'Tokyo-2' (Wikipedia characters list: 'Tokyo-2'). Original_1c should decide whether the game city is meant to echo Eva; note only.",
    "'Near Third Impact' (fandom/evageeks page titles): the film's own subtitle spelling was not seen; some reviews write 'Near-Third Impact'. Marked official on the strength of both wiki titles.",
    "Rank glosses for 二佐/一佐/二尉 are my own rendering (JSDF ranks); subtitles use Major/Colonel/Lieutenant loosely. Not used in a name token.",

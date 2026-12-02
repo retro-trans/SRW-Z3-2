@@ -1,0 +1,1166 @@
+{
+  "version": "0.5.58",
+  "parent_version": "0.5.57",
+  "hook": {
+    "cases": [
+      {
+        "id": "review58:絶対守護領域",
+        "key_hex": "90e291ce8ee78cec97cc88e6",
+        "encoded_hex": "84f286de86ef86eb86e886f186f086e181ae84f586e186e286e186ea86ef86e181ae86d286f586ef86f086e186e9",
+        "native_steps": 267
+      },
+      {
+        "id": "review58:サイコ・フレーム",
+        "key_hex": "83548343835281458374838c815b8380",
+        "encoded_hex": "86cf86ef86f586df86e486eb81c284f786ee86dd86e986e1",
+        "native_steps": 333
+      },
+      {
+        "id": "review58:アヤナミレイ",
+        "key_hex": "834183848369837e838c8343",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e5",
+        "native_steps": 267
+      },
+      {
+        "id": "mission-display:0c654e2262f3935a:0:0",
+        "key_hex": "8ff08c8f824f82558252",
+        "encoded_hex": "86d286e486e586ea86e686e581c181ae86d186e186e581ae84f286f586dd86ea86dd86e986e581c181ae84f286ef86f186e786dd81ae86eb86ee81ae86cc86dd86ee86e581ae86e586ef81ae86ef86e486eb86f081ae86e086eb86f386ea81c3",
+        "native_steps": 234
+      },
+      {
+        "id": "mission-display:0c654e2262f3935a:1:0",
+        "key_hex": "825081448ff08c8f824f82558252",
+        "encoded_hex": "8250814486d286e486e586ea86e686e581c181ae86d186e186e581ae84f286f586dd86ea86dd86e986e581c181ae84f286ef86f186e786dd81ae86eb86ee81ae86cc86dd86ee86e581ae86e586ef81ae86ef86e486eb86f081ae86e086eb86f386ea81c3",
+        "native_steps": 300
+      },
+      {
+        "id": "mission-display:0c654e2262f3935a:2:0",
+        "key_hex": "825181448ff08c8f824f82558252",
+        "encoded_hex": "8251814486d286e486e586ea86e686e581c181ae86d186e186e581ae84f286f586dd86ea86dd86e986e581c181ae84f286ef86f186e786dd81ae86eb86ee81ae86cc86dd86ee86e581ae86e586ef81ae86ef86e486eb86f081ae86e086eb86f386ea81c3",
+        "native_steps": 300
+      },
+      {
+        "id": "mission-display:0c654e2262f3935a:3:0",
+        "key_hex": "825281448ff08c8f824f82558252",
+        "encoded_hex": "8252814486d286e486e586ea86e686e581c181ae86d186e186e581ae84f286f586dd86ea86dd86e986e581c181ae84f286ef86f186e786dd81ae86eb86ee81ae86cc86dd86ee86e581ae86e586ef81ae86ef86e486eb86f081ae86e086eb86f386ea81c3",
+        "native_steps": 300
+      }
+    ],
+    "entries": 20538,
+    "used_bytes": 3553023,
+    "ext_size": 3604480,
+    "headroom_bytes": 51457,
+    "modified_file_ranges": [
+      [
+        19215632,
+        19215679
+      ],
+      [
+        15697224,
+        15697228
+      ],
+      [
+        19215679,
+        19215704
+      ],
+      [
+        16282408,
+        16282412
+      ],
+      [
+        19215704,
+        19215727
+      ],
+      [
+        16168328,
+        16168332
+      ],
+      [
+        19215727,
+        19215824
+      ],
+      [
+        16575160,
+        16575164
+      ],
+      [
+        19215824,
+        19215925
+      ],
+      [
+        16087368,
+        16087372
+      ],
+      [
+        19215925,
+        19216026
+      ],
+      [
+        16280440,
+        16280444
+      ],
+      [
+        19216026,
+        19216127
+      ],
+      [
+        15879784,
+        15879788
+      ]
+    ],
+    "unrelated_keys_preserved": 20531
+  },
+  "rpw": {
+    "cells": [
+      {
+        "id": "pilot-nw:831:0",
+        "pointer_offset": 299164,
+        "old_pointer": 143942,
+        "old": "Rei (Tentative)",
+        "new": "Rei Ayanami",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e5"
+      }
+    ],
+    "appended_pool_bytes": 24,
+    "qualified_payloads_preserved": true,
+    "unrelated_bytes_preserved": true
+  },
+  "stage": {
+    "changed_records": [
+      {
+        "id": "135:t_2:40",
+        "source_sha": "2bf55bb79f",
+        "before": "Zero\n「GN Particles, the ZERO System, the psycoframe... These\n　machines make humanity evolve...」",
+        "after": "Zero\n「GN Particles, the ZERO System, the Psycho-Frame...\n　These machines make humanity evolve...」",
+        "encoded_hex": "86d986e186ee86eb0d0a817584f886cd81ae86cf86dd86ee86f086e586df86e886e186ef81c181ae86f086e486e181ae86d984f686d186ce81ae86d286f586ef86f086e186e981c181ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c381c381c30d0a814086d386e486e186ef86e181ae86e986dd86df86e486e586ea86e186ef81ae86e986dd86e786e181ae86e486f186e986dd86ea86e586f086f581ae86e186f286eb86e886f286e181c381c381c38176"
+      },
+      {
+        "id": "148:t_020:3",
+        "source_sha": "315ce762f7",
+        "before": "Amuro\n「Is this the power of GN Particles and the psycoframe...?!」",
+        "after": "Amuro\n「Is this the power of GN Particles and the\n　Psycho-Frame...?!」",
+        "encoded_hex": "84f286e986f186ee86eb0d0a817584fa86ef81ae86f086e486e586ef81ae86f086e486e181ae86ec86eb86f386e186ee81ae86eb86e281ae84f886cd81ae86cf86dd86ee86f086e586df86e886e186ef81ae86dd86ea86e081ae86f086e486e10d0a814086cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c381c381c381ea81af8176"
+      },
+      {
+        "id": "166:t_001:17",
+        "source_sha": "9e5a32d8ae",
+        "before": "Frontal\n「The output of the Unicorn's psycoframe probably\n　exceeded our expectations and caused the monitor to\n　malfunction.」",
+        "after": "Frontal\n「The output of the Unicorn's Psycho-Frame probably\n　exceeded our expectations and caused the monitor to\n　malfunction.」",
+        "encoded_hex": "84f786ee86eb86ea86f086dd86e80d0a817586d386e486e181ae86eb86f186f086ec86f186f081ae86eb86e281ae86f086e486e181ae86d486ea86e586df86eb86ee86ea81b486ef81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86ec86ee86eb86de86dd86de86e886f50d0a814086e186f486df86e186e186e086e186e081ae86eb86f186ee81ae86e186f486ec86e186df86f086dd86f086e586eb86ea86ef81ae86dd86ea86e081ae86df86dd86f186ef86e186e081ae86f086e486e181ae86e986eb86ea86e586f086eb86ee81ae86f086eb0d0a814086e986dd86e886e286f186ea86df86f086e586eb86ea81c38176"
+      },
+      {
+        "id": "206:t_1:3",
+        "source_sha": "a354418e14",
+        "before": "　\n　\n　　　～Merida Island　Mithril Western Pacific Fleet Headquarters　Office～",
+        "after": "　\n～Merida Island\nMithril Western Pacific Fleet HQ / Office～",
+        "encoded_hex": "81400d0a84f181ae81ae81ae81ae81ae81ae81ae81ae81ae81ae81ae81ae81ae81ae81ae81ae81ae81ae81ae81ae81ae81ae81ae816086cc86e186ee86e586e086dd81ae84fa86ef86e886dd86ea86e00d0a86cc86e586f086e486ee86e586e881ae86d686e186ef86f086e186ee86ea81ae86cf86dd86df86e586e286e586df81ae84f786e886e186e186f081ae84f986d081ae81c481ae86ce86e286e286e586df86e18160"
+      },
+      {
+        "id": "283:t_015:10",
+        "source_sha": "c4c0bf1788",
+        "before": "Amuro\n(So its concept is the same as the Unicorn's full\n　psycoframe...)",
+        "after": "Amuro\n(So its concept is the same as the Unicorn's full\n　Psycho-Frame...)",
+        "encoded_hex": "84f286e986f186ee86eb0d0a81b586d286eb81ae86e586f086ef81ae86df86eb86ea86df86e186ec86f081ae86e586ef81ae86f086e486e181ae86ef86dd86e986e181ae86dd86ef81ae86f086e486e181ae86d486ea86e586df86eb86ee86ea81b486ef81ae86e286f186e886e80d0a814086cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c381c381c381b6"
+      },
+      {
+        "id": "353:t_2:57",
+        "source_sha": "4b39e02fb0",
+        "before": "Rei (Tentative Name)\n「.........」",
+        "after": "Rei Ayanami\n「.........」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817581c381c381c381c381c381c381c381c381c38176"
+      },
+      {
+        "id": "353:t_2:105",
+        "source_sha": "4b39e02fb0",
+        "before": "Rei (Tentative Name)\n「.........」",
+        "after": "Rei Ayanami\n「.........」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817581c381c381c381c381c381c381c381c381c38176"
+      },
+      {
+        "id": "354:t_009:26",
+        "source_sha": "4b39e02fb0",
+        "before": "Rei (Tentative Name)\n「.........」",
+        "after": "Rei Ayanami\n「.........」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817581c381c381c381c381c381c381c381c381c38176"
+      },
+      {
+        "id": "354:t_009:35",
+        "source_sha": "7f4b44b58e",
+        "before": "Rei (Tentative Name)\n「Understood.」",
+        "after": "Rei Ayanami\n「Understood.」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817586d486ea86e086e186ee86ef86f086eb86eb86e081c38176"
+      },
+      {
+        "id": "354:t_105:1",
+        "source_sha": "4b39e02fb0",
+        "before": "Rei (Tentative Name)\n「.........」",
+        "after": "Rei Ayanami\n「.........」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817581c381c381c381c381c381c381c381c381c38176"
+      },
+      {
+        "id": "359:t_1:7",
+        "source_sha": "1a07bb9e8f",
+        "before": "Rei (Tentative Name)\n「Rei (Tentative Name)...」",
+        "after": "Rei Ayanami\n「Rei Ayanami...」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817586d186e186e581ae84f286f586dd86ea86dd86e986e581c381c381c38176"
+      },
+      {
+        "id": "359:t_1:132",
+        "source_sha": "4b39e02fb0",
+        "before": "Rei (Tentative Name)\n「.........」",
+        "after": "Rei Ayanami\n「.........」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817581c381c381c381c381c381c381c381c381c38176"
+      },
+      {
+        "id": "359:t_1:136",
+        "source_sha": "3cf5f241b8",
+        "before": "Rei (Tentative Name)\n「What would Rei Ayanami do... at a time like this?」",
+        "after": "Rei Ayanami\n「What would Rei Ayanami do... at a time like this?」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817586d686e486dd86f081ae86f386eb86f186e886e081ae86d186e186e581ae84f286f586dd86ea86dd86e986e581ae86e086eb81c381c381c381ae86dd86f081ae86dd81ae86f086e586e986e181ae86e886e586e786e181ae86f086e486e586ef81ea8176"
+      },
+      {
+        "id": "359:t_1:140",
+        "source_sha": "1d75558bb2",
+        "before": "Rei (Tentative Name)\n(What do these people fight for...? Because they're ordered\n　to? Or...)",
+        "after": "Rei Ayanami\n(What do these people fight for...? Because they're ordered\n　to? Or...)",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a81b586d686e486dd86f081ae86e086eb81ae86f086e486e186ef86e181ae86ec86e186eb86ec86e886e181ae86e286e586e386e486f081ae86e286eb86ee81c381c381c381ea81ae84f386e186df86dd86f186ef86e181ae86f086e486e186f581b486ee86e181ae86eb86ee86e086e186ee86e186e00d0a814086f086eb81ea81ae86ce86ee81c381c381c381b6"
+      },
+      {
+        "id": "360:t_008:0",
+        "source_sha": "cadde2e9ac",
+        "before": "Angelo\n「Tch! Has the psycoframe still not adapted to me?!」",
+        "after": "Angelo\n「Tch! Has the Psycho-Frame still not adapted to me?!」",
+        "encoded_hex": "84f286ea86e386e186e886eb0d0a817586d386df86e481af81ae84f986dd86ef81ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86ef86f086e586e886e881ae86ea86eb86f081ae86dd86e086dd86ec86f086e186e081ae86f086eb81ae86e986e181ea81af8176"
+      },
+      {
+        "id": "438:t_011:7",
+        "source_sha": "805d360493",
+        "before": "Banagher\n「If we make Unicorn's psycoframe resonate with the GN\n　Particles...!」",
+        "after": "Banagher\n「If we make Unicorn's Psycho-Frame resonate with the GN\n　Particles...!」",
+        "encoded_hex": "84f386dd86ea86dd86e386e486e186ee0d0a817584fa86e281ae86f386e181ae86e986dd86e786e181ae86d486ea86e586df86eb86ee86ea81b486ef81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86ee86e186ef86eb86ea86dd86f086e181ae86f386e586f086e481ae86f086e486e181ae84f886cd0d0a814086cf86dd86ee86f086e586df86e886e186ef81c381c381c381af8176"
+      },
+      {
+        "id": "438:t_012:12",
+        "source_sha": "805d360493",
+        "before": "Banagher\n「If we make Unicorn's psycoframe resonate with the GN\n　Particles...!」",
+        "after": "Banagher\n「If we make Unicorn's Psycho-Frame resonate with the GN\n　Particles...!」",
+        "encoded_hex": "84f386dd86ea86dd86e386e486e186ee0d0a817584fa86e281ae86f386e181ae86e986dd86e786e181ae86d486ea86e586df86eb86ee86ea81b486ef81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86ee86e186ef86eb86ea86dd86f086e181ae86f386e586f086e481ae86f086e486e181ae84f886cd0d0a814086cf86dd86ee86f086e586df86e886e186ef81c381c381c381af8176"
+      },
+      {
+        "id": "474:t_116:5",
+        "source_sha": "88c2fddc16",
+        "before": "Rei (Tentative Name)\n「Ikari...」",
+        "after": "Rei Ayanami\n「Ikari...」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817584fa86e786dd86ee86e581c381c381c38176"
+      },
+      {
+        "id": "503:t_012:2",
+        "source_sha": "64468530aa",
+        "before": "Marida\n「Ensign Riddhe's pressure is reaching us through the\n　Banshee's psycoframe...!」",
+        "after": "Marida\n「Ensign Riddhe's pressure is reaching us through the\n　Banshee's Psycho-Frame...!」",
+        "encoded_hex": "86cc86dd86ee86e586e086dd0d0a817584f686ea86ef86e586e386ea81ae86d186e586e086e086e486e181b486ef81ae86ec86ee86e186ef86ef86f186ee86e181ae86e586ef81ae86ee86e186dd86df86e486e586ea86e381ae86f186ef81ae86f086e486ee86eb86f186e386e481ae86f086e486e10d0a814084f386dd86ea86ef86e486e186e181b486ef81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c381c381c381af8176"
+      },
+      {
+        "id": "520:t_2:372",
+        "source_sha": "06205acaca",
+        "before": "Amuro\n「Is the psycoframe reacting to Banagher's feelings!?」",
+        "after": "Amuro\n「Is the Psycho-Frame reacting to Banagher's feelings!?」",
+        "encoded_hex": "84f286e986f186ee86eb0d0a817584fa86ef81ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86ee86e186dd86df86f086e586ea86e381ae86f086eb81ae84f386dd86ea86dd86e386e486e186ee81b486ef81ae86e286e186e186e886e586ea86e386ef81af81ea8176"
+      },
+      {
+        "id": "521:t_009:0",
+        "source_sha": "a2b62efaad",
+        "before": "Kamille\n「The psycoframe's light has changed...!」",
+        "after": "Kamille\n「The Psycho-Frame's light has changed...!」",
+        "encoded_hex": "84fc86dd86e986e586e886e886e10d0a817586d386e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181b486ef81ae86e886e586e386e486f081ae86e486dd86ef81ae86df86e486dd86ea86e386e186e081c381c381c381af8176"
+      },
+      {
+        "id": "521:t_026:0",
+        "source_sha": "a2b62efaad",
+        "before": "Kamille\n「The psycoframe's light has changed...!」",
+        "after": "Kamille\n「The Psycho-Frame's light has changed...!」",
+        "encoded_hex": "84fc86dd86e986e586e886e886e10d0a817586d386e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181b486ef81ae86e886e586e386e486f081ae86e486dd86ef81ae86df86e486dd86ea86e386e186e081c381c381c381af8176"
+      },
+      {
+        "id": "557:t_003:10",
+        "source_sha": "35b5e40282",
+        "before": "Rei (Tentative Name)\n「Ikari?」",
+        "after": "Rei Ayanami\n「Ikari?」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817584fa86e786dd86ee86e581ea8176"
+      },
+      {
+        "id": "557:t_004:1",
+        "source_sha": "c88a203d7d",
+        "before": "Rei (Tentative Name)\n「Not yet.」",
+        "after": "Rei Ayanami\n「Not yet.」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817586cd86eb86f081ae86f586e186f081c38176"
+      },
+      {
+        "id": "557:t_008:0",
+        "source_sha": "aa877b6eca",
+        "before": "Rei (Tentative Name)\n「That's...」",
+        "after": "Rei Ayanami\n「That's...」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817586d386e486dd86f081b486ef81c381c381c38176"
+      },
+      {
+        "id": "568:t_1:14",
+        "source_sha": "85396e4068",
+        "before": "Rei (Tentative Name)\n「You've come back.」",
+        "after": "Rei Ayanami\n「You've come back.」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817586d886eb86f181b486f286e181ae86df86eb86e986e181ae86de86dd86df86e781c38176"
+      },
+      {
+        "id": "569:t_005:18",
+        "source_sha": "88c2fddc16",
+        "before": "Rei (Tentative Name)\n「Ikari...」",
+        "after": "Rei Ayanami\n「Ikari...」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817584fa86e786dd86ee86e581c381c381c38176"
+      },
+      {
+        "id": "569:t_006:2",
+        "source_sha": "3a9fa14f08",
+        "before": "Rei (Tentative Name)\n「This is what Ikari chose...」",
+        "after": "Rei Ayanami\n「This is what Ikari chose...」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817586d386e486e586ef81ae86e586ef81ae86f386e486dd86f081ae84fa86e786dd86ee86e581ae86df86e486eb86ef86e181c381c381c38176"
+      },
+      {
+        "id": "569:t_100:1",
+        "source_sha": "be1d8d7587",
+        "before": "Rei (Tentative Name)\n「Ikari...?」",
+        "after": "Rei Ayanami\n「Ikari...?」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817584fa86e786dd86ee86e581c381c381c381ea8176"
+      },
+      {
+        "id": "593:t_012:15",
+        "source_sha": "e01f247150",
+        "before": "Banagher\n「You're a Newtype, too! The light of Banshee's psycoframe\n　is coming from inside you!」",
+        "after": "Banagher\n「You're a Newtype, too! The light of Banshee's\n　Psycho-Frame is coming from inside you!」",
+        "encoded_hex": "84f386dd86ea86dd86e386e486e186ee0d0a817586d886eb86f181b486ee86e181ae86dd81ae86cd86e186f386f086f586ec86e181c181ae86f086eb86eb81af81ae86d386e486e181ae86e886e586e386e486f081ae86eb86e281ae84f386dd86ea86ef86e486e186e181b486ef0d0a814086cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86e586ef81ae86df86eb86e986e586ea86e381ae86e286ee86eb86e981ae86e586ea86ef86e586e086e181ae86f586eb86f181af8176"
+      },
+      {
+        "id": "593:t_024:8",
+        "source_sha": "500f5e6323",
+        "before": "Amuro\n「That's right. Feel them through Unicorn's psycoframe.」",
+        "after": "Amuro\n「That's right. Feel them through Unicorn's\n　Psycho-Frame.」",
+        "encoded_hex": "84f286e986f186ee86eb0d0a817586d386e486dd86f081b486ef81ae86ee86e586e386e486f081c381ae84f786e186e186e881ae86f086e486e186e981ae86f086e486ee86eb86f186e386e481ae86d486ea86e586df86eb86ee86ea81b486ef0d0a814086cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c38176"
+      },
+      {
+        "id": "593:t_028:12",
+        "source_sha": "e01f247150",
+        "before": "Banagher\n「You're a Newtype, too! The light of Banshee's psycoframe\n　is coming from inside you!」",
+        "after": "Banagher\n「You're a Newtype, too! The light of Banshee's\n　Psycho-Frame is coming from inside you!」",
+        "encoded_hex": "84f386dd86ea86dd86e386e486e186ee0d0a817586d886eb86f181b486ee86e181ae86dd81ae86cd86e186f386f086f586ec86e181c181ae86f086eb86eb81af81ae86d386e486e181ae86e886e586e386e486f081ae86eb86e281ae84f386dd86ea86ef86e486e186e181b486ef0d0a814086cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86e586ef81ae86df86eb86e986e586ea86e381ae86e286ee86eb86e981ae86e586ea86ef86e586e086e181ae86f586eb86f181af8176"
+      },
+      {
+        "id": "598:t_5:9",
+        "source_sha": "1f08222442",
+        "before": "Banagher\n「That is... the psycoframe...」",
+        "after": "Banagher\n「That is... the Psycho-Frame...」",
+        "encoded_hex": "84f386dd86ea86dd86e386e486e186ee0d0a817586d386e486dd86f081ae86e586ef81c381c381c381ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c381c381c38176"
+      },
+      {
+        "id": "629:t_103:0",
+        "source_sha": "c93e17d31c",
+        "before": "Banagher\n(Every time I make contact with them, I receive feedback\n　from the psycoframe...)",
+        "after": "Banagher\n(Every time I make contact with them, I receive feedback\n　from the Psycho-Frame...)",
+        "encoded_hex": "84f386dd86ea86dd86e386e486e186ee0d0a81b584f686f286e186ee86f581ae86f086e586e986e181ae84fa81ae86e986dd86e786e181ae86df86eb86ea86f086dd86df86f081ae86f386e586f086e481ae86f086e486e186e981c181ae84fa81ae86ee86e186df86e186e586f286e181ae86e286e186e186e086de86dd86df86e70d0a814086e286ee86eb86e981ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c381c381c381b6"
+      },
+      {
+        "id": "640:t_1:227",
+        "source_sha": "adafcc3dd7",
+        "before": "Rei (Tentative Name)\n「Are you sad?」",
+        "after": "Rei Ayanami\n「Are you sad?」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817584f286ee86e181ae86f586eb86f181ae86ef86dd86e081ea8176"
+      },
+      {
+        "id": "736:t_1:362",
+        "source_sha": "999b8d85e2",
+        "before": "Rei (Tentative Name)\n「Aren't you going to join everyone?」",
+        "after": "Rei Ayanami\n「Aren't you going to join everyone?」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817584f286ee86e186ea81b486f081ae86f586eb86f181ae86e386eb86e586ea86e381ae86f086eb81ae86e686eb86e586ea81ae86e186f286e186ee86f586eb86ea86e181ea8176"
+      },
+      {
+        "id": "736:t_1:364",
+        "source_sha": "2979842d71",
+        "before": "Rei (Tentative Name)\n「Don't you have a dream, Ikari?」",
+        "after": "Rei Ayanami\n「Don't you have a dream, Ikari?」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817584f586eb86ea81b486f081ae86f586eb86f181ae86e486dd86f286e181ae86dd81ae86e086ee86e186dd86e981c181ae84fa86e786dd86ee86e581ea8176"
+      },
+      {
+        "id": "753:t_021:0",
+        "source_sha": "683919b088",
+        "before": "Chan\n「The psycoframe... GN Particles, Fold Quartz and Z-Crystal\n　are gathering people's wills.」",
+        "after": "Chan\n「The Psycho-Frame... GN Particles, Fold Quartz and\n　Z-Crystal are gathering people's wills.」",
+        "encoded_hex": "84f486e486dd86ea0d0a817586d386e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c381c381c381ae84f886cd81ae86cf86dd86ee86f086e586df86e886e186ef81c181ae84f786eb86e886e081ae86d086f186dd86ee86f086f681ae86dd86ea86e00d0a814086d981c284f486ee86f586ef86f086dd86e881ae86dd86ee86e181ae86e386dd86f086e486e186ee86e586ea86e381ae86ec86e186eb86ec86e886e181b486ef81ae86f386e586e886e886ef81c38176"
+      },
+      {
+        "id": "753:t_142:1",
+        "source_sha": "b4be8bd1f2",
+        "before": "Rei (Tentative Name)\n「You mean... emptiness?」",
+        "after": "Rei Ayanami\n「You mean... emptiness?」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817586d886eb86f181ae86e986e186dd86ea81c381c381c381ae86e186e986ec86f086e586ea86e186ef86ef81ea8176"
+      },
+      {
+        "id": "753:t_142:4",
+        "source_sha": "20c53db873",
+        "before": "Rei (Tentative Name)\n「I'll be... human...」",
+        "after": "Rei Ayanami\n「I'll be... human...」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817584fa81b486e886e881ae86de86e181c381c381c381ae86e486f186e986dd86ea81c381c381c38176"
+      },
+      {
+        "id": "753:t_142:5",
+        "source_sha": "28c55a4819",
+        "before": "Rei (Tentative Name)\n「...But I have to do that myself...」",
+        "after": "Rei Ayanami\n「...But I have to do that myself...」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817581c381c381c384f386f186f081ae84fa81ae86e486dd86f286e181ae86f086eb81ae86e086eb81ae86f086e486dd86f081ae86e986f586ef86e186e886e281c381c381c38176"
+      },
+      {
+        "id": "753:t_142:7",
+        "source_sha": "d8ca559db5",
+        "before": "Rei (Tentative Name)\n「I'm not a doll...」",
+        "after": "Rei Ayanami\n「I'm not a doll...」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817584fa81b486e981ae86ea86eb86f081ae86dd81ae86e086eb86e886e881c381c381c38176"
+      },
+      {
+        "id": "758:t_1:352",
+        "source_sha": "f847b42196",
+        "before": "Rei (Tentative Name)\n「We came back with the EVAs.」",
+        "after": "Rei Ayanami\n「We came back with the EVAs.」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817586d686e181ae86df86dd86e986e181ae86de86dd86df86e781ae86f386e586f086e481ae86f086e486e181ae84f686d584f286ef81c38176"
+      },
+      {
+        "id": "758:t_1:379",
+        "source_sha": "1115f99d91",
+        "before": "Rei (Tentative Name)\n「That's for you to decide.」",
+        "after": "Rei Ayanami\n「That's for you to decide.」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817586d386e486dd86f081b486ef81ae86e286eb86ee81ae86f586eb86f181ae86f086eb81ae86e086e186df86e586e086e181c38176"
+      },
+      {
+        "id": "853:t_90:3",
+        "source_sha": "e99ae43841",
+        "before": "AG\n「Happy Ace Pilot! Congratulations, Rei (Tentative Name)!」",
+        "after": "AG\n「Happy Ace Pilot! Congratulations, Rei Ayanami!」",
+        "encoded_hex": "84f284f80d0a817584f986dd86ec86ec86f581ae84f286df86e181ae86cf86e586e886eb86f081af81ae84f486eb86ea86e386ee86dd86f086f186e886dd86f086e586eb86ea86ef81c181ae86d186e186e581ae84f286f586dd86ea86dd86e986e581af8176"
+      },
+      {
+        "id": "853:t_90:4",
+        "source_sha": "4b39e02fb0",
+        "before": "Rei (Tentative Name)\n「.........」",
+        "after": "Rei Ayanami\n「.........」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817581c381c381c381c381c381c381c381c381c38176"
+      },
+      {
+        "id": "853:t_90:6",
+        "source_sha": "3cf5f241b8",
+        "before": "Rei (Tentative Name)\n「What would Rei Ayanami do... at a time like this?」",
+        "after": "Rei Ayanami\n「What would Rei Ayanami do... at a time like this?」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817586d686e486dd86f081ae86f386eb86f186e886e081ae86d186e186e581ae84f286f586dd86ea86dd86e986e581ae86e086eb81c381c381c381ae86dd86f081ae86dd81ae86f086e586e986e181ae86e886e586e786e181ae86f086e486e586ef81ea8176"
+      },
+      {
+        "id": "853:t_90:7",
+        "source_sha": "71ecc5e668",
+        "before": "AG\n「Perhaps thinking about that for yourself is the challenge\n　you must take on from now on, Rei (Tentative Name).」",
+        "after": "AG\n「Perhaps thinking about that for yourself is the challenge\n　you must take on from now on, Rei Ayanami.」",
+        "encoded_hex": "84f284f80d0a817586cf86e186ee86e486dd86ec86ef81ae86f086e486e586ea86e786e586ea86e381ae86dd86de86eb86f186f081ae86f086e486dd86f081ae86e286eb86ee81ae86f586eb86f186ee86ef86e186e886e281ae86e586ef81ae86f086e486e181ae86df86e486dd86e886e886e186ea86e386e10d0a814086f586eb86f181ae86e986f186ef86f081ae86f086dd86e786e181ae86eb86ea81ae86e286ee86eb86e981ae86ea86eb86f381ae86eb86ea81c181ae86d186e186e581ae84f286f586dd86ea86dd86e986e581c38176"
+      },
+      {
+        "id": "853:t_90:8",
+        "source_sha": "6aff53107e",
+        "before": "Rei (Tentative Name)\n「It is my challenge?」",
+        "after": "Rei Ayanami\n「It is my challenge?」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817584fa86f081ae86e586ef81ae86e986f581ae86df86e486dd86e886e886e186ea86e386e181ea8176"
+      },
+      {
+        "id": "853:t_90:10",
+        "source_sha": "8a041cd05a",
+        "before": "Rei (Tentative Name)\n「I'll try...」",
+        "after": "Rei Ayanami\n「I'll try...」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817584fa81b486e886e881ae86f086ee86f581c381c381c38176"
+      },
+      {
+        "id": "861:t_052:4",
+        "source_sha": "11d4bddd21",
+        "before": "Rei (Tentative Name)\n「If that's an order, I'll do it.」",
+        "after": "Rei Ayanami\n「If that's an order, I'll do it.」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817584fa86e281ae86f086e486dd86f081b486ef81ae86dd86ea81ae86eb86ee86e086e186ee81c181ae84fa81b486e886e881ae86e086eb81ae86e586f081c38176"
+      },
+      {
+        "id": "861:t_052:6",
+        "source_sha": "4b39e02fb0",
+        "before": "Rei (Tentative Name)\n「.........」",
+        "after": "Rei Ayanami\n「.........」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817581c381c381c381c381c381c381c381c381c38176"
+      },
+      {
+        "id": "861:t_052:7",
+        "source_sha": "a239efb21d",
+        "before": "Rei (Tentative Name)\n「What would Rei (Tentative Name) do at a time like this?」",
+        "after": "Rei Ayanami\n「What would Rei Ayanami do at a time like this?」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817586d686e486dd86f081ae86f386eb86f186e886e081ae86d186e186e581ae84f286f586dd86ea86dd86e986e581ae86e086eb81ae86dd86f081ae86dd81ae86f086e586e986e181ae86e886e586e786e181ae86f086e486e586ef81ea8176"
+      },
+      {
+        "id": "861:t_052:9",
+        "source_sha": "bbca95a907",
+        "before": "Rei (Tentative Name)\n「I.........」",
+        "after": "Rei Ayanami\n「I.........」",
+        "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e50d0a817584fa81c381c381c381c381c381c381c381c381c38176"
+      }
+    ],
+    "members": 26,
+    "unrelated_script_bytes_preserved": true
+  },
+  "library": {
+    "changed_members": 19,
+    "records": [
+      {
+        "archive": "MTZKN_PT.CPK",
+        "id": 82,
+        "source_sha256": "ebf8838d5c6b7d70026454282513c63765f6ed8fd18fea0cd7f11aa6b4dab730",
+        "fields": {
+          "DSCR": {
+            "text": "　A Newtype pilot belonging to the Earth Federation Forces' Londo Bell unit.\nHis rank is Captain.\n　In the One Year War, he rode the RX-78 Gundam into numerous battles,\ngrowing as a Newtype and leaving behind a legendary combat record.\n　But after the war, the Earth Federation viewed his abilities with suspicion,\nand forced him to live under virtual house arrest. Even so, during the Gryps\nWar he joined Karaba, the AEUG's support organization, and fought the\nTitans.\n　After the First Neo Zeon War, he belonged to Londo Bell, the Federation\nforces' independent outside unit. He fought the Neo Zeon forces led by Char\nAznable, his former comrade and now bitter enemy.\n　At the time of the One Year War he was an introverted, naive boy, but\nthrough the war he met many people, and through his many experiences\ngrew tremendously as a person.\n　In the Second Neo Zeon War, he attempts to stop Axis from falling to Earth\nusing the Nu Gundam, which he himself helped design and develop. Through\nthe supernatural power of the Psycho-Frame, he succeeds in pushing Axis\nback, but in doing so goes missing along with Char, vanishing from history.",
+            "encoded_hex": "814084f281ae86cd86e186f386f086f586ec86e181ae86ec86e586e886eb86f081ae86de86e186e886eb86ea86e386e586ea86e381ae86f086eb81ae86f086e486e181ae84f686dd86ee86f086e481ae84f786e186e086e186ee86dd86f086e586eb86ea81ae84f786eb86ee86df86e186ef81b481ae86cb86eb86ea86e086eb81ae84f386e186e886e881ae86f186ea86e586f081c30a84f986e586ef81ae86ee86dd86ea86e781ae86e586ef81ae84f486dd86ec86f086dd86e586ea81c30a814084fa86ea81ae86f086e486e181ae86ce86ea86e181ae86d886e186dd86ee81ae86d686dd86ee81c181ae86e486e181ae86ee86eb86e086e181ae86f086e486e181ae86d186d781c281d381d481ae84f886f186ea86e086dd86e981ae86e586ea86f086eb81ae86ea86f186e986e186ee86eb86f186ef81ae86de86dd86f086f086e886e186ef81c10a86e386ee86eb86f386e586ea86e381ae86dd86ef81ae86dd81ae86cd86e186f386f086f586ec86e181ae86dd86ea86e081ae86e886e186dd86f286e586ea86e381ae86de86e186e486e586ea86e081ae86dd81ae86e886e186e386e186ea86e086dd86ee86f581ae86df86eb86e986de86dd86f081ae86ee86e186df86eb86ee86e081c30a814084f386f186f081ae86dd86e286f086e186ee81ae86f086e486e181ae86f386dd86ee81c181ae86f086e486e181ae84f686dd86ee86f086e481ae84f786e186e086e186ee86dd86f086e586eb86ea81ae86f286e586e186f386e186e081ae86e486e586ef81ae86dd86de86e586e886e586f086e586e186ef81ae86f386e586f086e481ae86ef86f186ef86ec86e586df86e586eb86ea81c10a86dd86ea86e081ae86e286eb86ee86df86e186e081ae86e486e586e981ae86f086eb81ae86e886e586f286e181ae86f186ea86e086e186ee81ae86f286e586ee86f086f186dd86e881ae86e486eb86f186ef86e181ae86dd86ee86ee86e186ef86f081c381ae84f686f286e186ea81ae86ef86eb81c181ae86e086f186ee86e586ea86e381ae86f086e486e181ae84f886ee86f586ec86ef0a86d686dd86ee81ae86e486e181ae86e686eb86e586ea86e186e081ae84fc86dd86ee86dd86de86dd81c181ae86f086e486e181ae84f284f686d484f881b486ef81ae86ef86f186ec86ec86eb86ee86f081ae86eb86ee86e386dd86ea86e586f686dd86f086e586eb86ea81c181ae86dd86ea86e081ae86e286eb86f186e386e486f081ae86f086e486e10a86d386e586f086dd86ea86ef81c30a814084f286e286f086e186ee81ae86f086e486e181ae84f786e586ee86ef86f081ae86cd86e186eb81ae86d986e186eb86ea81ae86d686dd86ee81c181ae86e486e181ae86de86e186e886eb86ea86e386e186e081ae86f086eb81ae86cb86eb86ea86e086eb81ae84f386e186e886e881c181ae86f086e486e181ae84f786e186e086e186ee86dd86f086e586eb86ea0a86e286eb86ee86df86e186ef81b481ae86e586ea86e086e186ec86e186ea86e086e186ea86f081ae86eb86f186f086ef86e586e086e181ae86f186ea86e586f081c381ae84f986e181ae86e286eb86f186e386e486f081ae86f086e486e181ae86cd86e186eb81ae86d986e186eb86ea81ae86e286eb86ee86df86e186ef81ae86e886e186e081ae86de86f581ae84f486e486dd86ee0a84f286f686ea86dd86de86e886e181c181ae86e486e586ef81ae86e286eb86ee86e986e186ee81ae86df86eb86e986ee86dd86e086e181ae86dd86ea86e081ae86ea86eb86f381ae86de86e586f086f086e186ee81ae86e186ea86e186e986f581c30a814084f286f081ae86f086e486e181ae86f086e586e986e181ae86eb86e281ae86f086e486e181ae86ce86ea86e181ae86d886e186dd86ee81ae86d686dd86ee81ae86e486e181ae86f386dd86ef81ae86dd86ea81ae86e586ea86f086ee86eb86f286e186ee86f086e186e081c181ae86ea86dd86e586f286e181ae86de86eb86f581c181ae86de86f186f00a86f086e486ee86eb86f186e386e481ae86f086e486e181ae86f386dd86ee81ae86e486e181ae86e986e186f081ae86e986dd86ea86f581ae86ec86e186eb86ec86e886e181c181ae86dd86ea86e081ae86f086e486ee86eb86f186e386e481ae86e486e586ef81ae86e986dd86ea86f581ae86e186f486ec86e186ee86e586e186ea86df86e186ef0a86e386ee86e186f381ae86f086ee86e186e986e186ea86e086eb86f186ef86e886f581ae86dd86ef81ae86dd81ae86ec86e186ee86ef86eb86ea81c30a814084fa86ea81ae86f086e486e181ae86d286e186df86eb86ea86e081ae86cd86e186eb81ae86d986e186eb86ea81ae86d686dd86ee81c181ae86e486e181ae86dd86f086f086e186e986ec86f086ef81ae86f086eb81ae86ef86f086eb86ec81ae84f286f486e586ef81ae86e286ee86eb86e981ae86e286dd86e886e886e586ea86e381ae86f086eb81ae84f686dd86ee86f086e40a86f186ef86e586ea86e381ae86f086e486e181ae86cd86f181ae84f886f186ea86e086dd86e981c181ae86f386e486e586df86e481ae86e486e181ae86e486e586e986ef86e186e886e281ae86e486e186e886ec86e186e081ae86e086e186ef86e586e386ea81ae86dd86ea86e081ae86e086e186f286e186e886eb86ec81c381ae86d386e486ee86eb86f186e386e40a86f086e486e181ae86ef86f186ec86e186ee86ea86dd86f086f186ee86dd86e881ae86ec86eb86f386e186ee81ae86eb86e281ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86e486e181ae86ef86f186df86df86e186e186e086ef81ae86e586ea81ae86ec86f186ef86e486e586ea86e381ae84f286f486e586ef0a86de86dd86df86e781c181ae86de86f186f081ae86e586ea81ae86e086eb86e586ea86e381ae86ef86eb81ae86e386eb86e186ef81ae86e986e586ef86ef86e586ea86e381ae86dd86e886eb86ea86e381ae86f386e586f086e481ae84f486e486dd86ee81c181ae86f286dd86ea86e586ef86e486e586ea86e381ae86e286ee86eb86e981ae86e486e586ef86f086eb86ee86f581c3"
+          },
+          "DSC2": {
+            "text": "　A Newtype pilot belonging to the Earth Federation Forces' Londo Bell unit.\nHis rank is Captain.\n　In the One Year War, he rode the RX-78 Gundam into numerous battles,\ngrowing as a Newtype and leaving behind a legendary combat record.\n　But after the war, the Earth Federation viewed his abilities with suspicion,\nand forced him to live under virtual house arrest. Even so, during the Gryps\nWar he joined Karaba, the AEUG's support organization, and fought the\nTitans.\n　After the First Neo Zeon War, he belonged to Londo Bell, the Federation\nforces' independent outside unit. He fought the Neo Zeon forces led by Char\nAznable, his former comrade and now bitter enemy.\n　At the time of the One Year War he was an introverted, naive boy, but\nthrough the war he met many people, and through his many experiences\ngrew tremendously as a person.\n　In the Second Neo Zeon War, he attempts to stop Axis from falling to Earth\nusing the Nu Gundam, which he himself helped design and develop. Through\nthe supernatural power of the Psycho-Frame, he succeeds in pushing Axis\nback, but in doing so goes missing along with Char, vanishing from history.",
+            "encoded_hex": "814084f281ae86cd86e186f386f086f586ec86e181ae86ec86e586e886eb86f081ae86de86e186e886eb86ea86e386e586ea86e381ae86f086eb81ae86f086e486e181ae84f686dd86ee86f086e481ae84f786e186e086e186ee86dd86f086e586eb86ea81ae84f786eb86ee86df86e186ef81b481ae86cb86eb86ea86e086eb81ae84f386e186e886e881ae86f186ea86e586f081c30a84f986e586ef81ae86ee86dd86ea86e781ae86e586ef81ae84f486dd86ec86f086dd86e586ea81c30a814084fa86ea81ae86f086e486e181ae86ce86ea86e181ae86d886e186dd86ee81ae86d686dd86ee81c181ae86e486e181ae86ee86eb86e086e181ae86f086e486e181ae86d186d781c281d381d481ae84f886f186ea86e086dd86e981ae86e586ea86f086eb81ae86ea86f186e986e186ee86eb86f186ef81ae86de86dd86f086f086e886e186ef81c10a86e386ee86eb86f386e586ea86e381ae86dd86ef81ae86dd81ae86cd86e186f386f086f586ec86e181ae86dd86ea86e081ae86e886e186dd86f286e586ea86e381ae86de86e186e486e586ea86e081ae86dd81ae86e886e186e386e186ea86e086dd86ee86f581ae86df86eb86e986de86dd86f081ae86ee86e186df86eb86ee86e081c30a814084f386f186f081ae86dd86e286f086e186ee81ae86f086e486e181ae86f386dd86ee81c181ae86f086e486e181ae84f686dd86ee86f086e481ae84f786e186e086e186ee86dd86f086e586eb86ea81ae86f286e586e186f386e186e081ae86e486e586ef81ae86dd86de86e586e886e586f086e586e186ef81ae86f386e586f086e481ae86ef86f186ef86ec86e586df86e586eb86ea81c10a86dd86ea86e081ae86e286eb86ee86df86e186e081ae86e486e586e981ae86f086eb81ae86e886e586f286e181ae86f186ea86e086e186ee81ae86f286e586ee86f086f186dd86e881ae86e486eb86f186ef86e181ae86dd86ee86ee86e186ef86f081c381ae84f686f286e186ea81ae86ef86eb81c181ae86e086f186ee86e586ea86e381ae86f086e486e181ae84f886ee86f586ec86ef0a86d686dd86ee81ae86e486e181ae86e686eb86e586ea86e186e081ae84fc86dd86ee86dd86de86dd81c181ae86f086e486e181ae84f284f686d484f881b486ef81ae86ef86f186ec86ec86eb86ee86f081ae86eb86ee86e386dd86ea86e586f686dd86f086e586eb86ea81c181ae86dd86ea86e081ae86e286eb86f186e386e486f081ae86f086e486e10a86d386e586f086dd86ea86ef81c30a814084f286e286f086e186ee81ae86f086e486e181ae84f786e586ee86ef86f081ae86cd86e186eb81ae86d986e186eb86ea81ae86d686dd86ee81c181ae86e486e181ae86de86e186e886eb86ea86e386e186e081ae86f086eb81ae86cb86eb86ea86e086eb81ae84f386e186e886e881c181ae86f086e486e181ae84f786e186e086e186ee86dd86f086e586eb86ea0a86e286eb86ee86df86e186ef81b481ae86e586ea86e086e186ec86e186ea86e086e186ea86f081ae86eb86f186f086ef86e586e086e181ae86f186ea86e586f081c381ae84f986e181ae86e286eb86f186e386e486f081ae86f086e486e181ae86cd86e186eb81ae86d986e186eb86ea81ae86e286eb86ee86df86e186ef81ae86e886e186e081ae86de86f581ae84f486e486dd86ee0a84f286f686ea86dd86de86e886e181c181ae86e486e586ef81ae86e286eb86ee86e986e186ee81ae86df86eb86e986ee86dd86e086e181ae86dd86ea86e081ae86ea86eb86f381ae86de86e586f086f086e186ee81ae86e186ea86e186e986f581c30a814084f286f081ae86f086e486e181ae86f086e586e986e181ae86eb86e281ae86f086e486e181ae86ce86ea86e181ae86d886e186dd86ee81ae86d686dd86ee81ae86e486e181ae86f386dd86ef81ae86dd86ea81ae86e586ea86f086ee86eb86f286e186ee86f086e186e081c181ae86ea86dd86e586f286e181ae86de86eb86f581c181ae86de86f186f00a86f086e486ee86eb86f186e386e481ae86f086e486e181ae86f386dd86ee81ae86e486e181ae86e986e186f081ae86e986dd86ea86f581ae86ec86e186eb86ec86e886e181c181ae86dd86ea86e081ae86f086e486ee86eb86f186e386e481ae86e486e586ef81ae86e986dd86ea86f581ae86e186f486ec86e186ee86e586e186ea86df86e186ef0a86e386ee86e186f381ae86f086ee86e186e986e186ea86e086eb86f186ef86e886f581ae86dd86ef81ae86dd81ae86ec86e186ee86ef86eb86ea81c30a814084fa86ea81ae86f086e486e181ae86d286e186df86eb86ea86e081ae86cd86e186eb81ae86d986e186eb86ea81ae86d686dd86ee81c181ae86e486e181ae86dd86f086f086e186e986ec86f086ef81ae86f086eb81ae86ef86f086eb86ec81ae84f286f486e586ef81ae86e286ee86eb86e981ae86e286dd86e886e886e586ea86e381ae86f086eb81ae84f686dd86ee86f086e40a86f186ef86e586ea86e381ae86f086e486e181ae86cd86f181ae84f886f186ea86e086dd86e981c181ae86f386e486e586df86e481ae86e486e181ae86e486e586e986ef86e186e886e281ae86e486e186e886ec86e186e081ae86e086e186ef86e586e386ea81ae86dd86ea86e081ae86e086e186f286e186e886eb86ec81c381ae86d386e486ee86eb86f186e386e40a86f086e486e181ae86ef86f186ec86e186ee86ea86dd86f086f186ee86dd86e881ae86ec86eb86f386e186ee81ae86eb86e281ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86e486e181ae86ef86f186df86df86e186e186e086ef81ae86e586ea81ae86ec86f186ef86e486e586ea86e381ae84f286f486e586ef0a86de86dd86df86e781c181ae86de86f186f081ae86e586ea81ae86e086eb86e586ea86e381ae86ef86eb81ae86e386eb86e186ef81ae86e986e586ef86ef86e586ea86e381ae86dd86e886eb86ea86e381ae86f386e586f086e481ae84f486e486dd86ee81c181ae86f286dd86ea86e586ef86e486e586ea86e381ae86e286ee86eb86e981ae86e486e586ef86f086eb86ee86f581c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_PT.CPK",
+        "id": 83,
+        "source_sha256": "d0cc5953f92c6e9021736cc20a083e5f451836b58df8614bb44a4ad6b7d557b3",
+        "fields": {
+          "DSCR": {
+            "text": "　Supreme commander of Neo Zeon.\n　His real name is Casval Rem Deikun. He is the orphaned son of Zeon Zum\nDeikun, who was murdered by the Zabi family. In the One Year War he won\nfame as the 'Red Comet' for his outstanding tactical eye and mobile suit\npiloting. In the Gryps War he called himself Quattro Bajeena and fought to\noverthrow the Titans, but disappeared after his duel with Haman during the\nbattle over the Colony Laser.\n　However, three years after the end of the First Neo Zeon War, he\nreappears in the Earth Sphere leading a reborn Neo Zeon. The Spacenoids,\nsuffering under the Earth Federation's oppressive rule, welcomed him with\noverwhelming joy, and many colonies came to cooperate with Neo Zeon.\n　As the supreme commander of Neo Zeon, he wages war against the Earth\nFederation through political maneuvering and scheming. But Lalah Sune still\nlives on in his heart even now, and it is because of her that he wishes to\nsettle his score with Amuro, 14 years in the making.\n　And then, to drive humanity from the Earth, he carries out the Earth\ncooling operation. He faces his final battle with Amuro on the stage of the\nfalling Axis, and amid the fighting, he is enveloped in the light of the\nPsycho-Frame and goes missing along with Amuro.",
+            "encoded_hex": "814086d286f186ec86ee86e186e986e181ae86df86eb86e986e986dd86ea86e086e186ee81ae86eb86e281ae86cd86e186eb81ae86d986e186eb86ea81c30a814084f986e586ef81ae86ee86e186dd86e881ae86ea86dd86e986e181ae86e586ef81ae84f486dd86ef86f286dd86e881ae86d186e186e981ae84f586e186e586e786f186ea81c381ae84f986e181ae86e586ef81ae86f086e486e181ae86eb86ee86ec86e486dd86ea86e186e081ae86ef86eb86ea81ae86eb86e281ae86d986e186eb86ea81ae86d986f186e90a84f586e186e586e786f186ea81c181ae86f386e486eb81ae86f386dd86ef81ae86e986f186ee86e086e186ee86e186e081ae86de86f581ae86f086e486e181ae86d986dd86de86e581ae86e286dd86e986e586e886f581c381ae84fa86ea81ae86f086e486e181ae86ce86ea86e181ae86d886e186dd86ee81ae86d686dd86ee81ae86e486e181ae86f386eb86ea0a86e286dd86e986e181ae86dd86ef81ae86f086e486e181ae81b486d186e186e081ae84f486eb86e986e186f081b481ae86e286eb86ee81ae86e486e586ef81ae86eb86f186f086ef86f086dd86ea86e086e586ea86e381ae86f086dd86df86f086e586df86dd86e881ae86e186f586e181ae86dd86ea86e081ae86e986eb86de86e586e886e181ae86ef86f186e586f00a86ec86e586e886eb86f086e586ea86e381c381ae84fa86ea81ae86f086e486e181ae84f886ee86f586ec86ef81ae86d686dd86ee81ae86e486e181ae86df86dd86e886e886e186e081ae86e486e586e986ef86e186e886e281ae86d086f186dd86f086f086ee86eb81ae84f386dd86e686e186e186ea86dd81ae86dd86ea86e081ae86e286eb86f186e386e486f081ae86f086eb0a86eb86f286e186ee86f086e486ee86eb86f381ae86f086e486e181ae86d386e586f086dd86ea86ef81c181ae86de86f186f081ae86e086e586ef86dd86ec86ec86e186dd86ee86e186e081ae86dd86e286f086e186ee81ae86e486e586ef81ae86e086f186e186e881ae86f386e586f086e481ae84f986dd86e986dd86ea81ae86e086f186ee86e586ea86e381ae86f086e486e10a86de86dd86f086f086e886e181ae86eb86f286e186ee81ae86f086e486e181ae84f486eb86e886eb86ea86f581ae86cb86dd86ef86e186ee81c30a814084f986eb86f386e186f286e186ee81c181ae86f086e486ee86e186e181ae86f586e186dd86ee86ef81ae86dd86e286f086e186ee81ae86f086e486e181ae86e186ea86e081ae86eb86e281ae86f086e486e181ae84f786e586ee86ef86f081ae86cd86e186eb81ae86d986e186eb86ea81ae86d686dd86ee81c181ae86e486e10a86ee86e186dd86ec86ec86e186dd86ee86ef81ae86e586ea81ae86f086e486e181ae84f686dd86ee86f086e481ae86d286ec86e486e186ee86e181ae86e886e186dd86e086e586ea86e381ae86dd81ae86ee86e186de86eb86ee86ea81ae86cd86e186eb81ae86d986e186eb86ea81c381ae86d386e486e181ae86d286ec86dd86df86e186ea86eb86e586e086ef81c10a86ef86f186e286e286e186ee86e586ea86e381ae86f186ea86e086e186ee81ae86f086e486e181ae84f686dd86ee86f086e481ae84f786e186e086e186ee86dd86f086e586eb86ea81b486ef81ae86eb86ec86ec86ee86e186ef86ef86e586f286e181ae86ee86f186e886e181c181ae86f386e186e886df86eb86e986e186e081ae86e486e586e981ae86f386e586f086e40a86eb86f286e186ee86f386e486e186e886e986e586ea86e381ae86e686eb86f581c181ae86dd86ea86e081ae86e986dd86ea86f581ae86df86eb86e886eb86ea86e586e186ef81ae86df86dd86e986e181ae86f086eb81ae86df86eb86eb86ec86e186ee86dd86f086e181ae86f386e586f086e481ae86cd86e186eb81ae86d986e186eb86ea81c30a814084f286ef81ae86f086e486e181ae86ef86f186ec86ee86e186e986e181ae86df86eb86e986e986dd86ea86e086e186ee81ae86eb86e281ae86cd86e186eb81ae86d986e186eb86ea81c181ae86e486e181ae86f386dd86e386e186ef81ae86f386dd86ee81ae86dd86e386dd86e586ea86ef86f081ae86f086e486e181ae84f686dd86ee86f086e40a84f786e186e086e186ee86dd86f086e586eb86ea81ae86f086e486ee86eb86f186e386e481ae86ec86eb86e886e586f086e586df86dd86e881ae86e986dd86ea86e186f186f286e186ee86e586ea86e381ae86dd86ea86e081ae86ef86df86e486e186e986e586ea86e381c381ae84f386f186f081ae86cb86dd86e886dd86e481ae86d286f186ea86e181ae86ef86f086e586e886e80a86e886e586f286e186ef81ae86eb86ea81ae86e586ea81ae86e486e586ef81ae86e486e186dd86ee86f081ae86e186f286e186ea81ae86ea86eb86f381c181ae86dd86ea86e081ae86e586f081ae86e586ef81ae86de86e186df86dd86f186ef86e181ae86eb86e281ae86e486e186ee81ae86f086e486dd86f081ae86e486e181ae86f386e586ef86e486e186ef81ae86f086eb0a86ef86e186f086f086e886e181ae86e486e586ef81ae86ef86df86eb86ee86e181ae86f386e586f086e481ae84f286e986f186ee86eb81c181ae81c681d081ae86f586e186dd86ee86ef81ae86e586ea81ae86f086e486e181ae86e986dd86e786e586ea86e381c30a814084f286ea86e081ae86f086e486e186ea81c181ae86f086eb81ae86e086ee86e586f286e181ae86e486f186e986dd86ea86e586f086f581ae86e286ee86eb86e981ae86f086e486e181ae84f686dd86ee86f086e481c181ae86e486e181ae86df86dd86ee86ee86e586e186ef81ae86eb86f186f081ae86f086e486e181ae84f686dd86ee86f086e40a86df86eb86eb86e886e586ea86e381ae86eb86ec86e186ee86dd86f086e586eb86ea81c381ae84f986e181ae86e286dd86df86e186ef81ae86e486e586ef81ae86e286e586ea86dd86e881ae86de86dd86f086f086e886e181ae86f386e586f086e481ae84f286e986f186ee86eb81ae86eb86ea81ae86f086e486e181ae86ef86f086dd86e386e181ae86eb86e281ae86f086e486e10a86e286dd86e886e886e586ea86e381ae84f286f486e586ef81c181ae86dd86ea86e081ae86dd86e986e586e081ae86f086e486e181ae86e286e586e386e486f086e586ea86e381c181ae86e486e181ae86e586ef81ae86e186ea86f286e186e886eb86ec86e186e081ae86e586ea81ae86f086e486e181ae86e886e586e386e486f081ae86eb86e281ae86f086e486e10a86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86dd86ea86e081ae86e386eb86e186ef81ae86e986e586ef86ef86e586ea86e381ae86dd86e886eb86ea86e381ae86f386e586f086e481ae84f286e986f186ee86eb81c3"
+          },
+          "DSC2": {
+            "text": "　Supreme commander of Neo Zeon.\n　His real name is Casval Rem Deikun. He is the orphaned son of Zeon Zum\nDeikun, who was murdered by the Zabi family. In the One Year War he won\nfame as the 'Red Comet' for his outstanding tactical eye and mobile suit\npiloting. In the Gryps War he called himself Quattro Bajeena and fought to\noverthrow the Titans, but disappeared after his duel with Haman during the\nbattle over the Colony Laser.\n　However, three years after the end of the First Neo Zeon War, he\nreappears in the Earth Sphere leading a reborn Neo Zeon. The Spacenoids,\nsuffering under the Earth Federation's oppressive rule, welcomed him with\noverwhelming joy, and many colonies came to cooperate with Neo Zeon.\n　As the supreme commander of Neo Zeon, he wages war against the Earth\nFederation through political maneuvering and scheming. But Lalah Sune still\nlives on in his heart even now, and it is because of her that he wishes to\nsettle his score with Amuro, 14 years in the making.\n　And then, to drive humanity from the Earth, he carries out the Earth\ncooling operation. He faces his final battle with Amuro on the stage of the\nfalling Axis, and amid the fighting, he is enveloped in the light of the\nPsycho-Frame and goes missing along with Amuro.",
+            "encoded_hex": "814086d286f186ec86ee86e186e986e181ae86df86eb86e986e986dd86ea86e086e186ee81ae86eb86e281ae86cd86e186eb81ae86d986e186eb86ea81c30a814084f986e586ef81ae86ee86e186dd86e881ae86ea86dd86e986e181ae86e586ef81ae84f486dd86ef86f286dd86e881ae86d186e186e981ae84f586e186e586e786f186ea81c381ae84f986e181ae86e586ef81ae86f086e486e181ae86eb86ee86ec86e486dd86ea86e186e081ae86ef86eb86ea81ae86eb86e281ae86d986e186eb86ea81ae86d986f186e90a84f586e186e586e786f186ea81c181ae86f386e486eb81ae86f386dd86ef81ae86e986f186ee86e086e186ee86e186e081ae86de86f581ae86f086e486e181ae86d986dd86de86e581ae86e286dd86e986e586e886f581c381ae84fa86ea81ae86f086e486e181ae86ce86ea86e181ae86d886e186dd86ee81ae86d686dd86ee81ae86e486e181ae86f386eb86ea0a86e286dd86e986e181ae86dd86ef81ae86f086e486e181ae81b486d186e186e081ae84f486eb86e986e186f081b481ae86e286eb86ee81ae86e486e586ef81ae86eb86f186f086ef86f086dd86ea86e086e586ea86e381ae86f086dd86df86f086e586df86dd86e881ae86e186f586e181ae86dd86ea86e081ae86e986eb86de86e586e886e181ae86ef86f186e586f00a86ec86e586e886eb86f086e586ea86e381c381ae84fa86ea81ae86f086e486e181ae84f886ee86f586ec86ef81ae86d686dd86ee81ae86e486e181ae86df86dd86e886e886e186e081ae86e486e586e986ef86e186e886e281ae86d086f186dd86f086f086ee86eb81ae84f386dd86e686e186e186ea86dd81ae86dd86ea86e081ae86e286eb86f186e386e486f081ae86f086eb0a86eb86f286e186ee86f086e486ee86eb86f381ae86f086e486e181ae86d386e586f086dd86ea86ef81c181ae86de86f186f081ae86e086e586ef86dd86ec86ec86e186dd86ee86e186e081ae86dd86e286f086e186ee81ae86e486e586ef81ae86e086f186e186e881ae86f386e586f086e481ae84f986dd86e986dd86ea81ae86e086f186ee86e586ea86e381ae86f086e486e10a86de86dd86f086f086e886e181ae86eb86f286e186ee81ae86f086e486e181ae84f486eb86e886eb86ea86f581ae86cb86dd86ef86e186ee81c30a814084f986eb86f386e186f286e186ee81c181ae86f086e486ee86e186e181ae86f586e186dd86ee86ef81ae86dd86e286f086e186ee81ae86f086e486e181ae86e186ea86e081ae86eb86e281ae86f086e486e181ae84f786e586ee86ef86f081ae86cd86e186eb81ae86d986e186eb86ea81ae86d686dd86ee81c181ae86e486e10a86ee86e186dd86ec86ec86e186dd86ee86ef81ae86e586ea81ae86f086e486e181ae84f686dd86ee86f086e481ae86d286ec86e486e186ee86e181ae86e886e186dd86e086e586ea86e381ae86dd81ae86ee86e186de86eb86ee86ea81ae86cd86e186eb81ae86d986e186eb86ea81c381ae86d386e486e181ae86d286ec86dd86df86e186ea86eb86e586e086ef81c10a86ef86f186e286e286e186ee86e586ea86e381ae86f186ea86e086e186ee81ae86f086e486e181ae84f686dd86ee86f086e481ae84f786e186e086e186ee86dd86f086e586eb86ea81b486ef81ae86eb86ec86ec86ee86e186ef86ef86e586f286e181ae86ee86f186e886e181c181ae86f386e186e886df86eb86e986e186e081ae86e486e586e981ae86f386e586f086e40a86eb86f286e186ee86f386e486e186e886e986e586ea86e381ae86e686eb86f581c181ae86dd86ea86e081ae86e986dd86ea86f581ae86df86eb86e886eb86ea86e586e186ef81ae86df86dd86e986e181ae86f086eb81ae86df86eb86eb86ec86e186ee86dd86f086e181ae86f386e586f086e481ae86cd86e186eb81ae86d986e186eb86ea81c30a814084f286ef81ae86f086e486e181ae86ef86f186ec86ee86e186e986e181ae86df86eb86e986e986dd86ea86e086e186ee81ae86eb86e281ae86cd86e186eb81ae86d986e186eb86ea81c181ae86e486e181ae86f386dd86e386e186ef81ae86f386dd86ee81ae86dd86e386dd86e586ea86ef86f081ae86f086e486e181ae84f686dd86ee86f086e40a84f786e186e086e186ee86dd86f086e586eb86ea81ae86f086e486ee86eb86f186e386e481ae86ec86eb86e886e586f086e586df86dd86e881ae86e986dd86ea86e186f186f286e186ee86e586ea86e381ae86dd86ea86e081ae86ef86df86e486e186e986e586ea86e381c381ae84f386f186f081ae86cb86dd86e886dd86e481ae86d286f186ea86e181ae86ef86f086e586e886e80a86e886e586f286e186ef81ae86eb86ea81ae86e586ea81ae86e486e586ef81ae86e486e186dd86ee86f081ae86e186f286e186ea81ae86ea86eb86f381c181ae86dd86ea86e081ae86e586f081ae86e586ef81ae86de86e186df86dd86f186ef86e181ae86eb86e281ae86e486e186ee81ae86f086e486dd86f081ae86e486e181ae86f386e586ef86e486e186ef81ae86f086eb0a86ef86e186f086f086e886e181ae86e486e586ef81ae86ef86df86eb86ee86e181ae86f386e586f086e481ae84f286e986f186ee86eb81c181ae81c681d081ae86f586e186dd86ee86ef81ae86e586ea81ae86f086e486e181ae86e986dd86e786e586ea86e381c30a814084f286ea86e081ae86f086e486e186ea81c181ae86f086eb81ae86e086ee86e586f286e181ae86e486f186e986dd86ea86e586f086f581ae86e286ee86eb86e981ae86f086e486e181ae84f686dd86ee86f086e481c181ae86e486e181ae86df86dd86ee86ee86e586e186ef81ae86eb86f186f081ae86f086e486e181ae84f686dd86ee86f086e40a86df86eb86eb86e886e586ea86e381ae86eb86ec86e186ee86dd86f086e586eb86ea81c381ae84f986e181ae86e286dd86df86e186ef81ae86e486e586ef81ae86e286e586ea86dd86e881ae86de86dd86f086f086e886e181ae86f386e586f086e481ae84f286e986f186ee86eb81ae86eb86ea81ae86f086e486e181ae86ef86f086dd86e386e181ae86eb86e281ae86f086e486e10a86e286dd86e886e886e586ea86e381ae84f286f486e586ef81c181ae86dd86ea86e081ae86dd86e986e586e081ae86f086e486e181ae86e286e586e386e486f086e586ea86e381c181ae86e486e181ae86e586ef81ae86e186ea86f286e186e886eb86ec86e186e081ae86e586ea81ae86f086e486e181ae86e886e586e386e486f081ae86eb86e281ae86f086e486e10a86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86dd86ea86e081ae86e386eb86e186ef81ae86e986e586ef86ef86e586ea86e381ae86dd86e886eb86ea86e381ae86f386e586f086e481ae84f286e986f186ee86eb81c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_PT.CPK",
+        "id": 86,
+        "source_sha256": "9095ef1fe5e40f2f552dbcd0b758ac45af60f855d62ac2c06e92007889b77a96",
+        "fields": {
+          "DSCR": {
+            "text": "　A pilot belonging to Neo Zeon.\n　She commands a platoon of Geara Dogas, and paints her own unit in her\npersonal color, blue. She prides herself on her high mobile suit piloting skill,\ndislikes cheap tricks, and believes mobile suits should mainly be used for\nclose combat.\n　She also despises Enhanced Humans, and would sometimes clash with\nGyunei because of it.\n　In the battle for Axis, she attacks the Ra Cailum, but is killed in action by a\ndirect hit from anti-air fire shot by Chan, who is aided by the Psycho-Frame.",
+            "encoded_hex": "814084f281ae86ec86e586e886eb86f081ae86de86e186e886eb86ea86e386e586ea86e381ae86f086eb81ae86cd86e186eb81ae86d986e186eb86ea81c30a814086d286e486e181ae86df86eb86e986e986dd86ea86e086ef81ae86dd81ae86ec86e886dd86f086eb86eb86ea81ae86eb86e281ae84f886e186dd86ee86dd81ae84f586eb86e386dd86ef81c181ae86dd86ea86e081ae86ec86dd86e586ea86f086ef81ae86e486e186ee81ae86eb86f386ea81ae86f186ea86e586f081ae86e586ea81ae86e486e186ee0a86ec86e186ee86ef86eb86ea86dd86e881ae86df86eb86e886eb86ee81c181ae86de86e886f186e181c381ae86d286e486e181ae86ec86ee86e586e086e186ef81ae86e486e186ee86ef86e186e886e281ae86eb86ea81ae86e486e186ee81ae86e486e586e386e481ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86ec86e586e886eb86f086e586ea86e381ae86ef86e786e586e886e881c10a86e086e586ef86e886e586e786e186ef81ae86df86e486e186dd86ec81ae86f086ee86e586df86e786ef81c181ae86dd86ea86e081ae86de86e186e886e586e186f286e186ef81ae86e986eb86de86e586e886e181ae86ef86f186e586f086ef81ae86ef86e486eb86f186e886e081ae86e986dd86e586ea86e886f581ae86de86e181ae86f186ef86e186e081ae86e286eb86ee0a86df86e886eb86ef86e181ae86df86eb86e986de86dd86f081c30a814086d286e486e181ae86dd86e886ef86eb81ae86e086e186ef86ec86e586ef86e186ef81ae84f686ea86e486dd86ea86df86e186e081ae84f986f186e986dd86ea86ef81c181ae86dd86ea86e081ae86f386eb86f186e886e081ae86ef86eb86e986e186f086e586e986e186ef81ae86df86e886dd86ef86e481ae86f386e586f086e40a84f886f586f186ea86e186e581ae86de86e186df86dd86f186ef86e181ae86eb86e281ae86e586f081c30a814084fa86ea81ae86f086e486e181ae86de86dd86f086f086e886e181ae86e286eb86ee81ae84f286f486e586ef81c181ae86ef86e486e181ae86dd86f086f086dd86df86e786ef81ae86f086e486e181ae86d186dd81ae84f486dd86e586e886f186e981c181ae86de86f186f081ae86e586ef81ae86e786e586e886e886e186e081ae86e586ea81ae86dd86df86f086e586eb86ea81ae86de86f581ae86dd0a86e086e586ee86e186df86f081ae86e486e586f081ae86e286ee86eb86e981ae86dd86ea86f086e581c286dd86e586ee81ae86e286e586ee86e181ae86ef86e486eb86f081ae86de86f581ae84f486e486dd86ea81c181ae86f386e486eb81ae86e586ef81ae86dd86e586e086e186e081ae86de86f581ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c3"
+          },
+          "DSC2": {
+            "text": "　A pilot belonging to Neo Zeon.\n　She commands a platoon of Geara Dogas, and paints her own unit in her\npersonal color, blue. She prides herself on her high mobile suit piloting skill,\ndislikes cheap tricks, and believes mobile suits should mainly be used for\nclose combat.\n　She also despises Enhanced Humans, and would sometimes clash with\nGyunei because of it.\n　In the battle for Axis, she attacks the Ra Cailum, but is killed in action by a\ndirect hit from anti-air fire shot by Chan, who is aided by the Psycho-Frame.",
+            "encoded_hex": "814084f281ae86ec86e586e886eb86f081ae86de86e186e886eb86ea86e386e586ea86e381ae86f086eb81ae86cd86e186eb81ae86d986e186eb86ea81c30a814086d286e486e181ae86df86eb86e986e986dd86ea86e086ef81ae86dd81ae86ec86e886dd86f086eb86eb86ea81ae86eb86e281ae84f886e186dd86ee86dd81ae84f586eb86e386dd86ef81c181ae86dd86ea86e081ae86ec86dd86e586ea86f086ef81ae86e486e186ee81ae86eb86f386ea81ae86f186ea86e586f081ae86e586ea81ae86e486e186ee0a86ec86e186ee86ef86eb86ea86dd86e881ae86df86eb86e886eb86ee81c181ae86de86e886f186e181c381ae86d286e486e181ae86ec86ee86e586e086e186ef81ae86e486e186ee86ef86e186e886e281ae86eb86ea81ae86e486e186ee81ae86e486e586e386e481ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86ec86e586e886eb86f086e586ea86e381ae86ef86e786e586e886e881c10a86e086e586ef86e886e586e786e186ef81ae86df86e486e186dd86ec81ae86f086ee86e586df86e786ef81c181ae86dd86ea86e081ae86de86e186e886e586e186f286e186ef81ae86e986eb86de86e586e886e181ae86ef86f186e586f086ef81ae86ef86e486eb86f186e886e081ae86e986dd86e586ea86e886f581ae86de86e181ae86f186ef86e186e081ae86e286eb86ee0a86df86e886eb86ef86e181ae86df86eb86e986de86dd86f081c30a814086d286e486e181ae86dd86e886ef86eb81ae86e086e186ef86ec86e586ef86e186ef81ae84f686ea86e486dd86ea86df86e186e081ae84f986f186e986dd86ea86ef81c181ae86dd86ea86e081ae86f386eb86f186e886e081ae86ef86eb86e986e186f086e586e986e186ef81ae86df86e886dd86ef86e481ae86f386e586f086e40a84f886f586f186ea86e186e581ae86de86e186df86dd86f186ef86e181ae86eb86e281ae86e586f081c30a814084fa86ea81ae86f086e486e181ae86de86dd86f086f086e886e181ae86e286eb86ee81ae84f286f486e586ef81c181ae86ef86e486e181ae86dd86f086f086dd86df86e786ef81ae86f086e486e181ae86d186dd81ae84f486dd86e586e886f186e981c181ae86de86f186f081ae86e586ef81ae86e786e586e886e886e186e081ae86e586ea81ae86dd86df86f086e586eb86ea81ae86de86f581ae86dd0a86e086e586ee86e186df86f081ae86e486e586f081ae86e286ee86eb86e981ae86dd86ea86f086e581c286dd86e586ee81ae86e286e586ee86e181ae86ef86e486eb86f081ae86de86f581ae84f486e486dd86ea81c181ae86f386e486eb81ae86e586ef81ae86dd86e586e086e186e081ae86de86f581ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_PT.CPK",
+        "id": 89,
+        "source_sha256": "3dc89f7ede4f37e6e07ede5296f5bd701c065e834e7526f89e138e1c71d492f7",
+        "fields": {
+          "DSCR": {
+            "text": "　A technical officer of the Earth Federation Forces.\n　On assignment to Anaheim Electronics, she is in charge of developing the\nNu Gundam. She holds feelings for her superior officer Amuro, and burns\nwith extraordinary enthusiasm to adjust the Psycho-Frame in hopes of being\nof use to him.\n　In the midst of the battle for Axis, she sorties in a battle-damaged Re-GZ to\ndeliver a Psycho-Frame sample to Amuro, hoping it will help improve the Nu\nGundam's performance. She then intervenes between Hathaway and Quess,\nshooting down the Alpha Azieru. But Hathaway, enraged at Quess's death,\nshoots her, and she loses her life.",
+            "encoded_hex": "814084f281ae86f086e186df86e486ea86e586df86dd86e881ae86eb86e286e286e586df86e186ee81ae86eb86e281ae86f086e486e181ae84f686dd86ee86f086e481ae84f786e186e086e186ee86dd86f086e586eb86ea81ae84f786eb86ee86df86e186ef81c30a814086ce86ea81ae86dd86ef86ef86e586e386ea86e986e186ea86f081ae86f086eb81ae84f286ea86dd86e486e186e586e981ae84f686e886e186df86f086ee86eb86ea86e586df86ef81c181ae86ef86e486e181ae86e586ef81ae86e586ea81ae86df86e486dd86ee86e386e181ae86eb86e281ae86e086e186f286e186e886eb86ec86e586ea86e381ae86f086e486e10a86cd86f181ae84f886f186ea86e086dd86e981c381ae86d286e486e181ae86e486eb86e886e086ef81ae86e286e186e186e886e586ea86e386ef81ae86e286eb86ee81ae86e486e186ee81ae86ef86f186ec86e186ee86e586eb86ee81ae86eb86e286e286e586df86e186ee81ae84f286e986f186ee86eb81c181ae86dd86ea86e081ae86de86f186ee86ea86ef0a86f386e586f086e481ae86e186f486f086ee86dd86eb86ee86e086e586ea86dd86ee86f581ae86e186ea86f086e486f186ef86e586dd86ef86e981ae86f086eb81ae86dd86e086e686f186ef86f081ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86e586ea81ae86e486eb86ec86e186ef81ae86eb86e281ae86de86e186e586ea86e30a86eb86e281ae86f186ef86e181ae86f086eb81ae86e486e586e981c30a814084fa86ea81ae86f086e486e181ae86e986e586e086ef86f081ae86eb86e281ae86f086e486e181ae86de86dd86f086f086e886e181ae86e286eb86ee81ae84f286f486e586ef81c181ae86ef86e486e181ae86ef86eb86ee86f086e586e186ef81ae86e586ea81ae86dd81ae86de86dd86f086f086e886e181c286e086dd86e986dd86e386e186e081ae86d186e181c284f886d981ae86f086eb0a86e086e186e886e586f286e186ee81ae86dd81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86ef86dd86e986ec86e886e181ae86f086eb81ae84f286e986f186ee86eb81c181ae86e486eb86ec86e586ea86e381ae86e586f081ae86f386e586e886e881ae86e486e186e886ec81ae86e586e986ec86ee86eb86f286e181ae86f086e486e181ae86cd86f10a84f886f186ea86e086dd86e981b486ef81ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181c381ae86d286e486e181ae86f086e486e186ea81ae86e586ea86f086e186ee86f286e186ea86e186ef81ae86de86e186f086f386e186e186ea81ae84f986dd86f086e486dd86f386dd86f581ae86dd86ea86e081ae86d086f186e186ef86ef81c10a86ef86e486eb86eb86f086e586ea86e381ae86e086eb86f386ea81ae86f086e486e181ae84f286e886ec86e486dd81ae84f286f686e586e186ee86f181c381ae84f386f186f081ae84f986dd86f086e486dd86f386dd86f581c181ae86e186ea86ee86dd86e386e186e081ae86dd86f081ae86d086f186e186ef86ef81b486ef81ae86e086e186dd86f086e481c10a86ef86e486eb86eb86f086ef81ae86e486e186ee81c181ae86dd86ea86e081ae86ef86e486e181ae86e886eb86ef86e186ef81ae86e486e186ee81ae86e886e586e286e181c3"
+          },
+          "DSC2": {
+            "text": "　A technical officer of the Earth Federation Forces.\n　On assignment to Anaheim Electronics, she is in charge of developing the\nNu Gundam. She holds feelings for her superior officer Amuro, and burns\nwith extraordinary enthusiasm to adjust the Psycho-Frame in hopes of being\nof use to him.\n　In the midst of the battle for Axis, she sorties in a battle-damaged Re-GZ to\ndeliver a Psycho-Frame sample to Amuro, hoping it will help improve the Nu\nGundam's performance. She then intervenes between Hathaway and Quess,\nshooting down the Alpha Azieru. But Hathaway, enraged at Quess's death,\nshoots her, and she loses her life.",
+            "encoded_hex": "814084f281ae86f086e186df86e486ea86e586df86dd86e881ae86eb86e286e286e586df86e186ee81ae86eb86e281ae86f086e486e181ae84f686dd86ee86f086e481ae84f786e186e086e186ee86dd86f086e586eb86ea81ae84f786eb86ee86df86e186ef81c30a814086ce86ea81ae86dd86ef86ef86e586e386ea86e986e186ea86f081ae86f086eb81ae84f286ea86dd86e486e186e586e981ae84f686e886e186df86f086ee86eb86ea86e586df86ef81c181ae86ef86e486e181ae86e586ef81ae86e586ea81ae86df86e486dd86ee86e386e181ae86eb86e281ae86e086e186f286e186e886eb86ec86e586ea86e381ae86f086e486e10a86cd86f181ae84f886f186ea86e086dd86e981c381ae86d286e486e181ae86e486eb86e886e086ef81ae86e286e186e186e886e586ea86e386ef81ae86e286eb86ee81ae86e486e186ee81ae86ef86f186ec86e186ee86e586eb86ee81ae86eb86e286e286e586df86e186ee81ae84f286e986f186ee86eb81c181ae86dd86ea86e081ae86de86f186ee86ea86ef0a86f386e586f086e481ae86e186f486f086ee86dd86eb86ee86e086e586ea86dd86ee86f581ae86e186ea86f086e486f186ef86e586dd86ef86e981ae86f086eb81ae86dd86e086e686f186ef86f081ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86e586ea81ae86e486eb86ec86e186ef81ae86eb86e281ae86de86e186e586ea86e30a86eb86e281ae86f186ef86e181ae86f086eb81ae86e486e586e981c30a814084fa86ea81ae86f086e486e181ae86e986e586e086ef86f081ae86eb86e281ae86f086e486e181ae86de86dd86f086f086e886e181ae86e286eb86ee81ae84f286f486e586ef81c181ae86ef86e486e181ae86ef86eb86ee86f086e586e186ef81ae86e586ea81ae86dd81ae86de86dd86f086f086e886e181c286e086dd86e986dd86e386e186e081ae86d186e181c284f886d981ae86f086eb0a86e086e186e886e586f286e186ee81ae86dd81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86ef86dd86e986ec86e886e181ae86f086eb81ae84f286e986f186ee86eb81c181ae86e486eb86ec86e586ea86e381ae86e586f081ae86f386e586e886e881ae86e486e186e886ec81ae86e586e986ec86ee86eb86f286e181ae86f086e486e181ae86cd86f10a84f886f186ea86e086dd86e981b486ef81ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181c381ae86d286e486e181ae86f086e486e186ea81ae86e586ea86f086e186ee86f286e186ea86e186ef81ae86de86e186f086f386e186e186ea81ae84f986dd86f086e486dd86f386dd86f581ae86dd86ea86e081ae86d086f186e186ef86ef81c10a86ef86e486eb86eb86f086e586ea86e381ae86e086eb86f386ea81ae86f086e486e181ae84f286e886ec86e486dd81ae84f286f686e586e186ee86f181c381ae84f386f186f081ae84f986dd86f086e486dd86f386dd86f581c181ae86e186ea86ee86dd86e386e186e081ae86dd86f081ae86d086f186e186ef86ef81b486ef81ae86e086e186dd86f086e481c10a86ef86e486eb86eb86f086ef81ae86e486e186ee81c181ae86dd86ea86e081ae86ef86e486e181ae86e886eb86ef86e186ef81ae86e486e186ee81ae86e886e586e286e181c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_PT.CPK",
+        "id": 395,
+        "source_sha256": "32cae9b69a3312c30db497ddc0049607d68d4a73f421dc61acf2262f87ee348f",
+        "fields": {
+          "CHNN": {
+            "text": "Rei Ayanami",
+            "encoded_hex": "86d186e186e581ae84f286f586dd86ea86dd86e986e5"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_RT.CPK",
+        "id": 46,
+        "source_sha256": "50332321a60aa620c7db833d3e92618bcbbe2a12ae881397692fc11bf2e372dc",
+        "fields": {
+          "DSCR": {
+            "text": "　A Newtype-only mobile suit developed by Anaheim Electronics at Londo\nBell's request. Pilot Amuro Ray handled its design personally.\n　Developed by analyzing the performance of previous Gundams and\nincorporating the latest technology, it was completed as an\nultra-high-performance machine that belies its hurried construction.\n　The Psycho-Frame built in around the cockpit gives it extraordinary\nmobility and responsiveness. It is also the first Gundam-type mobile suit to\nbe equipped with a psycommu weapon, the Fin funnel. Larger than ordinary\nfunnels, they output correspondingly more power. Besides their use as\nweapons, several can be linked together to generate an I-Field, forming an\nanti-beam barrier, making them useful in both offense and defense.\n　In order to stop Neo Zeon's attempt to drop Axis, it challenged Char's\nSazabi, likewise equipped with a Psycho-Frame, to a decisive battle, and\nwon.\n　Afterward, the sight of it struggling to push Axis back united the hearts of\nmany people, and a shining force field formed by the Psycho-Frame altered\nAxis's trajectory.\n　That light became known as the 'Axis Shock,' and it affected many people.",
+            "encoded_hex": "814084f281ae86cd86e186f386f086f586ec86e181c286eb86ea86e886f581ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86e086e186f286e186e886eb86ec86e186e081ae86de86f581ae84f286ea86dd86e486e186e586e981ae84f686e886e186df86f086ee86eb86ea86e586df86ef81ae86dd86f081ae86cb86eb86ea86e086eb0a84f386e186e886e881b486ef81ae86ee86e186ed86f186e186ef86f081c381ae86cf86e586e886eb86f081ae84f286e986f186ee86eb81ae86d186dd86f581ae86e486dd86ea86e086e886e186e081ae86e586f086ef81ae86e086e186ef86e586e386ea81ae86ec86e186ee86ef86eb86ea86dd86e886e886f581c30a814084f586e186f286e186e886eb86ec86e186e081ae86de86f581ae86dd86ea86dd86e886f586f686e586ea86e381ae86f086e486e181ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181ae86eb86e281ae86ec86ee86e186f286e586eb86f186ef81ae84f886f186ea86e086dd86e986ef81ae86dd86ea86e00a86e586ea86df86eb86ee86ec86eb86ee86dd86f086e586ea86e381ae86f086e486e181ae86e886dd86f086e186ef86f081ae86f086e186df86e486ea86eb86e886eb86e386f581c181ae86e586f081ae86f386dd86ef81ae86df86eb86e986ec86e886e186f086e186e081ae86dd86ef81ae86dd86ea0a86f186e886f086ee86dd81c286e486e586e386e481c286ec86e186ee86e286eb86ee86e986dd86ea86df86e181ae86e986dd86df86e486e586ea86e181ae86f086e486dd86f081ae86de86e186e886e586e186ef81ae86e586f086ef81ae86e486f186ee86ee86e586e186e081ae86df86eb86ea86ef86f086ee86f186df86f086e586eb86ea81c30a814086d386e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86de86f186e586e886f081ae86e586ea81ae86dd86ee86eb86f186ea86e081ae86f086e486e181ae86df86eb86df86e786ec86e586f081ae86e386e586f286e186ef81ae86e586f081ae86e186f486f086ee86dd86eb86ee86e086e586ea86dd86ee86f50a86e986eb86de86e586e886e586f086f581ae86dd86ea86e081ae86ee86e186ef86ec86eb86ea86ef86e586f286e186ea86e186ef86ef81c381ae84fa86f081ae86e586ef81ae86dd86e886ef86eb81ae86f086e486e181ae86e286e586ee86ef86f081ae84f886f186ea86e086dd86e981c286f086f586ec86e181ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86f086eb0a86de86e181ae86e186ed86f186e586ec86ec86e186e081ae86f386e586f086e481ae86dd81ae86ec86ef86f586df86eb86e986e986f181ae86f386e186dd86ec86eb86ea81c181ae86f086e486e181ae84f786e586ea81ae86e286f186ea86ea86e186e881c381ae86cb86dd86ee86e386e186ee81ae86f086e486dd86ea81ae86eb86ee86e086e586ea86dd86ee86f50a86e286f186ea86ea86e186e886ef81c181ae86f086e486e186f581ae86eb86f186f086ec86f186f081ae86df86eb86ee86ee86e186ef86ec86eb86ea86e086e586ea86e386e886f581ae86e986eb86ee86e181ae86ec86eb86f386e186ee81c381ae84f386e186ef86e586e086e186ef81ae86f086e486e186e586ee81ae86f186ef86e181ae86dd86ef0a86f386e186dd86ec86eb86ea86ef81c181ae86ef86e186f286e186ee86dd86e881ae86df86dd86ea81ae86de86e181ae86e886e586ea86e786e186e081ae86f086eb86e386e186f086e486e186ee81ae86f086eb81ae86e386e186ea86e186ee86dd86f086e181ae86dd86ea81ae84fa81c284f786e586e186e886e081c181ae86e286eb86ee86e986e586ea86e381ae86dd86ea0a86dd86ea86f086e581c286de86e186dd86e981ae86de86dd86ee86ee86e586e186ee81c181ae86e986dd86e786e586ea86e381ae86f086e486e186e981ae86f186ef86e186e286f186e881ae86e586ea81ae86de86eb86f086e481ae86eb86e286e286e186ea86ef86e181ae86dd86ea86e081ae86e086e186e286e186ea86ef86e181c30a814084fa86ea81ae86eb86ee86e086e186ee81ae86f086eb81ae86ef86f086eb86ec81ae86cd86e186eb81ae86d986e186eb86ea81b486ef81ae86dd86f086f086e186e986ec86f081ae86f086eb81ae86e086ee86eb86ec81ae84f286f486e586ef81c181ae86e586f081ae86df86e486dd86e886e886e186ea86e386e186e081ae84f486e486dd86ee81b486ef0a86d286dd86f686dd86de86e581c181ae86e886e586e786e186f386e586ef86e181ae86e186ed86f186e586ec86ec86e186e081ae86f386e586f086e481ae86dd81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86f086eb81ae86dd81ae86e086e186df86e586ef86e586f286e181ae86de86dd86f086f086e886e181c181ae86dd86ea86e00a86f386eb86ea81c30a814084f286e286f086e186ee86f386dd86ee86e081c181ae86f086e486e181ae86ef86e586e386e486f081ae86eb86e281ae86e586f081ae86ef86f086ee86f186e386e386e886e586ea86e381ae86f086eb81ae86ec86f186ef86e481ae84f286f486e586ef81ae86de86dd86df86e781ae86f186ea86e586f086e186e081ae86f086e486e181ae86e486e186dd86ee86f086ef81ae86eb86e20a86e986dd86ea86f581ae86ec86e186eb86ec86e886e181c181ae86dd86ea86e081ae86dd81ae86ef86e486e586ea86e586ea86e381ae86e286eb86ee86df86e181ae86e286e586e186e886e081ae86e286eb86ee86e986e186e081ae86de86f581ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86dd86e886f086e186ee86e186e00a84f286f486e586ef81b486ef81ae86f086ee86dd86e686e186df86f086eb86ee86f581c30a814086d386e486dd86f081ae86e886e586e386e486f081ae86de86e186df86dd86e986e181ae86e786ea86eb86f386ea81ae86dd86ef81ae86f086e486e181ae81b484f286f486e586ef81ae86d286e486eb86df86e781c181b481ae86dd86ea86e081ae86e586f081ae86dd86e286e286e186df86f086e186e081ae86e986dd86ea86f581ae86ec86e186eb86ec86e886e181c3"
+          },
+          "DSC2": {
+            "text": "　A Newtype-only mobile suit developed by Anaheim Electronics at Londo\nBell's request. Pilot Amuro Ray handled its design personally.\n　Developed by analyzing the performance of previous Gundams and\nincorporating the latest technology, it was completed as an\nultra-high-performance machine that belies its hurried construction.\n　The Psycho-Frame built in around the cockpit gives it extraordinary\nmobility and responsiveness. It is also the first Gundam-type mobile suit to\nbe equipped with a psycommu weapon, the Fin funnel. Larger than ordinary\nfunnels, they output correspondingly more power. Besides their use as\nweapons, several can be linked together to generate an I-Field, forming an\nanti-beam barrier, making them useful in both offense and defense.\n　In order to stop Neo Zeon's attempt to drop Axis, it challenged Char's\nSazabi, likewise equipped with a Psycho-Frame, to a decisive battle, and\nwon.\n　Afterward, the sight of it struggling to push Axis back united the hearts of\nmany people, and a shining force field formed by the Psycho-Frame altered\nAxis's trajectory.\n　That light became known as the 'Axis Shock,' and it affected many people.",
+            "encoded_hex": "814084f281ae86cd86e186f386f086f586ec86e181c286eb86ea86e886f581ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86e086e186f286e186e886eb86ec86e186e081ae86de86f581ae84f286ea86dd86e486e186e586e981ae84f686e886e186df86f086ee86eb86ea86e586df86ef81ae86dd86f081ae86cb86eb86ea86e086eb0a84f386e186e886e881b486ef81ae86ee86e186ed86f186e186ef86f081c381ae86cf86e586e886eb86f081ae84f286e986f186ee86eb81ae86d186dd86f581ae86e486dd86ea86e086e886e186e081ae86e586f086ef81ae86e086e186ef86e586e386ea81ae86ec86e186ee86ef86eb86ea86dd86e886e886f581c30a814084f586e186f286e186e886eb86ec86e186e081ae86de86f581ae86dd86ea86dd86e886f586f686e586ea86e381ae86f086e486e181ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181ae86eb86e281ae86ec86ee86e186f286e586eb86f186ef81ae84f886f186ea86e086dd86e986ef81ae86dd86ea86e00a86e586ea86df86eb86ee86ec86eb86ee86dd86f086e586ea86e381ae86f086e486e181ae86e886dd86f086e186ef86f081ae86f086e186df86e486ea86eb86e886eb86e386f581c181ae86e586f081ae86f386dd86ef81ae86df86eb86e986ec86e886e186f086e186e081ae86dd86ef81ae86dd86ea0a86f186e886f086ee86dd81c286e486e586e386e481c286ec86e186ee86e286eb86ee86e986dd86ea86df86e181ae86e986dd86df86e486e586ea86e181ae86f086e486dd86f081ae86de86e186e886e586e186ef81ae86e586f086ef81ae86e486f186ee86ee86e586e186e081ae86df86eb86ea86ef86f086ee86f186df86f086e586eb86ea81c30a814086d386e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86de86f186e586e886f081ae86e586ea81ae86dd86ee86eb86f186ea86e081ae86f086e486e181ae86df86eb86df86e786ec86e586f081ae86e386e586f286e186ef81ae86e586f081ae86e186f486f086ee86dd86eb86ee86e086e586ea86dd86ee86f50a86e986eb86de86e586e886e586f086f581ae86dd86ea86e081ae86ee86e186ef86ec86eb86ea86ef86e586f286e186ea86e186ef86ef81c381ae84fa86f081ae86e586ef81ae86dd86e886ef86eb81ae86f086e486e181ae86e286e586ee86ef86f081ae84f886f186ea86e086dd86e981c286f086f586ec86e181ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86f086eb0a86de86e181ae86e186ed86f186e586ec86ec86e186e081ae86f386e586f086e481ae86dd81ae86ec86ef86f586df86eb86e986e986f181ae86f386e186dd86ec86eb86ea81c181ae86f086e486e181ae84f786e586ea81ae86e286f186ea86ea86e186e881c381ae86cb86dd86ee86e386e186ee81ae86f086e486dd86ea81ae86eb86ee86e086e586ea86dd86ee86f50a86e286f186ea86ea86e186e886ef81c181ae86f086e486e186f581ae86eb86f186f086ec86f186f081ae86df86eb86ee86ee86e186ef86ec86eb86ea86e086e586ea86e386e886f581ae86e986eb86ee86e181ae86ec86eb86f386e186ee81c381ae84f386e186ef86e586e086e186ef81ae86f086e486e186e586ee81ae86f186ef86e181ae86dd86ef0a86f386e186dd86ec86eb86ea86ef81c181ae86ef86e186f286e186ee86dd86e881ae86df86dd86ea81ae86de86e181ae86e886e586ea86e786e186e081ae86f086eb86e386e186f086e486e186ee81ae86f086eb81ae86e386e186ea86e186ee86dd86f086e181ae86dd86ea81ae84fa81c284f786e586e186e886e081c181ae86e286eb86ee86e986e586ea86e381ae86dd86ea0a86dd86ea86f086e581c286de86e186dd86e981ae86de86dd86ee86ee86e586e186ee81c181ae86e986dd86e786e586ea86e381ae86f086e486e186e981ae86f186ef86e186e286f186e881ae86e586ea81ae86de86eb86f086e481ae86eb86e286e286e186ea86ef86e181ae86dd86ea86e081ae86e086e186e286e186ea86ef86e181c30a814084fa86ea81ae86eb86ee86e086e186ee81ae86f086eb81ae86ef86f086eb86ec81ae86cd86e186eb81ae86d986e186eb86ea81b486ef81ae86dd86f086f086e186e986ec86f081ae86f086eb81ae86e086ee86eb86ec81ae84f286f486e586ef81c181ae86e586f081ae86df86e486dd86e886e886e186ea86e386e186e081ae84f486e486dd86ee81b486ef0a86d286dd86f686dd86de86e581c181ae86e886e586e786e186f386e586ef86e181ae86e186ed86f186e586ec86ec86e186e081ae86f386e586f086e481ae86dd81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86f086eb81ae86dd81ae86e086e186df86e586ef86e586f286e181ae86de86dd86f086f086e886e181c181ae86dd86ea86e00a86f386eb86ea81c30a814084f286e286f086e186ee86f386dd86ee86e081c181ae86f086e486e181ae86ef86e586e386e486f081ae86eb86e281ae86e586f081ae86ef86f086ee86f186e386e386e886e586ea86e381ae86f086eb81ae86ec86f186ef86e481ae84f286f486e586ef81ae86de86dd86df86e781ae86f186ea86e586f086e186e081ae86f086e486e181ae86e486e186dd86ee86f086ef81ae86eb86e20a86e986dd86ea86f581ae86ec86e186eb86ec86e886e181c181ae86dd86ea86e081ae86dd81ae86ef86e486e586ea86e586ea86e381ae86e286eb86ee86df86e181ae86e286e586e186e886e081ae86e286eb86ee86e986e186e081ae86de86f581ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86dd86e886f086e186ee86e186e00a84f286f486e586ef81b486ef81ae86f086ee86dd86e686e186df86f086eb86ee86f581c30a814086d386e486dd86f081ae86e886e586e386e486f081ae86de86e186df86dd86e986e181ae86e786ea86eb86f386ea81ae86dd86ef81ae86f086e486e181ae81b484f286f486e586ef81ae86d286e486eb86df86e781c181b481ae86dd86ea86e081ae86e586f081ae86dd86e286e286e186df86f086e186e081ae86e986dd86ea86f581ae86ec86e186eb86ec86e886e181c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_RT.CPK",
+        "id": 53,
+        "source_sha256": "cb24d257da33bc26ce0b0bb86bb1736a1b15881b843b4954c87755568d0fdd9b",
+        "fields": {
+          "DSCR": {
+            "text": "　A Newtype-only mobile suit of the Neo Zeon forces.\n　Developed at Anaheim Electronics' Granada plant. Two units were built as\nprototypes, and the blue unit among them became Gyunei's personal\nmachine.\n　It adopts a Psycho-Frame, giving it excellent control responsiveness and\nreadiness.\n　Besides a beam assault rifle, beam saber, and the quad mega particle\ncannon built into its shield, it carries six funnels.\n　In the battle for Axis, it distinguished itself by shooting down every\nnuclear missile fired by the Londo Bell task force, but was itself shot down\nby the Nu Gundam.",
+            "encoded_hex": "814084f281ae86cd86e186f386f086f586ec86e181c286eb86ea86e886f581ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86eb86e281ae86f086e486e181ae86cd86e186eb81ae86d986e186eb86ea81ae86e286eb86ee86df86e186ef81c30a814084f586e186f286e186e886eb86ec86e186e081ae86dd86f081ae84f286ea86dd86e486e186e586e981ae84f686e886e186df86f086ee86eb86ea86e586df86ef81b481ae84f886ee86dd86ea86dd86e086dd81ae86ec86e886dd86ea86f081c381ae86d386f386eb81ae86f186ea86e586f086ef81ae86f386e186ee86e181ae86de86f186e586e886f081ae86dd86ef0a86ec86ee86eb86f086eb86f086f586ec86e186ef81c181ae86dd86ea86e081ae86f086e486e181ae86de86e886f186e181ae86f186ea86e586f081ae86dd86e986eb86ea86e381ae86f086e486e186e981ae86de86e186df86dd86e986e181ae84f886f586f186ea86e186e581b486ef81ae86ec86e186ee86ef86eb86ea86dd86e80a86e986dd86df86e486e586ea86e181c30a814084fa86f081ae86dd86e086eb86ec86f086ef81ae86dd81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86e386e586f286e586ea86e381ae86e586f081ae86e186f486df86e186e886e886e186ea86f081ae86df86eb86ea86f086ee86eb86e881ae86ee86e186ef86ec86eb86ea86ef86e586f286e186ea86e186ef86ef81ae86dd86ea86e00a86ee86e186dd86e086e586ea86e186ef86ef81c30a814084f386e186ef86e586e086e186ef81ae86dd81ae86de86e186dd86e981ae86dd86ef86ef86dd86f186e886f081ae86ee86e586e286e886e181c181ae86de86e186dd86e981ae86ef86dd86de86e186ee81c181ae86dd86ea86e081ae86f086e486e181ae86ed86f186dd86e081ae86e986e186e386dd81ae86ec86dd86ee86f086e586df86e886e10a86df86dd86ea86ea86eb86ea81ae86de86f186e586e886f081ae86e586ea86f086eb81ae86e586f086ef81ae86ef86e486e586e186e886e081c181ae86e586f081ae86df86dd86ee86ee86e586e186ef81ae86ef86e586f481ae86e286f186ea86ea86e186e886ef81c30a814084fa86ea81ae86f086e486e181ae86de86dd86f086f086e886e181ae86e286eb86ee81ae84f286f486e586ef81c181ae86e586f081ae86e086e586ef86f086e586ea86e386f186e586ef86e486e186e081ae86e586f086ef86e186e886e281ae86de86f581ae86ef86e486eb86eb86f086e586ea86e381ae86e086eb86f386ea81ae86e186f286e186ee86f50a86ea86f186df86e886e186dd86ee81ae86e986e586ef86ef86e586e886e181ae86e286e586ee86e186e081ae86de86f581ae86f086e486e181ae86cb86eb86ea86e086eb81ae84f386e186e886e881ae86f086dd86ef86e781ae86e286eb86ee86df86e181c181ae86de86f186f081ae86f386dd86ef81ae86e586f086ef86e186e886e281ae86ef86e486eb86f081ae86e086eb86f386ea0a86de86f581ae86f086e486e181ae86cd86f181ae84f886f186ea86e086dd86e981c3"
+          },
+          "DSC2": {
+            "text": "　A Newtype-only mobile suit of the Neo Zeon forces.\n　Developed at Anaheim Electronics' Granada plant. Two units were built as\nprototypes, and the blue unit among them became Gyunei's personal\nmachine.\n　It adopts a Psycho-Frame, giving it excellent control responsiveness and\nreadiness.\n　Besides a beam assault rifle, beam saber, and the quad mega particle\ncannon built into its shield, it carries six funnels.\n　In the battle for Axis, it distinguished itself by shooting down every\nnuclear missile fired by the Londo Bell task force, but was itself shot down\nby the Nu Gundam.",
+            "encoded_hex": "814084f281ae86cd86e186f386f086f586ec86e181c286eb86ea86e886f581ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86eb86e281ae86f086e486e181ae86cd86e186eb81ae86d986e186eb86ea81ae86e286eb86ee86df86e186ef81c30a814084f586e186f286e186e886eb86ec86e186e081ae86dd86f081ae84f286ea86dd86e486e186e586e981ae84f686e886e186df86f086ee86eb86ea86e586df86ef81b481ae84f886ee86dd86ea86dd86e086dd81ae86ec86e886dd86ea86f081c381ae86d386f386eb81ae86f186ea86e586f086ef81ae86f386e186ee86e181ae86de86f186e586e886f081ae86dd86ef0a86ec86ee86eb86f086eb86f086f586ec86e186ef81c181ae86dd86ea86e081ae86f086e486e181ae86de86e886f186e181ae86f186ea86e586f081ae86dd86e986eb86ea86e381ae86f086e486e186e981ae86de86e186df86dd86e986e181ae84f886f586f186ea86e186e581b486ef81ae86ec86e186ee86ef86eb86ea86dd86e80a86e986dd86df86e486e586ea86e181c30a814084fa86f081ae86dd86e086eb86ec86f086ef81ae86dd81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86e386e586f286e586ea86e381ae86e586f081ae86e186f486df86e186e886e886e186ea86f081ae86df86eb86ea86f086ee86eb86e881ae86ee86e186ef86ec86eb86ea86ef86e586f286e186ea86e186ef86ef81ae86dd86ea86e00a86ee86e186dd86e086e586ea86e186ef86ef81c30a814084f386e186ef86e586e086e186ef81ae86dd81ae86de86e186dd86e981ae86dd86ef86ef86dd86f186e886f081ae86ee86e586e286e886e181c181ae86de86e186dd86e981ae86ef86dd86de86e186ee81c181ae86dd86ea86e081ae86f086e486e181ae86ed86f186dd86e081ae86e986e186e386dd81ae86ec86dd86ee86f086e586df86e886e10a86df86dd86ea86ea86eb86ea81ae86de86f186e586e886f081ae86e586ea86f086eb81ae86e586f086ef81ae86ef86e486e586e186e886e081c181ae86e586f081ae86df86dd86ee86ee86e586e186ef81ae86ef86e586f481ae86e286f186ea86ea86e186e886ef81c30a814084fa86ea81ae86f086e486e181ae86de86dd86f086f086e886e181ae86e286eb86ee81ae84f286f486e586ef81c181ae86e586f081ae86e086e586ef86f086e586ea86e386f186e586ef86e486e186e081ae86e586f086ef86e186e886e281ae86de86f581ae86ef86e486eb86eb86f086e586ea86e381ae86e086eb86f386ea81ae86e186f286e186ee86f50a86ea86f186df86e886e186dd86ee81ae86e986e586ef86ef86e586e886e181ae86e286e586ee86e186e081ae86de86f581ae86f086e486e181ae86cb86eb86ea86e086eb81ae84f386e186e886e881ae86f086dd86ef86e781ae86e286eb86ee86df86e181c181ae86de86f186f081ae86f386dd86ef81ae86e586f086ef86e186e886e281ae86ef86e486eb86f081ae86e086eb86f386ea0a86de86f581ae86f086e486e181ae86cd86f181ae84f886f186ea86e086dd86e981c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_RT.CPK",
+        "id": 54,
+        "source_sha256": "adf075ee66157f0509b0c63df4885f4beadd79f7a3fd8e241569c8522360a5f1",
+        "fields": {
+          "DSCR": {
+            "text": "　A Newtype-only mobile suit of the Neo Zeon forces.\n　Developed at Anaheim Electronics' Granada plant. Two units were built as\nprototypes, and the blue unit among them became Gyunei's personal\nmachine.\n　It adopts a Psycho-Frame, giving it excellent control responsiveness and\nreadiness.\n　Besides a beam assault rifle, beam saber, and the quad mega particle\ncannon built into its shield, it carries six funnels.\n　In the battle for Axis, it distinguished itself by shooting down every\nnuclear missile fired by the Londo Bell task force, but was itself shot down\nby the Nu Gundam.",
+            "encoded_hex": "814084f281ae86cd86e186f386f086f586ec86e181c286eb86ea86e886f581ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86eb86e281ae86f086e486e181ae86cd86e186eb81ae86d986e186eb86ea81ae86e286eb86ee86df86e186ef81c30a814084f586e186f286e186e886eb86ec86e186e081ae86dd86f081ae84f286ea86dd86e486e186e586e981ae84f686e886e186df86f086ee86eb86ea86e586df86ef81b481ae84f886ee86dd86ea86dd86e086dd81ae86ec86e886dd86ea86f081c381ae86d386f386eb81ae86f186ea86e586f086ef81ae86f386e186ee86e181ae86de86f186e586e886f081ae86dd86ef0a86ec86ee86eb86f086eb86f086f586ec86e186ef81c181ae86dd86ea86e081ae86f086e486e181ae86de86e886f186e181ae86f186ea86e586f081ae86dd86e986eb86ea86e381ae86f086e486e186e981ae86de86e186df86dd86e986e181ae84f886f586f186ea86e186e581b486ef81ae86ec86e186ee86ef86eb86ea86dd86e80a86e986dd86df86e486e586ea86e181c30a814084fa86f081ae86dd86e086eb86ec86f086ef81ae86dd81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86e386e586f286e586ea86e381ae86e586f081ae86e186f486df86e186e886e886e186ea86f081ae86df86eb86ea86f086ee86eb86e881ae86ee86e186ef86ec86eb86ea86ef86e586f286e186ea86e186ef86ef81ae86dd86ea86e00a86ee86e186dd86e086e586ea86e186ef86ef81c30a814084f386e186ef86e586e086e186ef81ae86dd81ae86de86e186dd86e981ae86dd86ef86ef86dd86f186e886f081ae86ee86e586e286e886e181c181ae86de86e186dd86e981ae86ef86dd86de86e186ee81c181ae86dd86ea86e081ae86f086e486e181ae86ed86f186dd86e081ae86e986e186e386dd81ae86ec86dd86ee86f086e586df86e886e10a86df86dd86ea86ea86eb86ea81ae86de86f186e586e886f081ae86e586ea86f086eb81ae86e586f086ef81ae86ef86e486e586e186e886e081c181ae86e586f081ae86df86dd86ee86ee86e586e186ef81ae86ef86e586f481ae86e286f186ea86ea86e186e886ef81c30a814084fa86ea81ae86f086e486e181ae86de86dd86f086f086e886e181ae86e286eb86ee81ae84f286f486e586ef81c181ae86e586f081ae86e086e586ef86f086e586ea86e386f186e586ef86e486e186e081ae86e586f086ef86e186e886e281ae86de86f581ae86ef86e486eb86eb86f086e586ea86e381ae86e086eb86f386ea81ae86e186f286e186ee86f50a86ea86f186df86e886e186dd86ee81ae86e986e586ef86ef86e586e886e181ae86e286e586ee86e186e081ae86de86f581ae86f086e486e181ae86cb86eb86ea86e086eb81ae84f386e186e886e881ae86f086dd86ef86e781ae86e286eb86ee86df86e181c181ae86de86f186f081ae86f386dd86ef81ae86e586f086ef86e186e886e281ae86ef86e486eb86f081ae86e086eb86f386ea0a86de86f581ae86f086e486e181ae86cd86f181ae84f886f186ea86e086dd86e981c3"
+          },
+          "DSC2": {
+            "text": "　A Newtype-only mobile suit of the Neo Zeon forces.\n　Developed at Anaheim Electronics' Granada plant. Two units were built as\nprototypes, and the blue unit among them became Gyunei's personal\nmachine.\n　It adopts a Psycho-Frame, giving it excellent control responsiveness and\nreadiness.\n　Besides a beam assault rifle, beam saber, and the quad mega particle\ncannon built into its shield, it carries six funnels.\n　In the battle for Axis, it distinguished itself by shooting down every\nnuclear missile fired by the Londo Bell task force, but was itself shot down\nby the Nu Gundam.",
+            "encoded_hex": "814084f281ae86cd86e186f386f086f586ec86e181c286eb86ea86e886f581ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86eb86e281ae86f086e486e181ae86cd86e186eb81ae86d986e186eb86ea81ae86e286eb86ee86df86e186ef81c30a814084f586e186f286e186e886eb86ec86e186e081ae86dd86f081ae84f286ea86dd86e486e186e586e981ae84f686e886e186df86f086ee86eb86ea86e586df86ef81b481ae84f886ee86dd86ea86dd86e086dd81ae86ec86e886dd86ea86f081c381ae86d386f386eb81ae86f186ea86e586f086ef81ae86f386e186ee86e181ae86de86f186e586e886f081ae86dd86ef0a86ec86ee86eb86f086eb86f086f586ec86e186ef81c181ae86dd86ea86e081ae86f086e486e181ae86de86e886f186e181ae86f186ea86e586f081ae86dd86e986eb86ea86e381ae86f086e486e186e981ae86de86e186df86dd86e986e181ae84f886f586f186ea86e186e581b486ef81ae86ec86e186ee86ef86eb86ea86dd86e80a86e986dd86df86e486e586ea86e181c30a814084fa86f081ae86dd86e086eb86ec86f086ef81ae86dd81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86e386e586f286e586ea86e381ae86e586f081ae86e186f486df86e186e886e886e186ea86f081ae86df86eb86ea86f086ee86eb86e881ae86ee86e186ef86ec86eb86ea86ef86e586f286e186ea86e186ef86ef81ae86dd86ea86e00a86ee86e186dd86e086e586ea86e186ef86ef81c30a814084f386e186ef86e586e086e186ef81ae86dd81ae86de86e186dd86e981ae86dd86ef86ef86dd86f186e886f081ae86ee86e586e286e886e181c181ae86de86e186dd86e981ae86ef86dd86de86e186ee81c181ae86dd86ea86e081ae86f086e486e181ae86ed86f186dd86e081ae86e986e186e386dd81ae86ec86dd86ee86f086e586df86e886e10a86df86dd86ea86ea86eb86ea81ae86de86f186e586e886f081ae86e586ea86f086eb81ae86e586f086ef81ae86ef86e486e586e186e886e081c181ae86e586f081ae86df86dd86ee86ee86e586e186ef81ae86ef86e586f481ae86e286f186ea86ea86e186e886ef81c30a814084fa86ea81ae86f086e486e181ae86de86dd86f086f086e886e181ae86e286eb86ee81ae84f286f486e586ef81c181ae86e586f081ae86e086e586ef86f086e586ea86e386f186e586ef86e486e186e081ae86e586f086ef86e186e886e281ae86de86f581ae86ef86e486eb86eb86f086e586ea86e381ae86e086eb86f386ea81ae86e186f286e186ee86f50a86ea86f186df86e886e186dd86ee81ae86e986e586ef86ef86e586e886e181ae86e286e586ee86e186e081ae86de86f581ae86f086e486e181ae86cb86eb86ea86e086eb81ae84f386e186e886e881ae86f086dd86ef86e781ae86e286eb86ee86df86e181c181ae86de86f186f081ae86f386dd86ef81ae86e586f086ef86e186e886e281ae86ef86e486eb86f081ae86e086eb86f386ea0a86de86f581ae86f086e486e181ae86cd86f181ae84f886f186ea86e086dd86e981c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_RT.CPK",
+        "id": 55,
+        "source_sha256": "20b0166714f31a2826df7f77e5e80070875b579746fe4d9f625b732106af597f",
+        "fields": {
+          "DSCR": {
+            "text": "　A Newtype-only mobile suit of the Neo Zeon forces.\n　Developed at Anaheim Electronics' Granada plant. Two units were built as\nprototypes, and the red unit among them became Quess's personal machine.\n　It adopts a Psycho-Frame, giving it excellent control responsiveness and\nreadiness.\n　Much of its armament, including its six funnels, is shared with Gyunei's\nmachine, but Quess's machine is equipped with a mega gatling gun.",
+            "encoded_hex": "814084f281ae86cd86e186f386f086f586ec86e181c286eb86ea86e886f581ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86eb86e281ae86f086e486e181ae86cd86e186eb81ae86d986e186eb86ea81ae86e286eb86ee86df86e186ef81c30a814084f586e186f286e186e886eb86ec86e186e081ae86dd86f081ae84f286ea86dd86e486e186e586e981ae84f686e886e186df86f086ee86eb86ea86e586df86ef81b481ae84f886ee86dd86ea86dd86e086dd81ae86ec86e886dd86ea86f081c381ae86d386f386eb81ae86f186ea86e586f086ef81ae86f386e186ee86e181ae86de86f186e586e886f081ae86dd86ef0a86ec86ee86eb86f086eb86f086f586ec86e186ef81c181ae86dd86ea86e081ae86f086e486e181ae86ee86e186e081ae86f186ea86e586f081ae86dd86e986eb86ea86e381ae86f086e486e186e981ae86de86e186df86dd86e986e181ae86d086f186e186ef86ef81b486ef81ae86ec86e186ee86ef86eb86ea86dd86e881ae86e986dd86df86e486e586ea86e181c30a814084fa86f081ae86dd86e086eb86ec86f086ef81ae86dd81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86e386e586f286e586ea86e381ae86e586f081ae86e186f486df86e186e886e886e186ea86f081ae86df86eb86ea86f086ee86eb86e881ae86ee86e186ef86ec86eb86ea86ef86e586f286e186ea86e186ef86ef81ae86dd86ea86e00a86ee86e186dd86e086e586ea86e186ef86ef81c30a814086cc86f186df86e481ae86eb86e281ae86e586f086ef81ae86dd86ee86e986dd86e986e186ea86f081c181ae86e586ea86df86e886f186e086e586ea86e381ae86e586f086ef81ae86ef86e586f481ae86e286f186ea86ea86e186e886ef81c181ae86e586ef81ae86ef86e486dd86ee86e186e081ae86f386e586f086e481ae84f886f586f186ea86e186e581b486ef0a86e986dd86df86e486e586ea86e181c181ae86de86f186f081ae86d086f186e186ef86ef81b486ef81ae86e986dd86df86e486e586ea86e181ae86e586ef81ae86e186ed86f186e586ec86ec86e186e081ae86f386e586f086e481ae86dd81ae86e986e186e386dd81ae86e386dd86f086e886e586ea86e381ae86e386f186ea81c3"
+          },
+          "DSC2": {
+            "text": "　A Newtype-only mobile suit of the Neo Zeon forces.\n　Developed at Anaheim Electronics' Granada plant. Two units were built as\nprototypes, and the red unit among them became Quess's personal machine.\n　It adopts a Psycho-Frame, giving it excellent control responsiveness and\nreadiness.\n　Much of its armament, including its six funnels, is shared with Gyunei's\nmachine, but Quess's machine is equipped with a mega gatling gun.",
+            "encoded_hex": "814084f281ae86cd86e186f386f086f586ec86e181c286eb86ea86e886f581ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86eb86e281ae86f086e486e181ae86cd86e186eb81ae86d986e186eb86ea81ae86e286eb86ee86df86e186ef81c30a814084f586e186f286e186e886eb86ec86e186e081ae86dd86f081ae84f286ea86dd86e486e186e586e981ae84f686e886e186df86f086ee86eb86ea86e586df86ef81b481ae84f886ee86dd86ea86dd86e086dd81ae86ec86e886dd86ea86f081c381ae86d386f386eb81ae86f186ea86e586f086ef81ae86f386e186ee86e181ae86de86f186e586e886f081ae86dd86ef0a86ec86ee86eb86f086eb86f086f586ec86e186ef81c181ae86dd86ea86e081ae86f086e486e181ae86ee86e186e081ae86f186ea86e586f081ae86dd86e986eb86ea86e381ae86f086e486e186e981ae86de86e186df86dd86e986e181ae86d086f186e186ef86ef81b486ef81ae86ec86e186ee86ef86eb86ea86dd86e881ae86e986dd86df86e486e586ea86e181c30a814084fa86f081ae86dd86e086eb86ec86f086ef81ae86dd81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86e386e586f286e586ea86e381ae86e586f081ae86e186f486df86e186e886e886e186ea86f081ae86df86eb86ea86f086ee86eb86e881ae86ee86e186ef86ec86eb86ea86ef86e586f286e186ea86e186ef86ef81ae86dd86ea86e00a86ee86e186dd86e086e586ea86e186ef86ef81c30a814086cc86f186df86e481ae86eb86e281ae86e586f086ef81ae86dd86ee86e986dd86e986e186ea86f081c181ae86e586ea86df86e886f186e086e586ea86e381ae86e586f086ef81ae86ef86e586f481ae86e286f186ea86ea86e186e886ef81c181ae86e586ef81ae86ef86e486dd86ee86e186e081ae86f386e586f086e481ae84f886f586f186ea86e186e581b486ef0a86e986dd86df86e486e586ea86e181c181ae86de86f186f081ae86d086f186e186ef86ef81b486ef81ae86e986dd86df86e486e586ea86e181ae86e586ef81ae86e186ed86f186e586ec86ec86e186e081ae86f386e586f086e481ae86dd81ae86e986e186e386dd81ae86e386dd86f086e886e586ea86e381ae86e386f186ea81c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_RT.CPK",
+        "id": 57,
+        "source_sha256": "693925ae866aada34d52a86ba186dcf9d3d06703a0c4e8c59321bc14ad6ff7fc",
+        "fields": {
+          "DSCR": {
+            "text": "　A Newtype-only mobile suit of the Neo Zeon forces.\n　The personal machine of Supreme Commander Char Aznable, colored deep\ncrimson.\n　By adopting a Psycho-Frame, it achieved a level of responsiveness far\nbeyond that of previous machine types. Despite its heavy armor, its many\nthrusters also give it high mobility, making it a powerful machine worthy of\nChar.\n　Its main armaments -- a beam shot rifle, an abdominal mega particle\ncannon, a beam saber, funnels, and more -- give it overwhelming firepower\nthat outclasses all others.",
+            "encoded_hex": "814084f281ae86cd86e186f386f086f586ec86e181c286eb86ea86e886f581ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86eb86e281ae86f086e486e181ae86cd86e186eb81ae86d986e186eb86ea81ae86e286eb86ee86df86e186ef81c30a814086d386e486e181ae86ec86e186ee86ef86eb86ea86dd86e881ae86e986dd86df86e486e586ea86e181ae86eb86e281ae86d286f186ec86ee86e186e986e181ae84f486eb86e986e986dd86ea86e086e186ee81ae84f486e486dd86ee81ae84f286f686ea86dd86de86e886e181c181ae86df86eb86e886eb86ee86e186e081ae86e086e186e186ec0a86df86ee86e586e986ef86eb86ea81c30a814084f386f581ae86dd86e086eb86ec86f086e586ea86e381ae86dd81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86e586f081ae86dd86df86e486e586e186f286e186e081ae86dd81ae86e886e186f286e186e881ae86eb86e281ae86ee86e186ef86ec86eb86ea86ef86e586f286e186ea86e186ef86ef81ae86e286dd86ee0a86de86e186f586eb86ea86e081ae86f086e486dd86f081ae86eb86e281ae86ec86ee86e186f286e586eb86f186ef81ae86e986dd86df86e486e586ea86e181ae86f086f586ec86e186ef81c381ae84f586e186ef86ec86e586f086e181ae86e586f086ef81ae86e486e186dd86f286f581ae86dd86ee86e986eb86ee81c181ae86e586f086ef81ae86e986dd86ea86f50a86f086e486ee86f186ef86f086e186ee86ef81ae86dd86e886ef86eb81ae86e386e586f286e181ae86e586f081ae86e486e586e386e481ae86e986eb86de86e586e886e586f086f581c181ae86e986dd86e786e586ea86e381ae86e586f081ae86dd81ae86ec86eb86f386e186ee86e286f186e881ae86e986dd86df86e486e586ea86e181ae86f386eb86ee86f086e486f581ae86eb86e20a84f486e486dd86ee81c30a814084fa86f086ef81ae86e986dd86e586ea81ae86dd86ee86e986dd86e986e186ea86f086ef81ae81c281c281ae86dd81ae86de86e186dd86e981ae86ef86e486eb86f081ae86ee86e586e286e886e181c181ae86dd86ea81ae86dd86de86e086eb86e986e586ea86dd86e881ae86e986e186e386dd81ae86ec86dd86ee86f086e586df86e886e10a86df86dd86ea86ea86eb86ea81c181ae86dd81ae86de86e186dd86e981ae86ef86dd86de86e186ee81c181ae86e286f186ea86ea86e186e886ef81c181ae86dd86ea86e081ae86e986eb86ee86e181ae81c281c281ae86e386e586f286e181ae86e586f081ae86eb86f286e186ee86f386e486e186e886e986e586ea86e381ae86e286e586ee86e186ec86eb86f386e186ee0a86f086e486dd86f081ae86eb86f186f086df86e886dd86ef86ef86e186ef81ae86dd86e886e881ae86eb86f086e486e186ee86ef81c3"
+          },
+          "DSC2": {
+            "text": "　A Newtype-only mobile suit of the Neo Zeon forces.\n　The personal machine of Supreme Commander Char Aznable, colored deep\ncrimson.\n　By adopting a Psycho-Frame, it achieved a level of responsiveness far\nbeyond that of previous machine types. Despite its heavy armor, its many\nthrusters also give it high mobility, making it a powerful machine worthy of\nChar.\n　Its main armaments -- a beam shot rifle, an abdominal mega particle\ncannon, a beam saber, funnels, and more -- give it overwhelming firepower\nthat outclasses all others.",
+            "encoded_hex": "814084f281ae86cd86e186f386f086f586ec86e181c286eb86ea86e886f581ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86eb86e281ae86f086e486e181ae86cd86e186eb81ae86d986e186eb86ea81ae86e286eb86ee86df86e186ef81c30a814086d386e486e181ae86ec86e186ee86ef86eb86ea86dd86e881ae86e986dd86df86e486e586ea86e181ae86eb86e281ae86d286f186ec86ee86e186e986e181ae84f486eb86e986e986dd86ea86e086e186ee81ae84f486e486dd86ee81ae84f286f686ea86dd86de86e886e181c181ae86df86eb86e886eb86ee86e186e081ae86e086e186e186ec0a86df86ee86e586e986ef86eb86ea81c30a814084f386f581ae86dd86e086eb86ec86f086e586ea86e381ae86dd81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86e586f081ae86dd86df86e486e586e186f286e186e081ae86dd81ae86e886e186f286e186e881ae86eb86e281ae86ee86e186ef86ec86eb86ea86ef86e586f286e186ea86e186ef86ef81ae86e286dd86ee0a86de86e186f586eb86ea86e081ae86f086e486dd86f081ae86eb86e281ae86ec86ee86e186f286e586eb86f186ef81ae86e986dd86df86e486e586ea86e181ae86f086f586ec86e186ef81c381ae84f586e186ef86ec86e586f086e181ae86e586f086ef81ae86e486e186dd86f286f581ae86dd86ee86e986eb86ee81c181ae86e586f086ef81ae86e986dd86ea86f50a86f086e486ee86f186ef86f086e186ee86ef81ae86dd86e886ef86eb81ae86e386e586f286e181ae86e586f081ae86e486e586e386e481ae86e986eb86de86e586e886e586f086f581c181ae86e986dd86e786e586ea86e381ae86e586f081ae86dd81ae86ec86eb86f386e186ee86e286f186e881ae86e986dd86df86e486e586ea86e181ae86f386eb86ee86f086e486f581ae86eb86e20a84f486e486dd86ee81c30a814084fa86f086ef81ae86e986dd86e586ea81ae86dd86ee86e986dd86e986e186ea86f086ef81ae81c281c281ae86dd81ae86de86e186dd86e981ae86ef86e486eb86f081ae86ee86e586e286e886e181c181ae86dd86ea81ae86dd86de86e086eb86e986e586ea86dd86e881ae86e986e186e386dd81ae86ec86dd86ee86f086e586df86e886e10a86df86dd86ea86ea86eb86ea81c181ae86dd81ae86de86e186dd86e981ae86ef86dd86de86e186ee81c181ae86e286f186ea86ea86e186e886ef81c181ae86dd86ea86e081ae86e986eb86ee86e181ae81c281c281ae86e386e586f286e181ae86e586f081ae86eb86f286e186ee86f386e486e186e886e986e586ea86e381ae86e286e586ee86e186ec86eb86f386e186ee0a86f086e486dd86f081ae86eb86f186f086df86e886dd86ef86ef86e186ef81ae86dd86e886e881ae86eb86f086e486e186ee86ef81c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_RT.CPK",
+        "id": 93,
+        "source_sha256": "c5938be4952796bd128390a919bb8e076d91f1c87dd790c23a6aca8e05e603c3",
+        "fields": {
+          "DSCR": {
+            "text": "　A prototype mobile suit that was secretly under development at Anaheim\nElectronics.\n　A machine colored pure white all over, with a single horn on its head\nreminiscent of a unicorn.\n　Its movable frame is formed entirely of Psycho-Frame, giving it\nextraordinarily high control responsiveness.\n　Its armament is also powerful; its main weapon, the Beam Magnum,\ndelivers the power of four ordinary beam rifle shots in a single blast.\nHowever, it has the drawback of needing to eject an energy pack after every\nshot, meaning it can only fire five shots even carrying a full load of packs.\nBesides this, it can mount abundant optional equipment, such as the Hyper\nBazooka, suited to the battlefield situation.\n　This unit was developed as the core of the Federation's top-secret\n'Unicorn Project,' and much information about it remains classified. So\nthorough is this secrecy that even those involved in its development cannot\ngrasp anything outside their own assigned area.\n　Its cockpit is fitted with a biometric authentication system, and no one but\nBanagher Links, the first person registered to it, can operate it.",
+            "encoded_hex": "814084f281ae86ec86ee86eb86f086eb86f086f586ec86e181ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86f086e486dd86f081ae86f386dd86ef81ae86ef86e186df86ee86e186f086e886f581ae86f186ea86e086e186ee81ae86e086e186f286e186e886eb86ec86e986e186ea86f081ae86dd86f081ae84f286ea86dd86e486e186e586e90a84f686e886e186df86f086ee86eb86ea86e586df86ef81c30a814084f281ae86e986dd86df86e486e586ea86e181ae86df86eb86e886eb86ee86e186e081ae86ec86f186ee86e181ae86f386e486e586f086e181ae86dd86e886e881ae86eb86f286e186ee81c181ae86f386e586f086e481ae86dd81ae86ef86e586ea86e386e886e181ae86e486eb86ee86ea81ae86eb86ea81ae86e586f086ef81ae86e486e186dd86e00a86ee86e186e986e586ea86e586ef86df86e186ea86f081ae86eb86e281ae86dd81ae86f186ea86e586df86eb86ee86ea81c30a814084fa86f086ef81ae86e986eb86f286dd86de86e886e181ae86e286ee86dd86e986e181ae86e586ef81ae86e286eb86ee86e986e186e081ae86e186ea86f086e586ee86e186e886f581ae86eb86e281ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86e386e586f286e586ea86e381ae86e586f00a86e186f486f086ee86dd86eb86ee86e086e586ea86dd86ee86e586e886f581ae86e486e586e386e481ae86df86eb86ea86f086ee86eb86e881ae86ee86e186ef86ec86eb86ea86ef86e586f286e186ea86e186ef86ef81c30a814084fa86f086ef81ae86dd86ee86e986dd86e986e186ea86f081ae86e586ef81ae86dd86e886ef86eb81ae86ec86eb86f386e186ee86e286f186e881d781ae86e586f086ef81ae86e986dd86e586ea81ae86f386e186dd86ec86eb86ea81c181ae86f086e486e181ae84f386e186dd86e981ae86cc86dd86e386ea86f186e981c10a86e086e186e886e586f286e186ee86ef81ae86f086e486e181ae86ec86eb86f386e186ee81ae86eb86e281ae86e286eb86f186ee81ae86eb86ee86e086e586ea86dd86ee86f581ae86de86e186dd86e981ae86ee86e586e286e886e181ae86ef86e486eb86f086ef81ae86e586ea81ae86dd81ae86ef86e586ea86e386e886e181ae86de86e886dd86ef86f081c30a84f986eb86f386e186f286e186ee81c181ae86e586f081ae86e486dd86ef81ae86f086e486e181ae86e086ee86dd86f386de86dd86df86e781ae86eb86e281ae86ea86e186e186e086e586ea86e381ae86f086eb81ae86e186e686e186df86f081ae86dd86ea81ae86e186ea86e186ee86e386f581ae86ec86dd86df86e781ae86dd86e286f086e186ee81ae86e186f286e186ee86f50a86ef86e486eb86f081c181ae86e986e186dd86ea86e586ea86e381ae86e586f081ae86df86dd86ea81ae86eb86ea86e886f581ae86e286e586ee86e181ae86e286e586f286e181ae86ef86e486eb86f086ef81ae86e186f286e186ea81ae86df86dd86ee86ee86f586e586ea86e381ae86dd81ae86e286f186e886e881ae86e886eb86dd86e081ae86eb86e281ae86ec86dd86df86e786ef81c30a84f386e186ef86e586e086e186ef81ae86f086e486e586ef81c181ae86e586f081ae86df86dd86ea81ae86e986eb86f186ea86f081ae86dd86de86f186ea86e086dd86ea86f081ae86eb86ec86f086e586eb86ea86dd86e881ae86e186ed86f186e586ec86e986e186ea86f081c181ae86ef86f186df86e481ae86dd86ef81ae86f086e486e181ae84f986f586ec86e186ee0a84f386dd86f686eb86eb86e786dd81c181ae86ef86f186e586f086e186e081ae86f086eb81ae86f086e486e181ae86de86dd86f086f086e886e186e286e586e186e886e081ae86ef86e586f086f186dd86f086e586eb86ea81c30a814086d386e486e586ef81ae86f186ea86e586f081ae86f386dd86ef81ae86e086e186f286e186e886eb86ec86e186e081ae86dd86ef81ae86f086e486e181ae86df86eb86ee86e181ae86eb86e281ae86f086e486e181ae84f786e186e086e186ee86dd86f086e586eb86ea81b486ef81ae86f086eb86ec81c286ef86e186df86ee86e186f00a81b486d486ea86e586df86eb86ee86ea81ae86cf86ee86eb86e686e186df86f081c181b481ae86dd86ea86e081ae86e986f186df86e481ae86e586ea86e286eb86ee86e986dd86f086e586eb86ea81ae86dd86de86eb86f186f081ae86e586f081ae86ee86e186e986dd86e586ea86ef81ae86df86e886dd86ef86ef86e586e286e586e186e081c381ae86d286eb0a86f086e486eb86ee86eb86f186e386e481ae86e586ef81ae86f086e486e586ef81ae86ef86e186df86ee86e186df86f581ae86f086e486dd86f081ae86e186f286e186ea81ae86f086e486eb86ef86e181ae86e586ea86f286eb86e886f286e186e081ae86e586ea81ae86e586f086ef81ae86e086e186f286e186e886eb86ec86e986e186ea86f081ae86df86dd86ea86ea86eb86f00a86e386ee86dd86ef86ec81ae86dd86ea86f586f086e486e586ea86e381ae86eb86f186f086ef86e586e086e181ae86f086e486e186e586ee81ae86eb86f386ea81ae86dd86ef86ef86e586e386ea86e186e081ae86dd86ee86e186dd81c30a814084fa86f086ef81ae86df86eb86df86e786ec86e586f081ae86e586ef81ae86e286e586f086f086e186e081ae86f386e586f086e481ae86dd81ae86de86e586eb86e986e186f086ee86e586df81ae86dd86f186f086e486e186ea86f086e586df86dd86f086e586eb86ea81ae86ef86f586ef86f086e186e981c181ae86dd86ea86e081ae86ea86eb81ae86eb86ea86e181ae86de86f186f00a84f386dd86ea86dd86e386e486e186ee81ae86cb86e586ea86e786ef81c181ae86f086e486e181ae86e286e586ee86ef86f081ae86ec86e186ee86ef86eb86ea81ae86ee86e186e386e586ef86f086e186ee86e186e081ae86f086eb81ae86e586f081c181ae86df86dd86ea81ae86eb86ec86e186ee86dd86f086e181ae86e586f081c3"
+          },
+          "DSC2": {
+            "text": "　A prototype mobile suit that was secretly under development at Anaheim\nElectronics.\n　A machine colored pure white all over, with a single horn on its head\nreminiscent of a unicorn.\n　Its movable frame is formed entirely of Psycho-Frame, giving it\nextraordinarily high control responsiveness.\n　Its armament is also powerful; its main weapon, the Beam Magnum,\ndelivers the power of four ordinary beam rifle shots in a single blast.\nHowever, it has the drawback of needing to eject an energy pack after every\nshot, meaning it can only fire five shots even carrying a full load of packs.\nBesides this, it can mount abundant optional equipment, such as the Hyper\nBazooka, suited to the battlefield situation.\n　This unit was developed as the core of the Federation's top-secret\n'Unicorn Project,' and much information about it remains classified. So\nthorough is this secrecy that even those involved in its development cannot\ngrasp anything outside their own assigned area.\n　Its cockpit is fitted with a biometric authentication system, and no one but\nBanagher Links, the first person registered to it, can operate it.",
+            "encoded_hex": "814084f281ae86ec86ee86eb86f086eb86f086f586ec86e181ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86f086e486dd86f081ae86f386dd86ef81ae86ef86e186df86ee86e186f086e886f581ae86f186ea86e086e186ee81ae86e086e186f286e186e886eb86ec86e986e186ea86f081ae86dd86f081ae84f286ea86dd86e486e186e586e90a84f686e886e186df86f086ee86eb86ea86e586df86ef81c30a814084f281ae86e986dd86df86e486e586ea86e181ae86df86eb86e886eb86ee86e186e081ae86ec86f186ee86e181ae86f386e486e586f086e181ae86dd86e886e881ae86eb86f286e186ee81c181ae86f386e586f086e481ae86dd81ae86ef86e586ea86e386e886e181ae86e486eb86ee86ea81ae86eb86ea81ae86e586f086ef81ae86e486e186dd86e00a86ee86e186e986e586ea86e586ef86df86e186ea86f081ae86eb86e281ae86dd81ae86f186ea86e586df86eb86ee86ea81c30a814084fa86f086ef81ae86e986eb86f286dd86de86e886e181ae86e286ee86dd86e986e181ae86e586ef81ae86e286eb86ee86e986e186e081ae86e186ea86f086e586ee86e186e886f581ae86eb86e281ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86e386e586f286e586ea86e381ae86e586f00a86e186f486f086ee86dd86eb86ee86e086e586ea86dd86ee86e586e886f581ae86e486e586e386e481ae86df86eb86ea86f086ee86eb86e881ae86ee86e186ef86ec86eb86ea86ef86e586f286e186ea86e186ef86ef81c30a814084fa86f086ef81ae86dd86ee86e986dd86e986e186ea86f081ae86e586ef81ae86dd86e886ef86eb81ae86ec86eb86f386e186ee86e286f186e881d781ae86e586f086ef81ae86e986dd86e586ea81ae86f386e186dd86ec86eb86ea81c181ae86f086e486e181ae84f386e186dd86e981ae86cc86dd86e386ea86f186e981c10a86e086e186e886e586f286e186ee86ef81ae86f086e486e181ae86ec86eb86f386e186ee81ae86eb86e281ae86e286eb86f186ee81ae86eb86ee86e086e586ea86dd86ee86f581ae86de86e186dd86e981ae86ee86e586e286e886e181ae86ef86e486eb86f086ef81ae86e586ea81ae86dd81ae86ef86e586ea86e386e886e181ae86de86e886dd86ef86f081c30a84f986eb86f386e186f286e186ee81c181ae86e586f081ae86e486dd86ef81ae86f086e486e181ae86e086ee86dd86f386de86dd86df86e781ae86eb86e281ae86ea86e186e186e086e586ea86e381ae86f086eb81ae86e186e686e186df86f081ae86dd86ea81ae86e186ea86e186ee86e386f581ae86ec86dd86df86e781ae86dd86e286f086e186ee81ae86e186f286e186ee86f50a86ef86e486eb86f081c181ae86e986e186dd86ea86e586ea86e381ae86e586f081ae86df86dd86ea81ae86eb86ea86e886f581ae86e286e586ee86e181ae86e286e586f286e181ae86ef86e486eb86f086ef81ae86e186f286e186ea81ae86df86dd86ee86ee86f586e586ea86e381ae86dd81ae86e286f186e886e881ae86e886eb86dd86e081ae86eb86e281ae86ec86dd86df86e786ef81c30a84f386e186ef86e586e086e186ef81ae86f086e486e586ef81c181ae86e586f081ae86df86dd86ea81ae86e986eb86f186ea86f081ae86dd86de86f186ea86e086dd86ea86f081ae86eb86ec86f086e586eb86ea86dd86e881ae86e186ed86f186e586ec86e986e186ea86f081c181ae86ef86f186df86e481ae86dd86ef81ae86f086e486e181ae84f986f586ec86e186ee0a84f386dd86f686eb86eb86e786dd81c181ae86ef86f186e586f086e186e081ae86f086eb81ae86f086e486e181ae86de86dd86f086f086e886e186e286e586e186e886e081ae86ef86e586f086f186dd86f086e586eb86ea81c30a814086d386e486e586ef81ae86f186ea86e586f081ae86f386dd86ef81ae86e086e186f286e186e886eb86ec86e186e081ae86dd86ef81ae86f086e486e181ae86df86eb86ee86e181ae86eb86e281ae86f086e486e181ae84f786e186e086e186ee86dd86f086e586eb86ea81b486ef81ae86f086eb86ec81c286ef86e186df86ee86e186f00a81b486d486ea86e586df86eb86ee86ea81ae86cf86ee86eb86e686e186df86f081c181b481ae86dd86ea86e081ae86e986f186df86e481ae86e586ea86e286eb86ee86e986dd86f086e586eb86ea81ae86dd86de86eb86f186f081ae86e586f081ae86ee86e186e986dd86e586ea86ef81ae86df86e886dd86ef86ef86e586e286e586e186e081c381ae86d286eb0a86f086e486eb86ee86eb86f186e386e481ae86e586ef81ae86f086e486e586ef81ae86ef86e186df86ee86e186df86f581ae86f086e486dd86f081ae86e186f286e186ea81ae86f086e486eb86ef86e181ae86e586ea86f286eb86e886f286e186e081ae86e586ea81ae86e586f086ef81ae86e086e186f286e186e886eb86ec86e986e186ea86f081ae86df86dd86ea86ea86eb86f00a86e386ee86dd86ef86ec81ae86dd86ea86f586f086e486e586ea86e381ae86eb86f186f086ef86e586e086e181ae86f086e486e186e586ee81ae86eb86f386ea81ae86dd86ef86ef86e586e386ea86e186e081ae86dd86ee86e186dd81c30a814084fa86f086ef81ae86df86eb86df86e786ec86e586f081ae86e586ef81ae86e286e586f086f086e186e081ae86f386e586f086e481ae86dd81ae86de86e586eb86e986e186f086ee86e586df81ae86dd86f186f086e486e186ea86f086e586df86dd86f086e586eb86ea81ae86ef86f586ef86f086e186e981c181ae86dd86ea86e081ae86ea86eb81ae86eb86ea86e181ae86de86f186f00a84f386dd86ea86dd86e386e486e186ee81ae86cb86e586ea86e786ef81c181ae86f086e486e181ae86e286e586ee86ef86f081ae86ec86e186ee86ef86eb86ea81ae86ee86e186e386e586ef86f086e186ee86e186e081ae86f086eb81ae86e586f081c181ae86df86dd86ea81ae86eb86ec86e186ee86dd86f086e181ae86e586f081c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_RT.CPK",
+        "id": 94,
+        "source_sha256": "a4eceade96f1925e06ff995d05e731a1c2447d61399448a3d1d9bea60addaa0e",
+        "fields": {
+          "DSCR": {
+            "text": "　Another form of the Unicorn Gundam, which appears when the special OS\n'NT-D' installed in the unit activates.\n　The frame throughout its body extends, and the armor slides open at the\nseams, exposing the Psycho-Frame that glows red beneath. The horn on its\nhead also spreads open to the left and right as the unit 'transforms' into a\nGundam.\n　In this form, the pilot's thoughts, read through the frame throughout the\nbody, are directly reflected in the unit's movements. This system makes it\npossible to move the machine by thought alone. In doing so, it becomes\npossible to draw out the unit's performance to its limits, producing mobility\nthat exceeds human perception.\n　On the other hand, the G-forces generated by its mobility and the strain on\nthe brain from using the psycommu place a heavy burden on the pilot, and\nthe operational limit a pilot can endure is thought to be around five minutes.\n　'NT-D' stands for 'Newtype Destroyer', and the system activates\nautomatically when it detects the sensory waves of a Newtype or an\nEnhanced Human aboard an enemy unit.\n　Once this system activates, the psycommu system overrides the pilot's\nwill, and their thinking becomes fixated solely on destroying the enemy unit.\n　Because of this, it is speculated that the unit may have been developed as\na hunting machine intended for the extermination of Newtypes.\n　The unit also has a system called the 'Laplace Program' built into it by\nCardeas Vist's own hand, one that was not part of its original specifications.\nUnder certain conditions, this system progressively reveals the path leading\nto Laplace's Box, giving the unit the role of a key to unlocking it as well.\n　Soon after he began piloting it, Banagher was at the mercy of the NT-D,\nbut as he grew, he became able to trigger Destroy Mode without being\nswallowed by the system.",
+            "encoded_hex": "814084f286ea86eb86f086e486e186ee81ae86e286eb86ee86e981ae86eb86e281ae86f086e486e181ae86d486ea86e586df86eb86ee86ea81ae84f886f186ea86e086dd86e981c181ae86f386e486e586df86e481ae86dd86ec86ec86e186dd86ee86ef81ae86f386e486e186ea81ae86f086e486e181ae86ef86ec86e186df86e586dd86e881ae86ce86d20a81b486cd86d381c284f581b481ae86e586ea86ef86f086dd86e886e886e186e081ae86e586ea81ae86f086e486e181ae86f186ea86e586f081ae86dd86df86f086e586f286dd86f086e186ef81c30a814086d386e486e181ae86e286ee86dd86e986e181ae86f086e486ee86eb86f186e386e486eb86f186f081ae86e586f086ef81ae86de86eb86e086f581ae86e186f486f086e186ea86e086ef81c181ae86dd86ea86e081ae86f086e486e181ae86dd86ee86e986eb86ee81ae86ef86e886e586e086e186ef81ae86eb86ec86e186ea81ae86dd86f081ae86f086e486e10a86ef86e186dd86e986ef81c181ae86e186f486ec86eb86ef86e586ea86e381ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86f086e486dd86f081ae86e386e886eb86f386ef81ae86ee86e186e081ae86de86e186ea86e186dd86f086e481c381ae86d386e486e181ae86e486eb86ee86ea81ae86eb86ea81ae86e586f086ef0a86e486e186dd86e081ae86dd86e886ef86eb81ae86ef86ec86ee86e186dd86e086ef81ae86eb86ec86e186ea81ae86f086eb81ae86f086e486e181ae86e886e186e286f081ae86dd86ea86e081ae86ee86e586e386e486f081ae86dd86ef81ae86f086e486e181ae86f186ea86e586f081ae81b486f086ee86dd86ea86ef86e286eb86ee86e986ef81b481ae86e586ea86f086eb81ae86dd0a84f886f186ea86e086dd86e981c30a814084fa86ea81ae86f086e486e586ef81ae86e286eb86ee86e981c181ae86f086e486e181ae86ec86e586e886eb86f081b486ef81ae86f086e486eb86f186e386e486f086ef81c181ae86ee86e186dd86e081ae86f086e486ee86eb86f186e386e481ae86f086e486e181ae86e286ee86dd86e986e181ae86f086e486ee86eb86f186e386e486eb86f186f081ae86f086e486e10a86de86eb86e086f581c181ae86dd86ee86e181ae86e086e586ee86e186df86f086e886f581ae86ee86e186e286e886e186df86f086e186e081ae86e586ea81ae86f086e486e181ae86f186ea86e586f081b486ef81ae86e986eb86f286e186e986e186ea86f086ef81c381ae86d386e486e586ef81ae86ef86f586ef86f086e186e981ae86e986dd86e786e186ef81ae86e586f00a86ec86eb86ef86ef86e586de86e886e181ae86f086eb81ae86e986eb86f286e181ae86f086e486e181ae86e986dd86df86e486e586ea86e181ae86de86f581ae86f086e486eb86f186e386e486f081ae86dd86e886eb86ea86e181c381ae84fa86ea81ae86e086eb86e586ea86e381ae86ef86eb81c181ae86e586f081ae86de86e186df86eb86e986e186ef0a86ec86eb86ef86ef86e586de86e886e181ae86f086eb81ae86e086ee86dd86f381ae86eb86f186f081ae86f086e486e181ae86f186ea86e586f081b486ef81ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181ae86f086eb81ae86e586f086ef81ae86e886e586e986e586f086ef81c181ae86ec86ee86eb86e086f186df86e586ea86e381ae86e986eb86de86e586e886e586f086f50a86f086e486dd86f081ae86e186f486df86e186e186e086ef81ae86e486f186e986dd86ea81ae86ec86e186ee86df86e186ec86f086e586eb86ea81c30a814086ce86ea81ae86f086e486e181ae86eb86f086e486e186ee81ae86e486dd86ea86e081c181ae86f086e486e181ae84f881c286e286eb86ee86df86e186ef81ae86e386e186ea86e186ee86dd86f086e186e081ae86de86f581ae86e586f086ef81ae86e986eb86de86e586e886e586f086f581ae86dd86ea86e081ae86f086e486e181ae86ef86f086ee86dd86e586ea81ae86eb86ea0a86f086e486e181ae86de86ee86dd86e586ea81ae86e286ee86eb86e981ae86f186ef86e586ea86e381ae86f086e486e181ae86ec86ef86f586df86eb86e986e986f181ae86ec86e886dd86df86e181ae86dd81ae86e486e186dd86f286f581ae86de86f186ee86e086e186ea81ae86eb86ea81ae86f086e486e181ae86ec86e586e886eb86f081c181ae86dd86ea86e00a86f086e486e181ae86eb86ec86e186ee86dd86f086e586eb86ea86dd86e881ae86e886e586e986e586f081ae86dd81ae86ec86e586e886eb86f081ae86df86dd86ea81ae86e186ea86e086f186ee86e181ae86e586ef81ae86f086e486eb86f186e386e486f081ae86f086eb81ae86de86e181ae86dd86ee86eb86f186ea86e081ae86e286e586f286e181ae86e986e586ea86f186f086e186ef81c30a814081b486cd86d381c284f581b481ae86ef86f086dd86ea86e086ef81ae86e286eb86ee81ae81b486cd86e186f386f086f586ec86e181ae84f586e186ef86f086ee86eb86f586e186ee81b481c181ae86dd86ea86e081ae86f086e486e181ae86ef86f586ef86f086e186e981ae86dd86df86f086e586f286dd86f086e186ef0a86dd86f186f086eb86e986dd86f086e586df86dd86e886e886f581ae86f386e486e186ea81ae86e586f081ae86e086e186f086e186df86f086ef81ae86f086e486e181ae86ef86e186ea86ef86eb86ee86f581ae86f386dd86f286e186ef81ae86eb86e281ae86dd81ae86cd86e186f386f086f586ec86e181ae86eb86ee81ae86dd86ea0a84f686ea86e486dd86ea86df86e186e081ae84f986f186e986dd86ea81ae86dd86de86eb86dd86ee86e081ae86dd86ea81ae86e186ea86e186e986f581ae86f186ea86e586f081c30a814086ce86ea86df86e181ae86f086e486e586ef81ae86ef86f586ef86f086e186e981ae86dd86df86f086e586f286dd86f086e186ef81c181ae86f086e486e181ae86ec86ef86f586df86eb86e986e986f181ae86ef86f586ef86f086e186e981ae86eb86f286e186ee86ee86e586e086e186ef81ae86f086e486e181ae86ec86e586e886eb86f081b486ef0a86f386e586e886e881c181ae86dd86ea86e081ae86f086e486e186e586ee81ae86f086e486e586ea86e786e586ea86e381ae86de86e186df86eb86e986e186ef81ae86e286e586f486dd86f086e186e081ae86ef86eb86e886e186e886f581ae86eb86ea81ae86e086e186ef86f086ee86eb86f586e586ea86e381ae86f086e486e181ae86e186ea86e186e986f581ae86f186ea86e586f081c30a814084f386e186df86dd86f186ef86e181ae86eb86e281ae86f086e486e586ef81c181ae86e586f081ae86e586ef81ae86ef86ec86e186df86f186e886dd86f086e186e081ae86f086e486dd86f081ae86f086e486e181ae86f186ea86e586f081ae86e986dd86f581ae86e486dd86f286e181ae86de86e186e186ea81ae86e086e186f286e186e886eb86ec86e186e081ae86dd86ef0a86dd81ae86e486f186ea86f086e586ea86e381ae86e986dd86df86e486e586ea86e181ae86e586ea86f086e186ea86e086e186e081ae86e286eb86ee81ae86f086e486e181ae86e186f486f086e186ee86e986e586ea86dd86f086e586eb86ea81ae86eb86e281ae86cd86e186f386f086f586ec86e186ef81c30a814086d386e486e181ae86f186ea86e586f081ae86dd86e886ef86eb81ae86e486dd86ef81ae86dd81ae86ef86f586ef86f086e186e981ae86df86dd86e886e886e186e081ae86f086e486e181ae81b486cb86dd86ec86e886dd86df86e181ae86cf86ee86eb86e386ee86dd86e981b481ae86de86f186e586e886f081ae86e586ea86f086eb81ae86e586f081ae86de86f50a84f486dd86ee86e086e186dd86ef81ae86d586e586ef86f081b486ef81ae86eb86f386ea81ae86e486dd86ea86e081c181ae86eb86ea86e181ae86f086e486dd86f081ae86f386dd86ef81ae86ea86eb86f081ae86ec86dd86ee86f081ae86eb86e281ae86e586f086ef81ae86eb86ee86e586e386e586ea86dd86e881ae86ef86ec86e186df86e586e286e586df86dd86f086e586eb86ea86ef81c30a86d486ea86e086e186ee81ae86df86e186ee86f086dd86e586ea81ae86df86eb86ea86e086e586f086e586eb86ea86ef81c181ae86f086e486e586ef81ae86ef86f586ef86f086e186e981ae86ec86ee86eb86e386ee86e186ef86ef86e586f286e186e886f581ae86ee86e186f286e186dd86e886ef81ae86f086e486e181ae86ec86dd86f086e481ae86e886e186dd86e086e586ea86e30a86f086eb81ae86cb86dd86ec86e886dd86df86e181b486ef81ae84f386eb86f481c181ae86e386e586f286e586ea86e381ae86f086e486e181ae86f186ea86e586f081ae86f086e486e181ae86ee86eb86e886e181ae86eb86e281ae86dd81ae86e786e186f581ae86f086eb81ae86f186ea86e886eb86df86e786e586ea86e381ae86e586f081ae86dd86ef81ae86f386e186e886e881c30a814086d286eb86eb86ea81ae86dd86e286f086e186ee81ae86e486e181ae86de86e186e386dd86ea81ae86ec86e586e886eb86f086e586ea86e381ae86e586f081c181ae84f386dd86ea86dd86e386e486e186ee81ae86f386dd86ef81ae86dd86f081ae86f086e486e181ae86e986e186ee86df86f581ae86eb86e281ae86f086e486e181ae86cd86d381c284f581c10a86de86f186f081ae86dd86ef81ae86e486e181ae86e386ee86e186f381c181ae86e486e181ae86de86e186df86dd86e986e181ae86dd86de86e886e181ae86f086eb81ae86f086ee86e586e386e386e186ee81ae84f586e186ef86f086ee86eb86f581ae86cc86eb86e086e181ae86f386e586f086e486eb86f186f081ae86de86e186e586ea86e30a86ef86f386dd86e886e886eb86f386e186e081ae86de86f581ae86f086e486e181ae86ef86f586ef86f086e186e981c3"
+          },
+          "DSC2": {
+            "text": "　Another form of the Unicorn Gundam, which appears when the special OS\n'NT-D' installed in the unit activates.\n　The frame throughout its body extends, and the armor slides open at the\nseams, exposing the Psycho-Frame that glows red beneath. The horn on its\nhead also spreads open to the left and right as the unit 'transforms' into a\nGundam.\n　In this form, the pilot's thoughts, read through the frame throughout the\nbody, are directly reflected in the unit's movements. This system makes it\npossible to move the machine by thought alone. In doing so, it becomes\npossible to draw out the unit's performance to its limits, producing mobility\nthat exceeds human perception.\n　On the other hand, the G-forces generated by its mobility and the strain on\nthe brain from using the psycommu place a heavy burden on the pilot, and\nthe operational limit a pilot can endure is thought to be around five minutes.\n　'NT-D' stands for 'Newtype Destroyer', and the system activates\nautomatically when it detects the sensory waves of a Newtype or an\nEnhanced Human aboard an enemy unit.\n　Once this system activates, the psycommu system overrides the pilot's\nwill, and their thinking becomes fixated solely on destroying the enemy unit.\n　Because of this, it is speculated that the unit may have been developed as\na hunting machine intended for the extermination of Newtypes.\n　The unit also has a system called the 'Laplace Program' built into it by\nCardeas Vist's own hand, one that was not part of its original specifications.\nUnder certain conditions, this system progressively reveals the path leading\nto Laplace's Box, giving the unit the role of a key to unlocking it as well.\n　Soon after he began piloting it, Banagher was at the mercy of the NT-D,\nbut as he grew, he became able to trigger Destroy Mode without being\nswallowed by the system.\n　This form, too, is merely one of the Unicorn's provisional forms, and it\nreveals its true form as Banagher's Newtype ability grows.",
+            "encoded_hex": "814084f286ea86eb86f086e486e186ee81ae86e286eb86ee86e981ae86eb86e281ae86f086e486e181ae86d486ea86e586df86eb86ee86ea81ae84f886f186ea86e086dd86e981c181ae86f386e486e586df86e481ae86dd86ec86ec86e186dd86ee86ef81ae86f386e486e186ea81ae86f086e486e181ae86ef86ec86e186df86e586dd86e881ae86ce86d20a81b486cd86d381c284f581b481ae86e586ea86ef86f086dd86e886e886e186e081ae86e586ea81ae86f086e486e181ae86f186ea86e586f081ae86dd86df86f086e586f286dd86f086e186ef81c30a814086d386e486e181ae86e286ee86dd86e986e181ae86f086e486ee86eb86f186e386e486eb86f186f081ae86e586f086ef81ae86de86eb86e086f581ae86e186f486f086e186ea86e086ef81c181ae86dd86ea86e081ae86f086e486e181ae86dd86ee86e986eb86ee81ae86ef86e886e586e086e186ef81ae86eb86ec86e186ea81ae86dd86f081ae86f086e486e10a86ef86e186dd86e986ef81c181ae86e186f486ec86eb86ef86e586ea86e381ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86f086e486dd86f081ae86e386e886eb86f386ef81ae86ee86e186e081ae86de86e186ea86e186dd86f086e481c381ae86d386e486e181ae86e486eb86ee86ea81ae86eb86ea81ae86e586f086ef0a86e486e186dd86e081ae86dd86e886ef86eb81ae86ef86ec86ee86e186dd86e086ef81ae86eb86ec86e186ea81ae86f086eb81ae86f086e486e181ae86e886e186e286f081ae86dd86ea86e081ae86ee86e586e386e486f081ae86dd86ef81ae86f086e486e181ae86f186ea86e586f081ae81b486f086ee86dd86ea86ef86e286eb86ee86e986ef81b481ae86e586ea86f086eb81ae86dd0a84f886f186ea86e086dd86e981c30a814084fa86ea81ae86f086e486e586ef81ae86e286eb86ee86e981c181ae86f086e486e181ae86ec86e586e886eb86f081b486ef81ae86f086e486eb86f186e386e486f086ef81c181ae86ee86e186dd86e081ae86f086e486ee86eb86f186e386e481ae86f086e486e181ae86e286ee86dd86e986e181ae86f086e486ee86eb86f186e386e486eb86f186f081ae86f086e486e10a86de86eb86e086f581c181ae86dd86ee86e181ae86e086e586ee86e186df86f086e886f581ae86ee86e186e286e886e186df86f086e186e081ae86e586ea81ae86f086e486e181ae86f186ea86e586f081b486ef81ae86e986eb86f286e186e986e186ea86f086ef81c381ae86d386e486e586ef81ae86ef86f586ef86f086e186e981ae86e986dd86e786e186ef81ae86e586f00a86ec86eb86ef86ef86e586de86e886e181ae86f086eb81ae86e986eb86f286e181ae86f086e486e181ae86e986dd86df86e486e586ea86e181ae86de86f581ae86f086e486eb86f186e386e486f081ae86dd86e886eb86ea86e181c381ae84fa86ea81ae86e086eb86e586ea86e381ae86ef86eb81c181ae86e586f081ae86de86e186df86eb86e986e186ef0a86ec86eb86ef86ef86e586de86e886e181ae86f086eb81ae86e086ee86dd86f381ae86eb86f186f081ae86f086e486e181ae86f186ea86e586f081b486ef81ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181ae86f086eb81ae86e586f086ef81ae86e886e586e986e586f086ef81c181ae86ec86ee86eb86e086f186df86e586ea86e381ae86e986eb86de86e586e886e586f086f50a86f086e486dd86f081ae86e186f486df86e186e186e086ef81ae86e486f186e986dd86ea81ae86ec86e186ee86df86e186ec86f086e586eb86ea81c30a814086ce86ea81ae86f086e486e181ae86eb86f086e486e186ee81ae86e486dd86ea86e081c181ae86f086e486e181ae84f881c286e286eb86ee86df86e186ef81ae86e386e186ea86e186ee86dd86f086e186e081ae86de86f581ae86e586f086ef81ae86e986eb86de86e586e886e586f086f581ae86dd86ea86e081ae86f086e486e181ae86ef86f086ee86dd86e586ea81ae86eb86ea0a86f086e486e181ae86de86ee86dd86e586ea81ae86e286ee86eb86e981ae86f186ef86e586ea86e381ae86f086e486e181ae86ec86ef86f586df86eb86e986e986f181ae86ec86e886dd86df86e181ae86dd81ae86e486e186dd86f286f581ae86de86f186ee86e086e186ea81ae86eb86ea81ae86f086e486e181ae86ec86e586e886eb86f081c181ae86dd86ea86e00a86f086e486e181ae86eb86ec86e186ee86dd86f086e586eb86ea86dd86e881ae86e886e586e986e586f081ae86dd81ae86ec86e586e886eb86f081ae86df86dd86ea81ae86e186ea86e086f186ee86e181ae86e586ef81ae86f086e486eb86f186e386e486f081ae86f086eb81ae86de86e181ae86dd86ee86eb86f186ea86e081ae86e286e586f286e181ae86e986e586ea86f186f086e186ef81c30a814081b486cd86d381c284f581b481ae86ef86f086dd86ea86e086ef81ae86e286eb86ee81ae81b486cd86e186f386f086f586ec86e181ae84f586e186ef86f086ee86eb86f586e186ee81b481c181ae86dd86ea86e081ae86f086e486e181ae86ef86f586ef86f086e186e981ae86dd86df86f086e586f286dd86f086e186ef0a86dd86f186f086eb86e986dd86f086e586df86dd86e886e886f581ae86f386e486e186ea81ae86e586f081ae86e086e186f086e186df86f086ef81ae86f086e486e181ae86ef86e186ea86ef86eb86ee86f581ae86f386dd86f286e186ef81ae86eb86e281ae86dd81ae86cd86e186f386f086f586ec86e181ae86eb86ee81ae86dd86ea0a84f686ea86e486dd86ea86df86e186e081ae84f986f186e986dd86ea81ae86dd86de86eb86dd86ee86e081ae86dd86ea81ae86e186ea86e186e986f581ae86f186ea86e586f081c30a814086ce86ea86df86e181ae86f086e486e586ef81ae86ef86f586ef86f086e186e981ae86dd86df86f086e586f286dd86f086e186ef81c181ae86f086e486e181ae86ec86ef86f586df86eb86e986e986f181ae86ef86f586ef86f086e186e981ae86eb86f286e186ee86ee86e586e086e186ef81ae86f086e486e181ae86ec86e586e886eb86f081b486ef0a86f386e586e886e881c181ae86dd86ea86e081ae86f086e486e186e586ee81ae86f086e486e586ea86e786e586ea86e381ae86de86e186df86eb86e986e186ef81ae86e286e586f486dd86f086e186e081ae86ef86eb86e886e186e886f581ae86eb86ea81ae86e086e186ef86f086ee86eb86f586e586ea86e381ae86f086e486e181ae86e186ea86e186e986f581ae86f186ea86e586f081c30a814084f386e186df86dd86f186ef86e181ae86eb86e281ae86f086e486e586ef81c181ae86e586f081ae86e586ef81ae86ef86ec86e186df86f186e886dd86f086e186e081ae86f086e486dd86f081ae86f086e486e181ae86f186ea86e586f081ae86e986dd86f581ae86e486dd86f286e181ae86de86e186e186ea81ae86e086e186f286e186e886eb86ec86e186e081ae86dd86ef0a86dd81ae86e486f186ea86f086e586ea86e381ae86e986dd86df86e486e586ea86e181ae86e586ea86f086e186ea86e086e186e081ae86e286eb86ee81ae86f086e486e181ae86e186f486f086e186ee86e986e586ea86dd86f086e586eb86ea81ae86eb86e281ae86cd86e186f386f086f586ec86e186ef81c30a814086d386e486e181ae86f186ea86e586f081ae86dd86e886ef86eb81ae86e486dd86ef81ae86dd81ae86ef86f586ef86f086e186e981ae86df86dd86e886e886e186e081ae86f086e486e181ae81b486cb86dd86ec86e886dd86df86e181ae86cf86ee86eb86e386ee86dd86e981b481ae86de86f186e586e886f081ae86e586ea86f086eb81ae86e586f081ae86de86f50a84f486dd86ee86e086e186dd86ef81ae86d586e586ef86f081b486ef81ae86eb86f386ea81ae86e486dd86ea86e081c181ae86eb86ea86e181ae86f086e486dd86f081ae86f386dd86ef81ae86ea86eb86f081ae86ec86dd86ee86f081ae86eb86e281ae86e586f086ef81ae86eb86ee86e586e386e586ea86dd86e881ae86ef86ec86e186df86e586e286e586df86dd86f086e586eb86ea86ef81c30a86d486ea86e086e186ee81ae86df86e186ee86f086dd86e586ea81ae86df86eb86ea86e086e586f086e586eb86ea86ef81c181ae86f086e486e586ef81ae86ef86f586ef86f086e186e981ae86ec86ee86eb86e386ee86e186ef86ef86e586f286e186e886f581ae86ee86e186f286e186dd86e886ef81ae86f086e486e181ae86ec86dd86f086e481ae86e886e186dd86e086e586ea86e30a86f086eb81ae86cb86dd86ec86e886dd86df86e181b486ef81ae84f386eb86f481c181ae86e386e586f286e586ea86e381ae86f086e486e181ae86f186ea86e586f081ae86f086e486e181ae86ee86eb86e886e181ae86eb86e281ae86dd81ae86e786e186f581ae86f086eb81ae86f186ea86e886eb86df86e786e586ea86e381ae86e586f081ae86dd86ef81ae86f386e186e886e881c30a814086d286eb86eb86ea81ae86dd86e286f086e186ee81ae86e486e181ae86de86e186e386dd86ea81ae86ec86e586e886eb86f086e586ea86e381ae86e586f081c181ae84f386dd86ea86dd86e386e486e186ee81ae86f386dd86ef81ae86dd86f081ae86f086e486e181ae86e986e186ee86df86f581ae86eb86e281ae86f086e486e181ae86cd86d381c284f581c10a86de86f186f081ae86dd86ef81ae86e486e181ae86e386ee86e186f381c181ae86e486e181ae86de86e186df86dd86e986e181ae86dd86de86e886e181ae86f086eb81ae86f086ee86e586e386e386e186ee81ae84f586e186ef86f086ee86eb86f581ae86cc86eb86e086e181ae86f386e586f086e486eb86f186f081ae86de86e186e586ea86e30a86ef86f386dd86e886e886eb86f386e186e081ae86de86f581ae86f086e486e181ae86ef86f586ef86f086e186e981c30a814086d386e486e586ef81ae86e286eb86ee86e981c181ae86f086eb86eb81c181ae86e586ef81ae86e986e186ee86e186e886f581ae86eb86ea86e181ae86eb86e281ae86f086e486e181ae86d486ea86e586df86eb86ee86ea81b486ef81ae86ec86ee86eb86f286e586ef86e586eb86ea86dd86e881ae86e286eb86ee86e986ef81c181ae86dd86ea86e081ae86e586f00a86ee86e186f286e186dd86e886ef81ae86e586f086ef81ae86f086ee86f186e181ae86e286eb86ee86e981ae86dd86ef81ae84f386dd86ea86dd86e386e486e186ee81b486ef81ae86cd86e186f386f086f586ec86e181ae86dd86de86e586e886e586f086f581ae86e386ee86eb86f386ef81c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_RT.CPK",
+        "id": 95,
+        "source_sha256": "15ae8e101154dde82cbf89bc2556ae42179e86b38a7c897f772f6c89c1766629",
+        "fields": {
+          "DSCR": {
+            "text": "　The true form of the Unicorn Gundam, which appears when the special OS\n'NT-D' installed in the unit activates.\n　As Banagher's Newtype ability grew, the glowing color of the\nPsycho-Frame changed to the same green that the Nu Gundam gave off when\nit pushed back Axis.\n　Drawing out the power of the Psycho-Frame, it caused various\nsupernatural phenomena, beginning with the Psycho-Field.",
+            "encoded_hex": "814086d386e486e181ae86f086ee86f186e181ae86e286eb86ee86e981ae86eb86e281ae86f086e486e181ae86d486ea86e586df86eb86ee86ea81ae84f886f186ea86e086dd86e981c181ae86f386e486e586df86e481ae86dd86ec86ec86e186dd86ee86ef81ae86f386e486e186ea81ae86f086e486e181ae86ef86ec86e186df86e586dd86e881ae86ce86d20a81b486cd86d381c284f581b481ae86e586ea86ef86f086dd86e886e886e186e081ae86e586ea81ae86f086e486e181ae86f186ea86e586f081ae86dd86df86f086e586f286dd86f086e186ef81c30a814084f286ef81ae84f386dd86ea86dd86e386e486e186ee81b486ef81ae86cd86e186f386f086f586ec86e181ae86dd86de86e586e886e586f086f581ae86e386ee86e186f381c181ae86f086e486e181ae86e386e886eb86f386e586ea86e381ae86df86eb86e886eb86ee81ae86eb86e281ae86f086e486e10a86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86df86e486dd86ea86e386e186e081ae86f086eb81ae86f086e486e181ae86ef86dd86e986e181ae86e386ee86e186e186ea81ae86f086e486dd86f081ae86f086e486e181ae86cd86f181ae84f886f186ea86e086dd86e981ae86e386dd86f286e181ae86eb86e286e281ae86f386e486e186ea0a86e586f081ae86ec86f186ef86e486e186e081ae86de86dd86df86e781ae84f286f486e586ef81c30a814084f586ee86dd86f386e586ea86e381ae86eb86f186f081ae86f086e486e181ae86ec86eb86f386e186ee81ae86eb86e281ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86e586f081ae86df86dd86f186ef86e186e081ae86f286dd86ee86e586eb86f186ef0a86ef86f186ec86e186ee86ea86dd86f086f186ee86dd86e881ae86ec86e486e186ea86eb86e986e186ea86dd81c181ae86de86e186e386e586ea86ea86e586ea86e381ae86f386e586f086e481ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786e586e186e886e081c3"
+          },
+          "DSC2": {
+            "text": "　The true form of the Unicorn Gundam, which appears when the special OS\n'NT-D' installed in the unit activates.\n　As Banagher's Newtype ability grew, the glowing color of the\nPsycho-Frame changed to the same green that the Nu Gundam gave off when\nit pushed back Axis.\n　Drawing out the power of the Psycho-Frame, it caused various\nsupernatural phenomena, beginning with the Psycho-Field.",
+            "encoded_hex": "814086d386e486e181ae86f086ee86f186e181ae86e286eb86ee86e981ae86eb86e281ae86f086e486e181ae86d486ea86e586df86eb86ee86ea81ae84f886f186ea86e086dd86e981c181ae86f386e486e586df86e481ae86dd86ec86ec86e186dd86ee86ef81ae86f386e486e186ea81ae86f086e486e181ae86ef86ec86e186df86e586dd86e881ae86ce86d20a81b486cd86d381c284f581b481ae86e586ea86ef86f086dd86e886e886e186e081ae86e586ea81ae86f086e486e181ae86f186ea86e586f081ae86dd86df86f086e586f286dd86f086e186ef81c30a814084f286ef81ae84f386dd86ea86dd86e386e486e186ee81b486ef81ae86cd86e186f386f086f586ec86e181ae86dd86de86e586e886e586f086f581ae86e386ee86e186f381c181ae86f086e486e181ae86e386e886eb86f386e586ea86e381ae86df86eb86e886eb86ee81ae86eb86e281ae86f086e486e10a86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86df86e486dd86ea86e386e186e081ae86f086eb81ae86f086e486e181ae86ef86dd86e986e181ae86e386ee86e186e186ea81ae86f086e486dd86f081ae86f086e486e181ae86cd86f181ae84f886f186ea86e086dd86e981ae86e386dd86f286e181ae86eb86e286e281ae86f386e486e186ea0a86e586f081ae86ec86f186ef86e486e186e081ae86de86dd86df86e781ae84f286f486e586ef81c30a814084f586ee86dd86f386e586ea86e381ae86eb86f186f081ae86f086e486e181ae86ec86eb86f386e186ee81ae86eb86e281ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c181ae86e586f081ae86df86dd86f186ef86e186e081ae86f286dd86ee86e586eb86f186ef0a86ef86f186ec86e186ee86ea86dd86f086f186ee86dd86e881ae86ec86e486e186ea86eb86e986e186ea86dd81c181ae86de86e186e386e586ea86ea86e586ea86e381ae86f386e586f086e481ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786e586e186e886e081c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_RT.CPK",
+        "id": 98,
+        "source_sha256": "e98bcda806fe77d8016a1da6712e9022da0589f3cd3a2a27bbfc2c8dbdb4c6d5",
+        "fields": {
+          "DSCR": {
+            "text": "　The second unit of the RX-0 Unicorn Gundam, which specializes in mobile\nsuits equipped with anti-psycommu gear, built as the core of the 'UC\nProject.'\n　Having undergone final adjustments beforehand that included operation\ntests under gravity, and having newly been given the 'Armed Armor,' a\nspecially designed additional Psycho-Frame equipment, it is a far more\ncomplete machine than Unit 1 despite being the same model.\n　Since it does not carry the Laplace Program and is not fully identical in\nspecification, it is better described as a sibling unit than a same-model unit.\n　To eliminate the Newtypes of the Spacenoids, it was designed on the\npremise of being boarded by an Enhanced Human, an artificial Newtype so to\nspeak.\n　Marida, re-adjusted into Ple Twelve, boarded it and attacked Banagher and\nRiddhe immediately after they defeated the Shambro.",
+            "encoded_hex": "814086d386e486e181ae86ef86e186df86eb86ea86e081ae86f186ea86e586f081ae86eb86e281ae86f086e486e181ae86d186d781c281c581ae86d486ea86e586df86eb86ee86ea81ae84f886f186ea86e086dd86e981c181ae86f386e486e586df86e481ae86ef86ec86e186df86e586dd86e886e586f686e186ef81ae86e586ea81ae86e986eb86de86e586e886e10a86ef86f186e586f086ef81ae86e186ed86f186e586ec86ec86e186e081ae86f386e586f086e481ae86dd86ea86f086e581c286ec86ef86f586df86eb86e986e986f181ae86e386e186dd86ee81c181ae86de86f186e586e886f081ae86dd86ef81ae86f086e486e181ae86df86eb86ee86e181ae86eb86e281ae86f086e486e181ae81b486d484f40a86cf86ee86eb86e686e186df86f081c381b40a814084f986dd86f286e586ea86e381ae86f186ea86e086e186ee86e386eb86ea86e181ae86e286e586ea86dd86e881ae86dd86e086e686f186ef86f086e986e186ea86f086ef81ae86de86e186e286eb86ee86e186e486dd86ea86e081ae86f086e486dd86f081ae86e586ea86df86e886f186e086e186e081ae86eb86ec86e186ee86dd86f086e586eb86ea0a86f086e186ef86f086ef81ae86f186ea86e086e186ee81ae86e386ee86dd86f286e586f086f581c181ae86dd86ea86e081ae86e486dd86f286e586ea86e381ae86ea86e186f386e886f581ae86de86e186e186ea81ae86e386e586f286e186ea81ae86f086e486e181ae81b484f286ee86e986e186e081ae84f286ee86e986eb86ee81c181b481ae86dd0a86ef86ec86e186df86e586dd86e886e886f581ae86e086e186ef86e586e386ea86e186e081ae86dd86e086e086e586f086e586eb86ea86dd86e881ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86e186ed86f186e586ec86e986e186ea86f081c181ae86e586f081ae86e586ef81ae86dd81ae86e286dd86ee81ae86e986eb86ee86e10a86df86eb86e986ec86e886e186f086e181ae86e986dd86df86e486e586ea86e181ae86f086e486dd86ea81ae86d486ea86e586f081ae81c681ae86e086e186ef86ec86e586f086e181ae86de86e186e586ea86e381ae86f086e486e181ae86ef86dd86e986e181ae86e986eb86e086e186e881c30a814086d286e586ea86df86e181ae86e586f081ae86e086eb86e186ef81ae86ea86eb86f081ae86df86dd86ee86ee86f581ae86f086e486e181ae86cb86dd86ec86e886dd86df86e181ae86cf86ee86eb86e386ee86dd86e981ae86dd86ea86e081ae86e586ef81ae86ea86eb86f081ae86e286f186e886e886f581ae86e586e086e186ea86f086e586df86dd86e881ae86e586ea0a86ef86ec86e186df86e586e286e586df86dd86f086e586eb86ea81c181ae86e586f081ae86e586ef81ae86de86e186f086f086e186ee81ae86e086e186ef86df86ee86e586de86e186e081ae86dd86ef81ae86dd81ae86ef86e586de86e886e586ea86e381ae86f186ea86e586f081ae86f086e486dd86ea81ae86dd81ae86ef86dd86e986e181c286e986eb86e086e186e881ae86f186ea86e586f081c30a814086d386eb81ae86e186e886e586e986e586ea86dd86f086e181ae86f086e486e181ae86cd86e186f386f086f586ec86e186ef81ae86eb86e281ae86f086e486e181ae86d286ec86dd86df86e186ea86eb86e586e086ef81c181ae86e586f081ae86f386dd86ef81ae86e086e186ef86e586e386ea86e186e081ae86eb86ea81ae86f086e486e10a86ec86ee86e186e986e586ef86e181ae86eb86e281ae86de86e186e586ea86e381ae86de86eb86dd86ee86e086e186e081ae86de86f581ae86dd86ea81ae84f686ea86e486dd86ea86df86e186e081ae84f986f186e986dd86ea81c181ae86dd86ea81ae86dd86ee86f086e586e286e586df86e586dd86e881ae86cd86e186f386f086f586ec86e181ae86ef86eb81ae86f086eb0a86ef86ec86e186dd86e781c30a814086cc86dd86ee86e586e086dd81c181ae86ee86e181c286dd86e086e686f186ef86f086e186e081ae86e586ea86f086eb81ae86cf86e886e181ae86d386f386e186e886f286e181c181ae86de86eb86dd86ee86e086e186e081ae86e586f081ae86dd86ea86e081ae86dd86f086f086dd86df86e786e186e081ae84f386dd86ea86dd86e386e486e186ee81ae86dd86ea86e00a86d186e586e086e086e486e181ae86e586e986e986e186e086e586dd86f086e186e886f581ae86dd86e286f086e186ee81ae86f086e486e186f581ae86e086e186e286e186dd86f086e186e081ae86f086e486e181ae86d286e486dd86e986de86ee86eb81c3"
+          },
+          "DSC2": {
+            "text": "　The second unit of the RX-0 Unicorn Gundam, which specializes in mobile\nsuits equipped with anti-psycommu gear, built as the core of the 'UC\nProject.'\n　Having undergone final adjustments beforehand that included operation\ntests under gravity, and having newly been given the 'Armed Armor,' a\nspecially designed additional Psycho-Frame equipment, it is a far more\ncomplete machine than Unit 1 despite being the same model.\n　Since it does not carry the Laplace Program and is not fully identical in\nspecification, it is better described as a sibling unit than a same-model unit.\n　To eliminate the Newtypes of the Spacenoids, it was designed on the\npremise of being boarded by an Enhanced Human, an artificial Newtype so to\nspeak.\n　Marida, re-adjusted into Ple Twelve, boarded it and attacked Banagher and\nRiddhe immediately after they defeated the Shambro.",
+            "encoded_hex": "814086d386e486e181ae86ef86e186df86eb86ea86e081ae86f186ea86e586f081ae86eb86e281ae86f086e486e181ae86d186d781c281c581ae86d486ea86e586df86eb86ee86ea81ae84f886f186ea86e086dd86e981c181ae86f386e486e586df86e481ae86ef86ec86e186df86e586dd86e886e586f686e186ef81ae86e586ea81ae86e986eb86de86e586e886e10a86ef86f186e586f086ef81ae86e186ed86f186e586ec86ec86e186e081ae86f386e586f086e481ae86dd86ea86f086e581c286ec86ef86f586df86eb86e986e986f181ae86e386e186dd86ee81c181ae86de86f186e586e886f081ae86dd86ef81ae86f086e486e181ae86df86eb86ee86e181ae86eb86e281ae86f086e486e181ae81b486d484f40a86cf86ee86eb86e686e186df86f081c381b40a814084f986dd86f286e586ea86e381ae86f186ea86e086e186ee86e386eb86ea86e181ae86e286e586ea86dd86e881ae86dd86e086e686f186ef86f086e986e186ea86f086ef81ae86de86e186e286eb86ee86e186e486dd86ea86e081ae86f086e486dd86f081ae86e586ea86df86e886f186e086e186e081ae86eb86ec86e186ee86dd86f086e586eb86ea0a86f086e186ef86f086ef81ae86f186ea86e086e186ee81ae86e386ee86dd86f286e586f086f581c181ae86dd86ea86e081ae86e486dd86f286e586ea86e381ae86ea86e186f386e886f581ae86de86e186e186ea81ae86e386e586f286e186ea81ae86f086e486e181ae81b484f286ee86e986e186e081ae84f286ee86e986eb86ee81c181b481ae86dd0a86ef86ec86e186df86e586dd86e886e886f581ae86e086e186ef86e586e386ea86e186e081ae86dd86e086e086e586f086e586eb86ea86dd86e881ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86e186ed86f186e586ec86e986e186ea86f081c181ae86e586f081ae86e586ef81ae86dd81ae86e286dd86ee81ae86e986eb86ee86e10a86df86eb86e986ec86e886e186f086e181ae86e986dd86df86e486e586ea86e181ae86f086e486dd86ea81ae86d486ea86e586f081ae81c681ae86e086e186ef86ec86e586f086e181ae86de86e186e586ea86e381ae86f086e486e181ae86ef86dd86e986e181ae86e986eb86e086e186e881c30a814086d286e586ea86df86e181ae86e586f081ae86e086eb86e186ef81ae86ea86eb86f081ae86df86dd86ee86ee86f581ae86f086e486e181ae86cb86dd86ec86e886dd86df86e181ae86cf86ee86eb86e386ee86dd86e981ae86dd86ea86e081ae86e586ef81ae86ea86eb86f081ae86e286f186e886e886f581ae86e586e086e186ea86f086e586df86dd86e881ae86e586ea0a86ef86ec86e186df86e586e286e586df86dd86f086e586eb86ea81c181ae86e586f081ae86e586ef81ae86de86e186f086f086e186ee81ae86e086e186ef86df86ee86e586de86e186e081ae86dd86ef81ae86dd81ae86ef86e586de86e886e586ea86e381ae86f186ea86e586f081ae86f086e486dd86ea81ae86dd81ae86ef86dd86e986e181c286e986eb86e086e186e881ae86f186ea86e586f081c30a814086d386eb81ae86e186e886e586e986e586ea86dd86f086e181ae86f086e486e181ae86cd86e186f386f086f586ec86e186ef81ae86eb86e281ae86f086e486e181ae86d286ec86dd86df86e186ea86eb86e586e086ef81c181ae86e586f081ae86f386dd86ef81ae86e086e186ef86e586e386ea86e186e081ae86eb86ea81ae86f086e486e10a86ec86ee86e186e986e586ef86e181ae86eb86e281ae86de86e186e586ea86e381ae86de86eb86dd86ee86e086e186e081ae86de86f581ae86dd86ea81ae84f686ea86e486dd86ea86df86e186e081ae84f986f186e986dd86ea81c181ae86dd86ea81ae86dd86ee86f086e586e286e586df86e586dd86e881ae86cd86e186f386f086f586ec86e181ae86ef86eb81ae86f086eb0a86ef86ec86e186dd86e781c30a814086cc86dd86ee86e586e086dd81c181ae86ee86e181c286dd86e086e686f186ef86f086e186e081ae86e586ea86f086eb81ae86cf86e886e181ae86d386f386e186e886f286e181c181ae86de86eb86dd86ee86e086e186e081ae86e586f081ae86dd86ea86e081ae86dd86f086f086dd86df86e786e186e081ae84f386dd86ea86dd86e386e486e186ee81ae86dd86ea86e00a86d186e586e086e086e486e181ae86e586e986e986e186e086e586dd86f086e186e886f581ae86dd86e286f086e186ee81ae86f086e486e186f581ae86e086e186e286e186dd86f086e186e081ae86f086e486e181ae86d286e486dd86e986de86ee86eb81c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_RT.CPK",
+        "id": 99,
+        "source_sha256": "72b7bd32f2b9fd1e3be952ff72ed099bb39faf97347704c9c980254876fa0cc5",
+        "fields": {
+          "DSCR": {
+            "text": "　The Banshee in Destroy Mode, having activated the NT-D (Newtype\nDestroyer) system, which dramatically enhances unit performance.\n　The Psycho-Frame exposed through the gaps in its black armor glows\ngold, and it becomes a hunting machine to fulfill the original purpose of the\n'UC Project.'\n　The glowing color of the Psycho-Frame is gold, unlike the red of the\nUnicorn Gundam, but there is no difference in function, and the reason for\nthe difference in glowing color has not been revealed.",
+            "encoded_hex": "814086d386e486e181ae84f386dd86ea86ef86e486e186e181ae86e586ea81ae84f586e186ef86f086ee86eb86f581ae86cc86eb86e086e181c181ae86e486dd86f286e586ea86e381ae86dd86df86f086e586f286dd86f086e186e081ae86f086e486e181ae86cd86d381c284f581ae81b586cd86e186f386f086f586ec86e10a84f586e186ef86f086ee86eb86f586e186ee81b681ae86ef86f586ef86f086e186e981c181ae86f386e486e586df86e481ae86e086ee86dd86e986dd86f086e586df86dd86e886e886f581ae86e186ea86e486dd86ea86df86e186ef81ae86f186ea86e586f081ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181c30a814086d386e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86e186f486ec86eb86ef86e186e081ae86f086e486ee86eb86f186e386e481ae86f086e486e181ae86e386dd86ec86ef81ae86e586ea81ae86e586f086ef81ae86de86e886dd86df86e781ae86dd86ee86e986eb86ee81ae86e386e886eb86f386ef0a86e386eb86e886e081c181ae86dd86ea86e081ae86e586f081ae86de86e186df86eb86e986e186ef81ae86dd81ae86e486f186ea86f086e586ea86e381ae86e986dd86df86e486e586ea86e181ae86f086eb81ae86e286f186e886e286e586e886e881ae86f086e486e181ae86eb86ee86e586e386e586ea86dd86e881ae86ec86f186ee86ec86eb86ef86e181ae86eb86e281ae86f086e486e10a81b486d484f481ae86cf86ee86eb86e686e186df86f081c381b40a814086d386e486e181ae86e386e886eb86f386e586ea86e381ae86df86eb86e886eb86ee81ae86eb86e281ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86e586ef81ae86e386eb86e886e081c181ae86f186ea86e886e586e786e181ae86f086e486e181ae86ee86e186e081ae86eb86e281ae86f086e486e10a86d486ea86e586df86eb86ee86ea81ae84f886f186ea86e086dd86e981c181ae86de86f186f081ae86f086e486e186ee86e181ae86e586ef81ae86ea86eb81ae86e086e586e286e286e186ee86e186ea86df86e181ae86e586ea81ae86e286f186ea86df86f086e586eb86ea81c181ae86dd86ea86e081ae86f086e486e181ae86ee86e186dd86ef86eb86ea81ae86e286eb86ee0a86f086e486e181ae86e086e586e286e286e186ee86e186ea86df86e181ae86e586ea81ae86e386e886eb86f386e586ea86e381ae86df86eb86e886eb86ee81ae86e486dd86ef81ae86ea86eb86f081ae86de86e186e186ea81ae86ee86e186f286e186dd86e886e186e081c3"
+          },
+          "DSC2": {
+            "text": "　The Banshee in Destroy Mode, having activated the NT-D (Newtype\nDestroyer) system, which dramatically enhances unit performance.\n　The Psycho-Frame exposed through the gaps in its black armor glows\ngold, and it becomes a hunting machine to fulfill the original purpose of the\n'UC Project.'\n　The glowing color of the Psycho-Frame is gold, unlike the red of the\nUnicorn Gundam, but there is no difference in function, and the reason for\nthe difference in glowing color has not been revealed.",
+            "encoded_hex": "814086d386e486e181ae84f386dd86ea86ef86e486e186e181ae86e586ea81ae84f586e186ef86f086ee86eb86f581ae86cc86eb86e086e181c181ae86e486dd86f286e586ea86e381ae86dd86df86f086e586f286dd86f086e186e081ae86f086e486e181ae86cd86d381c284f581ae81b586cd86e186f386f086f586ec86e10a84f586e186ef86f086ee86eb86f586e186ee81b681ae86ef86f586ef86f086e186e981c181ae86f386e486e586df86e481ae86e086ee86dd86e986dd86f086e586df86dd86e886e886f581ae86e186ea86e486dd86ea86df86e186ef81ae86f186ea86e586f081ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181c30a814086d386e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86e186f486ec86eb86ef86e186e081ae86f086e486ee86eb86f186e386e481ae86f086e486e181ae86e386dd86ec86ef81ae86e586ea81ae86e586f086ef81ae86de86e886dd86df86e781ae86dd86ee86e986eb86ee81ae86e386e886eb86f386ef0a86e386eb86e886e081c181ae86dd86ea86e081ae86e586f081ae86de86e186df86eb86e986e186ef81ae86dd81ae86e486f186ea86f086e586ea86e381ae86e986dd86df86e486e586ea86e181ae86f086eb81ae86e286f186e886e286e586e886e881ae86f086e486e181ae86eb86ee86e586e386e586ea86dd86e881ae86ec86f186ee86ec86eb86ef86e181ae86eb86e281ae86f086e486e10a81b486d484f481ae86cf86ee86eb86e686e186df86f081c381b40a814086d386e486e181ae86e386e886eb86f386e586ea86e381ae86df86eb86e886eb86ee81ae86eb86e281ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86e586ef81ae86e386eb86e886e081c181ae86f186ea86e886e586e786e181ae86f086e486e181ae86ee86e186e081ae86eb86e281ae86f086e486e10a86d486ea86e586df86eb86ee86ea81ae84f886f186ea86e086dd86e981c181ae86de86f186f081ae86f086e486e186ee86e181ae86e586ef81ae86ea86eb81ae86e086e586e286e286e186ee86e186ea86df86e181ae86e586ea81ae86e286f186ea86df86f086e586eb86ea81c181ae86dd86ea86e081ae86f086e486e181ae86ee86e186dd86ef86eb86ea81ae86e286eb86ee0a86f086e486e181ae86e086e586e286e286e186ee86e186ea86df86e181ae86e586ea81ae86e386e886eb86f386e586ea86e381ae86df86eb86e886eb86ee81ae86e486dd86ef81ae86ea86eb86f081ae86de86e186e186ea81ae86ee86e186f286e186dd86e886e186e081c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_RT.CPK",
+        "id": 101,
+        "source_sha256": "54db8e706257de83badff3413e762d756837d0a6ce412490234d33826f96f24e",
+        "fields": {
+          "DSCR": {
+            "text": "　The Banshee Norn in Destroy Mode, having activated the NT-D (Newtype\nDestroyer) system, which dramatically enhances unit performance.\n　The Psycho-Frame exposed through the gaps in its black armor glows\ngold, and it becomes a hunting machine to fulfill the original purpose of the\n'UC Project.'\n　The deployment mechanisms of the unit's parts, driven by the NT-D\nsystem, work equally on the additional Psycho-Frame weapon systems it was\ngiven. In particular, the Armed Armor XC on its back changes into a shape\nreminiscent of a lion's mane.",
+            "encoded_hex": "814086d386e486e181ae84f386dd86ea86ef86e486e186e181ae86cd86eb86ee86ea81ae86e586ea81ae84f586e186ef86f086ee86eb86f581ae86cc86eb86e086e181c181ae86e486dd86f286e586ea86e381ae86dd86df86f086e586f286dd86f086e186e081ae86f086e486e181ae86cd86d381c284f581ae81b586cd86e186f386f086f586ec86e10a84f586e186ef86f086ee86eb86f586e186ee81b681ae86ef86f586ef86f086e186e981c181ae86f386e486e586df86e481ae86e086ee86dd86e986dd86f086e586df86dd86e886e886f581ae86e186ea86e486dd86ea86df86e186ef81ae86f186ea86e586f081ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181c30a814086d386e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86e186f486ec86eb86ef86e186e081ae86f086e486ee86eb86f186e386e481ae86f086e486e181ae86e386dd86ec86ef81ae86e586ea81ae86e586f086ef81ae86de86e886dd86df86e781ae86dd86ee86e986eb86ee81ae86e386e886eb86f386ef0a86e386eb86e886e081c181ae86dd86ea86e081ae86e586f081ae86de86e186df86eb86e986e186ef81ae86dd81ae86e486f186ea86f086e586ea86e381ae86e986dd86df86e486e586ea86e181ae86f086eb81ae86e286f186e886e286e586e886e881ae86f086e486e181ae86eb86ee86e586e386e586ea86dd86e881ae86ec86f186ee86ec86eb86ef86e181ae86eb86e281ae86f086e486e10a81b486d484f481ae86cf86ee86eb86e686e186df86f081c381b40a814086d386e486e181ae86e086e186ec86e886eb86f586e986e186ea86f081ae86e986e186df86e486dd86ea86e586ef86e986ef81ae86eb86e281ae86f086e486e181ae86f186ea86e586f081b486ef81ae86ec86dd86ee86f086ef81c181ae86e086ee86e586f286e186ea81ae86de86f581ae86f086e486e181ae86cd86d381c284f50a86ef86f586ef86f086e186e981c181ae86f386eb86ee86e781ae86e186ed86f186dd86e886e886f581ae86eb86ea81ae86f086e486e181ae86dd86e086e086e586f086e586eb86ea86dd86e881ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86f386e186dd86ec86eb86ea81ae86ef86f586ef86f086e186e986ef81ae86e586f081ae86f386dd86ef0a86e386e586f286e186ea81c381ae84fa86ea81ae86ec86dd86ee86f086e586df86f186e886dd86ee81c181ae86f086e486e181ae84f286ee86e986e186e081ae84f286ee86e986eb86ee81ae86d784f481ae86eb86ea81ae86e586f086ef81ae86de86dd86df86e781ae86df86e486dd86ea86e386e186ef81ae86e586ea86f086eb81ae86dd81ae86ef86e486dd86ec86e10a86ee86e186e986e586ea86e586ef86df86e186ea86f081ae86eb86e281ae86dd81ae86e886e586eb86ea81b486ef81ae86e986dd86ea86e181c3"
+          },
+          "DSC2": {
+            "text": "　The Banshee Norn in Destroy Mode, having activated the NT-D (Newtype\nDestroyer) system, which dramatically enhances unit performance.\n　The Psycho-Frame exposed through the gaps in its black armor glows\ngold, and it becomes a hunting machine to fulfill the original purpose of the\n'UC Project.'\n　The deployment mechanisms of the unit's parts, driven by the NT-D\nsystem, work equally on the additional Psycho-Frame weapon systems it was\ngiven. In particular, the Armed Armor XC on its back changes into a shape\nreminiscent of a lion's mane.",
+            "encoded_hex": "814086d386e486e181ae84f386dd86ea86ef86e486e186e181ae86cd86eb86ee86ea81ae86e586ea81ae84f586e186ef86f086ee86eb86f581ae86cc86eb86e086e181c181ae86e486dd86f286e586ea86e381ae86dd86df86f086e586f286dd86f086e186e081ae86f086e486e181ae86cd86d381c284f581ae81b586cd86e186f386f086f586ec86e10a84f586e186ef86f086ee86eb86f586e186ee81b681ae86ef86f586ef86f086e186e981c181ae86f386e486e586df86e481ae86e086ee86dd86e986dd86f086e586df86dd86e886e886f581ae86e186ea86e486dd86ea86df86e186ef81ae86f186ea86e586f081ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181c30a814086d386e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86e186f486ec86eb86ef86e186e081ae86f086e486ee86eb86f186e386e481ae86f086e486e181ae86e386dd86ec86ef81ae86e586ea81ae86e586f086ef81ae86de86e886dd86df86e781ae86dd86ee86e986eb86ee81ae86e386e886eb86f386ef0a86e386eb86e886e081c181ae86dd86ea86e081ae86e586f081ae86de86e186df86eb86e986e186ef81ae86dd81ae86e486f186ea86f086e586ea86e381ae86e986dd86df86e486e586ea86e181ae86f086eb81ae86e286f186e886e286e586e886e881ae86f086e486e181ae86eb86ee86e586e386e586ea86dd86e881ae86ec86f186ee86ec86eb86ef86e181ae86eb86e281ae86f086e486e10a81b486d484f481ae86cf86ee86eb86e686e186df86f081c381b40a814086d386e486e181ae86e086e186ec86e886eb86f586e986e186ea86f081ae86e986e186df86e486dd86ea86e586ef86e986ef81ae86eb86e281ae86f086e486e181ae86f186ea86e586f081b486ef81ae86ec86dd86ee86f086ef81c181ae86e086ee86e586f286e186ea81ae86de86f581ae86f086e486e181ae86cd86d381c284f50a86ef86f586ef86f086e186e981c181ae86f386eb86ee86e781ae86e186ed86f186dd86e886e886f581ae86eb86ea81ae86f086e486e181ae86dd86e086e086e586f086e586eb86ea86dd86e881ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86f386e186dd86ec86eb86ea81ae86ef86f586ef86f086e186e986ef81ae86e586f081ae86f386dd86ef0a86e386e586f286e186ea81c381ae84fa86ea81ae86ec86dd86ee86f086e586df86f186e886dd86ee81c181ae86f086e486e181ae84f286ee86e986e186e081ae84f286ee86e986eb86ee81ae86d784f481ae86eb86ea81ae86e586f086ef81ae86de86dd86df86e781ae86df86e486dd86ea86e386e186ef81ae86e586ea86f086eb81ae86dd81ae86ef86e486dd86ec86e10a86ee86e186e986e586ea86e586ef86df86e186ea86f081ae86eb86e281ae86dd81ae86e886e586eb86ea81b486ef81ae86e986dd86ea86e181c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_RT.CPK",
+        "id": 111,
+        "source_sha256": "e27709534ae1aa0f2f51831a610b19a5fbf0144b00eb58b11ea94dd95ea6183a",
+        "fields": {
+          "DSCR": {
+            "text": "　A mobile suit exclusive to Full Frontal.\n　The Sleeves seized a prototype mobile suit under development by Anaheim\nElectronics, and operate it after applying their own modifications and\ndecoration.\n　It is an experimental unit using a Psycho-Frame in its movable frame, and\nthe data obtained from it also proved useful in the development of the\nUnicorn Gundam.\n　It is also said that, in order to test its limit performance, it was not even\ndesigned on the assumption that a human would board it, and thanks to the\nresponsiveness afforded by the Psycho-Frame and the mobility gained from\nits two pairs of flexible thrusters, reminiscent of wings, it boasts\noverwhelming combat power.\n　Its speed and crimson coloring bring to mind the 'Red Comet' in the eyes\nof those who see it.",
+            "encoded_hex": "814084f281ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86e186f486df86e886f186ef86e586f286e181ae86f086eb81ae84f786f186e886e881ae84f786ee86eb86ea86f086dd86e881c30a814086d386e486e181ae86d286e886e186e186f286e186ef81ae86ef86e186e586f686e186e081ae86dd81ae86ec86ee86eb86f086eb86f086f586ec86e181ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86f186ea86e086e186ee81ae86e086e186f286e186e886eb86ec86e986e186ea86f081ae86de86f581ae84f286ea86dd86e486e186e586e90a84f686e886e186df86f086ee86eb86ea86e586df86ef81c181ae86dd86ea86e081ae86eb86ec86e186ee86dd86f086e181ae86e586f081ae86dd86e286f086e186ee81ae86dd86ec86ec86e886f586e586ea86e381ae86f086e486e186e586ee81ae86eb86f386ea81ae86e986eb86e086e586e286e586df86dd86f086e586eb86ea86ef81ae86dd86ea86e00a86e086e186df86eb86ee86dd86f086e586eb86ea81c30a814084fa86f081ae86e586ef81ae86dd86ea81ae86e186f486ec86e186ee86e586e986e186ea86f086dd86e881ae86f186ea86e586f081ae86f186ef86e586ea86e381ae86dd81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86e586ea81ae86e586f086ef81ae86e986eb86f286dd86de86e886e181ae86e286ee86dd86e986e181c181ae86dd86ea86e00a86f086e486e181ae86e086dd86f086dd81ae86eb86de86f086dd86e586ea86e186e081ae86e286ee86eb86e981ae86e586f081ae86dd86e886ef86eb81ae86ec86ee86eb86f286e186e081ae86f186ef86e186e286f186e881ae86e586ea81ae86f086e486e181ae86e086e186f286e186e886eb86ec86e986e186ea86f081ae86eb86e281ae86f086e486e10a86d486ea86e586df86eb86ee86ea81ae84f886f186ea86e086dd86e981c30a814084fa86f081ae86e586ef81ae86dd86e886ef86eb81ae86ef86dd86e586e081ae86f086e486dd86f081c181ae86e586ea81ae86eb86ee86e086e186ee81ae86f086eb81ae86f086e186ef86f081ae86e586f086ef81ae86e886e586e986e586f081ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181c181ae86e586f081ae86f386dd86ef81ae86ea86eb86f081ae86e186f286e186ea0a86e086e186ef86e586e386ea86e186e081ae86eb86ea81ae86f086e486e181ae86dd86ef86ef86f186e986ec86f086e586eb86ea81ae86f086e486dd86f081ae86dd81ae86e486f186e986dd86ea81ae86f386eb86f186e886e081ae86de86eb86dd86ee86e081ae86e586f081c181ae86dd86ea86e081ae86f086e486dd86ea86e786ef81ae86f086eb81ae86f086e486e10a86ee86e186ef86ec86eb86ea86ef86e586f286e186ea86e186ef86ef81ae86dd86e286e286eb86ee86e086e186e081ae86de86f581ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86dd86ea86e081ae86f086e486e181ae86e986eb86de86e586e886e586f086f581ae86e386dd86e586ea86e186e081ae86e286ee86eb86e90a86e586f086ef81ae86f086f386eb81ae86ec86dd86e586ee86ef81ae86eb86e281ae86e286e886e186f486e586de86e886e181ae86f086e486ee86f186ef86f086e186ee86ef81c181ae86ee86e186e986e586ea86e586ef86df86e186ea86f081ae86eb86e281ae86f386e586ea86e386ef81c181ae86e586f081ae86de86eb86dd86ef86f086ef0a86eb86f286e186ee86f386e486e186e886e986e586ea86e381ae86df86eb86e986de86dd86f081ae86ec86eb86f386e186ee81c30a814084fa86f086ef81ae86ef86ec86e186e186e081ae86dd86ea86e081ae86df86ee86e586e986ef86eb86ea81ae86df86eb86e886eb86ee86e586ea86e381ae86de86ee86e586ea86e381ae86f086eb81ae86e986e586ea86e081ae86f086e486e181ae81b486d186e186e081ae84f486eb86e986e186f081b481ae86e586ea81ae86f086e486e181ae86e186f586e186ef0a86eb86e281ae86f086e486eb86ef86e181ae86f386e486eb81ae86ef86e186e181ae86e586f081c3"
+          },
+          "DSC2": {
+            "text": "　A mobile suit exclusive to Full Frontal.\n　The Sleeves seized a prototype mobile suit under development by Anaheim\nElectronics, and operate it after applying their own modifications and\ndecoration.\n　It is an experimental unit using a Psycho-Frame in its movable frame, and\nthe data obtained from it also proved useful in the development of the\nUnicorn Gundam.\n　It is also said that, in order to test its limit performance, it was not even\ndesigned on the assumption that a human would board it, and thanks to the\nresponsiveness afforded by the Psycho-Frame and the mobility gained from\nits two pairs of flexible thrusters, reminiscent of wings, it boasts\noverwhelming combat power.\n　Its speed and crimson coloring bring to mind the 'Red Comet' in the eyes\nof those who see it.",
+            "encoded_hex": "814084f281ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86e186f486df86e886f186ef86e586f286e181ae86f086eb81ae84f786f186e886e881ae84f786ee86eb86ea86f086dd86e881c30a814086d386e486e181ae86d286e886e186e186f286e186ef81ae86ef86e186e586f686e186e081ae86dd81ae86ec86ee86eb86f086eb86f086f586ec86e181ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86f186ea86e086e186ee81ae86e086e186f286e186e886eb86ec86e986e186ea86f081ae86de86f581ae84f286ea86dd86e486e186e586e90a84f686e886e186df86f086ee86eb86ea86e586df86ef81c181ae86dd86ea86e081ae86eb86ec86e186ee86dd86f086e181ae86e586f081ae86dd86e286f086e186ee81ae86dd86ec86ec86e886f586e586ea86e381ae86f086e486e186e586ee81ae86eb86f386ea81ae86e986eb86e086e586e286e586df86dd86f086e586eb86ea86ef81ae86dd86ea86e00a86e086e186df86eb86ee86dd86f086e586eb86ea81c30a814084fa86f081ae86e586ef81ae86dd86ea81ae86e186f486ec86e186ee86e586e986e186ea86f086dd86e881ae86f186ea86e586f081ae86f186ef86e586ea86e381ae86dd81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86e586ea81ae86e586f086ef81ae86e986eb86f286dd86de86e886e181ae86e286ee86dd86e986e181c181ae86dd86ea86e00a86f086e486e181ae86e086dd86f086dd81ae86eb86de86f086dd86e586ea86e186e081ae86e286ee86eb86e981ae86e586f081ae86dd86e886ef86eb81ae86ec86ee86eb86f286e186e081ae86f186ef86e186e286f186e881ae86e586ea81ae86f086e486e181ae86e086e186f286e186e886eb86ec86e986e186ea86f081ae86eb86e281ae86f086e486e10a86d486ea86e586df86eb86ee86ea81ae84f886f186ea86e086dd86e981c30a814084fa86f081ae86e586ef81ae86dd86e886ef86eb81ae86ef86dd86e586e081ae86f086e486dd86f081c181ae86e586ea81ae86eb86ee86e086e186ee81ae86f086eb81ae86f086e186ef86f081ae86e586f086ef81ae86e886e586e986e586f081ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181c181ae86e586f081ae86f386dd86ef81ae86ea86eb86f081ae86e186f286e186ea0a86e086e186ef86e586e386ea86e186e081ae86eb86ea81ae86f086e486e181ae86dd86ef86ef86f186e986ec86f086e586eb86ea81ae86f086e486dd86f081ae86dd81ae86e486f186e986dd86ea81ae86f386eb86f186e886e081ae86de86eb86dd86ee86e081ae86e586f081c181ae86dd86ea86e081ae86f086e486dd86ea86e786ef81ae86f086eb81ae86f086e486e10a86ee86e186ef86ec86eb86ea86ef86e586f286e186ea86e186ef86ef81ae86dd86e286e286eb86ee86e086e186e081ae86de86f581ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86dd86ea86e081ae86f086e486e181ae86e986eb86de86e586e886e586f086f581ae86e386dd86e586ea86e186e081ae86e286ee86eb86e90a86e586f086ef81ae86f086f386eb81ae86ec86dd86e586ee86ef81ae86eb86e281ae86e286e886e186f486e586de86e886e181ae86f086e486ee86f186ef86f086e186ee86ef81c181ae86ee86e186e986e586ea86e586ef86df86e186ea86f081ae86eb86e281ae86f386e586ea86e386ef81c181ae86e586f081ae86de86eb86dd86ef86f086ef0a86eb86f286e186ee86f386e486e186e886e986e586ea86e381ae86df86eb86e986de86dd86f081ae86ec86eb86f386e186ee81c30a814084fa86f086ef81ae86ef86ec86e186e186e081ae86dd86ea86e081ae86df86ee86e586e986ef86eb86ea81ae86df86eb86e886eb86ee86e586ea86e381ae86de86ee86e586ea86e381ae86f086eb81ae86e986e586ea86e081ae86f086e486e181ae81b486d186e186e081ae84f486eb86e986e186f081b481ae86e586ea81ae86f086e486e181ae86e186f586e186ef0a86eb86e281ae86f086e486eb86ef86e181ae86f386e486eb81ae86ef86e186e181ae86e586f081c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_RT.CPK",
+        "id": 112,
+        "source_sha256": "050c44da8b79e8474f34d03406e5c857e21c386d78eb2ab7a4e29ba94fce8f74",
+        "fields": {
+          "DSCR": {
+            "text": "　A giant mobile armor for base assault, with the Sinanju as its core unit.\n　Equipped with numerous new weapons built on Psycho-Frame technology,\nit was deployed in the final battle over Laplace's Box.\n　The funnel bits in its fingers, fired from a total of six arms (four of which\nare stored on its back), can not only fire mega particle cannons but also take\nover the control systems of enemy units and other machines by being driven\ninto them.\n　It can also deploy crystalline structures called 'Psycho-Shard' like a halo,\ncausing supernatural phenomena close to a Psycho-Field, and without even\ntouching the Unicorn Gundam, it made that unit's weapons self-destruct and\nrobbed it of its combat ability.\n　The upper body of the core unit Sinanju can also be operated, and there\nwere scenes of melee combat using the beam saber that the Sinanju had\nbeen equipped with.",
+            "encoded_hex": "814084f281ae86e386e586dd86ea86f081ae86e986eb86de86e586e886e181ae86dd86ee86e986eb86ee81ae86e286eb86ee81ae86de86dd86ef86e181ae86dd86ef86ef86dd86f186e886f081c181ae86f386e586f086e481ae86f086e486e181ae86d286e586ea86dd86ea86e686f181ae86dd86ef81ae86e586f086ef81ae86df86eb86ee86e181ae86f186ea86e586f081c30a814084f686ed86f186e586ec86ec86e186e081ae86f386e586f086e481ae86ea86f186e986e186ee86eb86f186ef81ae86ea86e186f381ae86f386e186dd86ec86eb86ea86ef81ae86de86f186e586e886f081ae86eb86ea81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86f086e186df86e486ea86eb86e886eb86e386f581c10a86e586f081ae86f386dd86ef81ae86e086e186ec86e886eb86f586e186e081ae86e586ea81ae86f086e486e181ae86e286e586ea86dd86e881ae86de86dd86f086f086e886e181ae86eb86f286e186ee81ae86cb86dd86ec86e886dd86df86e181b486ef81ae84f386eb86f481c30a814086d386e486e181ae86e286f186ea86ea86e186e881ae86de86e586f086ef81ae86e586ea81ae86e586f086ef81ae86e286e586ea86e386e186ee86ef81c181ae86e286e586ee86e186e081ae86e286ee86eb86e981ae86dd81ae86f086eb86f086dd86e881ae86eb86e281ae86ef86e586f481ae86dd86ee86e986ef81ae81b586e286eb86f186ee81ae86eb86e281ae86f386e486e586df86e40a86dd86ee86e181ae86ef86f086eb86ee86e186e081ae86eb86ea81ae86e586f086ef81ae86de86dd86df86e781b681c181ae86df86dd86ea81ae86ea86eb86f081ae86eb86ea86e886f581ae86e286e586ee86e181ae86e986e186e386dd81ae86ec86dd86ee86f086e586df86e886e181ae86df86dd86ea86ea86eb86ea86ef81ae86de86f186f081ae86dd86e886ef86eb81ae86f086dd86e786e10a86eb86f286e186ee81ae86f086e486e181ae86df86eb86ea86f086ee86eb86e881ae86ef86f586ef86f086e186e986ef81ae86eb86e281ae86e186ea86e186e986f581ae86f186ea86e586f086ef81ae86dd86ea86e081ae86eb86f086e486e186ee81ae86e986dd86df86e486e586ea86e186ef81ae86de86f581ae86de86e186e586ea86e381ae86e086ee86e586f286e186ea0a86e586ea86f086eb81ae86f086e486e186e981c30a814084fa86f081ae86df86dd86ea81ae86dd86e886ef86eb81ae86e086e186ec86e886eb86f581ae86df86ee86f586ef86f086dd86e886e886e586ea86e181ae86ef86f086ee86f186df86f086f186ee86e186ef81ae86df86dd86e886e886e186e081ae81b486cf86ef86f586df86e486eb81c286d286e486dd86ee86e081b481ae86e886e586e786e181ae86dd81ae86e486dd86e886eb81c10a86df86dd86f186ef86e586ea86e381ae86ef86f186ec86e186ee86ea86dd86f086f186ee86dd86e881ae86ec86e486e186ea86eb86e986e186ea86dd81ae86df86e886eb86ef86e181ae86f086eb81ae86dd81ae86cf86ef86f586df86e486eb81c284f786e586e186e886e081c181ae86dd86ea86e081ae86f386e586f086e486eb86f186f081ae86e186f286e186ea0a86f086eb86f186df86e486e586ea86e381ae86f086e486e181ae86d486ea86e586df86eb86ee86ea81ae84f886f186ea86e086dd86e981c181ae86e586f081ae86e986dd86e086e181ae86f086e486dd86f081ae86f186ea86e586f081b486ef81ae86f386e186dd86ec86eb86ea86ef81ae86ef86e186e886e281c286e086e186ef86f086ee86f186df86f081ae86dd86ea86e00a86ee86eb86de86de86e186e081ae86e586f081ae86eb86e281ae86e586f086ef81ae86df86eb86e986de86dd86f081ae86dd86de86e586e886e586f086f581c30a814086d386e486e181ae86f186ec86ec86e186ee81ae86de86eb86e086f581ae86eb86e281ae86f086e486e181ae86df86eb86ee86e181ae86f186ea86e586f081ae86d286e586ea86dd86ea86e686f181ae86df86dd86ea81ae86dd86e886ef86eb81ae86de86e181ae86eb86ec86e186ee86dd86f086e186e081c181ae86dd86ea86e081ae86f086e486e186ee86e10a86f386e186ee86e181ae86ef86df86e186ea86e186ef81ae86eb86e281ae86e986e186e886e186e181ae86df86eb86e986de86dd86f081ae86f186ef86e586ea86e381ae86f086e486e181ae86de86e186dd86e981ae86ef86dd86de86e186ee81ae86f086e486dd86f081ae86f086e486e181ae86d286e586ea86dd86ea86e686f181ae86e486dd86e00a86de86e186e186ea81ae86e186ed86f186e586ec86ec86e186e081ae86f386e586f086e481c3"
+          },
+          "DSC2": {
+            "text": "　A giant mobile armor for base assault, with the Sinanju as its core unit.\n　Equipped with numerous new weapons built on Psycho-Frame technology,\nit was deployed in the final battle over Laplace's Box.\n　The funnel bits in its fingers, fired from a total of six arms (four of which\nare stored on its back), can not only fire mega particle cannons but also take\nover the control systems of enemy units and other machines by being driven\ninto them.\n　It can also deploy crystalline structures called 'Psycho-Shard' like a halo,\ncausing supernatural phenomena close to a Psycho-Field, and without even\ntouching the Unicorn Gundam, it made that unit's weapons self-destruct and\nrobbed it of its combat ability.\n　The upper body of the core unit Sinanju can also be operated, and there\nwere scenes of melee combat using the beam saber that the Sinanju had\nbeen equipped with.\n　In the end, it came into contact with the Psycho-Field of the Unicorn\nGundam and collapsed together with its pilot, Frontal.",
+            "encoded_hex": "814084f281ae86e386e586dd86ea86f081ae86e986eb86de86e586e886e181ae86dd86ee86e986eb86ee81ae86e286eb86ee81ae86de86dd86ef86e181ae86dd86ef86ef86dd86f186e886f081c181ae86f386e586f086e481ae86f086e486e181ae86d286e586ea86dd86ea86e686f181ae86dd86ef81ae86e586f086ef81ae86df86eb86ee86e181ae86f186ea86e586f081c30a814084f686ed86f186e586ec86ec86e186e081ae86f386e586f086e481ae86ea86f186e986e186ee86eb86f186ef81ae86ea86e186f381ae86f386e186dd86ec86eb86ea86ef81ae86de86f186e586e886f081ae86eb86ea81ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86f086e186df86e486ea86eb86e886eb86e386f581c10a86e586f081ae86f386dd86ef81ae86e086e186ec86e886eb86f586e186e081ae86e586ea81ae86f086e486e181ae86e286e586ea86dd86e881ae86de86dd86f086f086e886e181ae86eb86f286e186ee81ae86cb86dd86ec86e886dd86df86e181b486ef81ae84f386eb86f481c30a814086d386e486e181ae86e286f186ea86ea86e186e881ae86de86e586f086ef81ae86e586ea81ae86e586f086ef81ae86e286e586ea86e386e186ee86ef81c181ae86e286e586ee86e186e081ae86e286ee86eb86e981ae86dd81ae86f086eb86f086dd86e881ae86eb86e281ae86ef86e586f481ae86dd86ee86e986ef81ae81b586e286eb86f186ee81ae86eb86e281ae86f386e486e586df86e40a86dd86ee86e181ae86ef86f086eb86ee86e186e081ae86eb86ea81ae86e586f086ef81ae86de86dd86df86e781b681c181ae86df86dd86ea81ae86ea86eb86f081ae86eb86ea86e886f581ae86e286e586ee86e181ae86e986e186e386dd81ae86ec86dd86ee86f086e586df86e886e181ae86df86dd86ea86ea86eb86ea86ef81ae86de86f186f081ae86dd86e886ef86eb81ae86f086dd86e786e10a86eb86f286e186ee81ae86f086e486e181ae86df86eb86ea86f086ee86eb86e881ae86ef86f586ef86f086e186e986ef81ae86eb86e281ae86e186ea86e186e986f581ae86f186ea86e586f086ef81ae86dd86ea86e081ae86eb86f086e486e186ee81ae86e986dd86df86e486e586ea86e186ef81ae86de86f581ae86de86e186e586ea86e381ae86e086ee86e586f286e186ea0a86e586ea86f086eb81ae86f086e486e186e981c30a814084fa86f081ae86df86dd86ea81ae86dd86e886ef86eb81ae86e086e186ec86e886eb86f581ae86df86ee86f586ef86f086dd86e886e886e586ea86e181ae86ef86f086ee86f186df86f086f186ee86e186ef81ae86df86dd86e886e886e186e081ae81b486cf86ef86f586df86e486eb81c286d286e486dd86ee86e081b481ae86e886e586e786e181ae86dd81ae86e486dd86e886eb81c10a86df86dd86f186ef86e586ea86e381ae86ef86f186ec86e186ee86ea86dd86f086f186ee86dd86e881ae86ec86e486e186ea86eb86e986e186ea86dd81ae86df86e886eb86ef86e181ae86f086eb81ae86dd81ae86cf86ef86f586df86e486eb81c284f786e586e186e886e081c181ae86dd86ea86e081ae86f386e586f086e486eb86f186f081ae86e186f286e186ea0a86f086eb86f186df86e486e586ea86e381ae86f086e486e181ae86d486ea86e586df86eb86ee86ea81ae84f886f186ea86e086dd86e981c181ae86e586f081ae86e986dd86e086e181ae86f086e486dd86f081ae86f186ea86e586f081b486ef81ae86f386e186dd86ec86eb86ea86ef81ae86ef86e186e886e281c286e086e186ef86f086ee86f186df86f081ae86dd86ea86e00a86ee86eb86de86de86e186e081ae86e586f081ae86eb86e281ae86e586f086ef81ae86df86eb86e986de86dd86f081ae86dd86de86e586e886e586f086f581c30a814086d386e486e181ae86f186ec86ec86e186ee81ae86de86eb86e086f581ae86eb86e281ae86f086e486e181ae86df86eb86ee86e181ae86f186ea86e586f081ae86d286e586ea86dd86ea86e686f181ae86df86dd86ea81ae86dd86e886ef86eb81ae86de86e181ae86eb86ec86e186ee86dd86f086e186e081c181ae86dd86ea86e081ae86f086e486e186ee86e10a86f386e186ee86e181ae86ef86df86e186ea86e186ef81ae86eb86e281ae86e986e186e886e186e181ae86df86eb86e986de86dd86f081ae86f186ef86e586ea86e381ae86f086e486e181ae86de86e186dd86e981ae86ef86dd86de86e186ee81ae86f086e486dd86f081ae86f086e486e181ae86d286e586ea86dd86ea86e686f181ae86e486dd86e00a86de86e186e186ea81ae86e186ed86f186e586ec86ec86e186e081ae86f386e586f086e481c30a814084fa86ea81ae86f086e486e181ae86e186ea86e081c181ae86e586f081ae86df86dd86e986e181ae86e586ea86f086eb81ae86df86eb86ea86f086dd86df86f081ae86f386e586f086e481ae86f086e486e181ae86cf86ef86f586df86e486eb81c284f786e586e186e886e081ae86eb86e281ae86f086e486e181ae86d486ea86e586df86eb86ee86ea0a84f886f186ea86e086dd86e981ae86dd86ea86e081ae86df86eb86e886e886dd86ec86ef86e186e081ae86f086eb86e386e186f086e486e186ee81ae86f386e586f086e481ae86e586f086ef81ae86ec86e586e886eb86f081c181ae84f786ee86eb86ea86f086dd86e881c3"
+          }
+        }
+      },
+      {
+        "archive": "MTZKN_RT.CPK",
+        "id": 113,
+        "source_sha256": "6b95be24de7bd79ef25baa04df44e9d06837b570edaeead92fa336178b5cdd70",
+        "fields": {
+          "DSCR": {
+            "text": "　A Newtype-exclusive mobile suit owned by the Sleeves.\n　It was designed near the end of the First Neo Zeon War with the aim of\nminiaturizing the 40m-class mobile suit Quin Mantha.\n　It adopts a psycommu system made compact through the introduction of a\nPsycho-Frame. By consolidating the funnel container that had been the\ncause of the Quin Mantha's large size, along with internal weapons, the main\nthrusters, propellant tanks, and other various functions into its four binders,\nit succeeded in downsizing while maintaining performance equal to the Quin\nMantha.\n　Its performance is high, and combined with the skill of its pilot Marida,\nwhen it fought at Industrial 7 it single-handedly shot down much of the\nNahel Argama's mobile suit force.\n　However, the Sleeves lack the resources to mass-produce this unit, and\ncannot even fully repair its damaged sections, leaving it effectively a one-off\nmachine.\n　It was shot down in battle against the Unicorn Gundam's Destroy Mode,\nand recovered by the Nahel Argama.",
+            "encoded_hex": "814084f281ae86cd86e186f386f086f586ec86e181c286e186f486df86e886f186ef86e586f286e181ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86eb86f386ea86e186e081ae86de86f581ae86f086e486e181ae86d286e886e186e186f286e186ef81c30a814084fa86f081ae86f386dd86ef81ae86e086e186ef86e586e386ea86e186e081ae86ea86e186dd86ee81ae86f086e486e181ae86e186ea86e081ae86eb86e281ae86f086e486e181ae84f786e586ee86ef86f081ae86cd86e186eb81ae86d986e186eb86ea81ae86d686dd86ee81ae86f386e586f086e481ae86f086e486e181ae86dd86e586e981ae86eb86e20a86e986e586ea86e586dd86f086f186ee86e586f686e586ea86e381ae86f086e486e181ae81d081c586e981c286df86e886dd86ef86ef81ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86d086f186e586ea81ae86cc86dd86ea86f086e486dd81c30a814084fa86f081ae86dd86e086eb86ec86f086ef81ae86dd81ae86ec86ef86f586df86eb86e986e986f181ae86ef86f586ef86f086e186e981ae86e986dd86e086e181ae86df86eb86e986ec86dd86df86f081ae86f086e486ee86eb86f186e386e481ae86f086e486e181ae86e586ea86f086ee86eb86e086f186df86f086e586eb86ea81ae86eb86e281ae86dd0a86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c381ae84f386f581ae86df86eb86ea86ef86eb86e886e586e086dd86f086e586ea86e381ae86f086e486e181ae86e286f186ea86ea86e186e881ae86df86eb86ea86f086dd86e586ea86e186ee81ae86f086e486dd86f081ae86e486dd86e081ae86de86e186e186ea81ae86f086e486e10a86df86dd86f186ef86e181ae86eb86e281ae86f086e486e181ae86d086f186e586ea81ae86cc86dd86ea86f086e486dd81b486ef81ae86e886dd86ee86e386e181ae86ef86e586f686e181c181ae86dd86e886eb86ea86e381ae86f386e586f086e481ae86e586ea86f086e186ee86ea86dd86e881ae86f386e186dd86ec86eb86ea86ef81c181ae86f086e486e181ae86e986dd86e586ea0a86f086e486ee86f186ef86f086e186ee86ef81c181ae86ec86ee86eb86ec86e186e886e886dd86ea86f081ae86f086dd86ea86e786ef81c181ae86dd86ea86e081ae86eb86f086e486e186ee81ae86f286dd86ee86e586eb86f186ef81ae86e286f186ea86df86f086e586eb86ea86ef81ae86e586ea86f086eb81ae86e586f086ef81ae86e286eb86f186ee81ae86de86e586ea86e086e186ee86ef81c10a86e586f081ae86ef86f186df86df86e186e186e086e186e081ae86e586ea81ae86e086eb86f386ea86ef86e586f686e586ea86e381ae86f386e486e586e886e181ae86e986dd86e586ea86f086dd86e586ea86e586ea86e381ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181ae86e186ed86f186dd86e881ae86f086eb81ae86f086e486e181ae86d086f186e586ea0a86cc86dd86ea86f086e486dd81c30a814084fa86f086ef81ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181ae86e586ef81ae86e486e586e386e481c181ae86dd86ea86e081ae86df86eb86e986de86e586ea86e186e081ae86f386e586f086e481ae86f086e486e181ae86ef86e786e586e886e881ae86eb86e281ae86e586f086ef81ae86ec86e586e886eb86f081ae86cc86dd86ee86e586e086dd81c10a86f386e486e186ea81ae86e586f081ae86e286eb86f186e386e486f081ae86dd86f081ae84fa86ea86e086f186ef86f086ee86e586dd86e881ae81d381ae86e586f081ae86ef86e586ea86e386e886e181c286e486dd86ea86e086e186e086e886f581ae86ef86e486eb86f081ae86e086eb86f386ea81ae86e986f186df86e481ae86eb86e281ae86f086e486e10a86cd86dd86e486e186e881ae84f286ee86e386dd86e986dd81b486ef81ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86e286eb86ee86df86e181c30a814084f986eb86f386e186f286e186ee81c181ae86f086e486e181ae86d286e886e186e186f286e186ef81ae86e886dd86df86e781ae86f086e486e181ae86ee86e186ef86eb86f186ee86df86e186ef81ae86f086eb81ae86e986dd86ef86ef81c286ec86ee86eb86e086f186df86e181ae86f086e486e586ef81ae86f186ea86e586f081c181ae86dd86ea86e00a86df86dd86ea86ea86eb86f081ae86e186f286e186ea81ae86e286f186e886e886f581ae86ee86e186ec86dd86e586ee81ae86e586f086ef81ae86e086dd86e986dd86e386e186e081ae86ef86e186df86f086e586eb86ea86ef81c181ae86e886e186dd86f286e586ea86e381ae86e586f081ae86e186e286e286e186df86f086e586f286e186e886f581ae86dd81ae86eb86ea86e181c286eb86e286e20a86e986dd86df86e486e586ea86e181c30a814084fa86f081ae86f386dd86ef81ae86ef86e486eb86f081ae86e086eb86f386ea81ae86e586ea81ae86de86dd86f086f086e886e181ae86dd86e386dd86e586ea86ef86f081ae86f086e486e181ae86d486ea86e586df86eb86ee86ea81ae84f886f186ea86e086dd86e981b486ef81ae84f586e186ef86f086ee86eb86f581ae86cc86eb86e086e181c10a86dd86ea86e081ae86ee86e186df86eb86f286e186ee86e186e081ae86de86f581ae86f086e486e181ae86cd86dd86e486e186e881ae84f286ee86e386dd86e986dd81c3"
+          },
+          "DSC2": {
+            "text": "　A Newtype-exclusive mobile suit owned by the Sleeves.\n　It was designed near the end of the First Neo Zeon War with the aim of\nminiaturizing the 40m-class mobile suit Quin Mantha.\n　It adopts a psycommu system made compact through the introduction of a\nPsycho-Frame. By consolidating the funnel container that had been the\ncause of the Quin Mantha's large size, along with internal weapons, the main\nthrusters, propellant tanks, and other various functions into its four binders,\nit succeeded in downsizing while maintaining performance equal to the Quin\nMantha.\n　Its performance is high, and combined with the skill of its pilot Marida,\nwhen it fought at Industrial 7 it single-handedly shot down much of the\nNahel Argama's mobile suit force.\n　However, the Sleeves lack the resources to mass-produce this unit, and\ncannot even fully repair its damaged sections, leaving it effectively a one-off\nmachine.\n　It was shot down in battle against the Unicorn Gundam's Destroy Mode,\nand recovered by the Nahel Argama.\n　Afterward, it went through the repair configuration Kshatriya Besserung\nand was refitted into Kshatriya Repaired.",
+            "encoded_hex": "814084f281ae86cd86e186f386f086f586ec86e181c286e186f486df86e886f186ef86e586f286e181ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86eb86f386ea86e186e081ae86de86f581ae86f086e486e181ae86d286e886e186e186f286e186ef81c30a814084fa86f081ae86f386dd86ef81ae86e086e186ef86e586e386ea86e186e081ae86ea86e186dd86ee81ae86f086e486e181ae86e186ea86e081ae86eb86e281ae86f086e486e181ae84f786e586ee86ef86f081ae86cd86e186eb81ae86d986e186eb86ea81ae86d686dd86ee81ae86f386e586f086e481ae86f086e486e181ae86dd86e586e981ae86eb86e20a86e986e586ea86e586dd86f086f186ee86e586f686e586ea86e381ae86f086e486e181ae81d081c586e981c286df86e886dd86ef86ef81ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86d086f186e586ea81ae86cc86dd86ea86f086e486dd81c30a814084fa86f081ae86dd86e086eb86ec86f086ef81ae86dd81ae86ec86ef86f586df86eb86e986e986f181ae86ef86f586ef86f086e186e981ae86e986dd86e086e181ae86df86eb86e986ec86dd86df86f081ae86f086e486ee86eb86f186e386e481ae86f086e486e181ae86e586ea86f086ee86eb86e086f186df86f086e586eb86ea81ae86eb86e281ae86dd0a86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c381ae84f386f581ae86df86eb86ea86ef86eb86e886e586e086dd86f086e586ea86e381ae86f086e486e181ae86e286f186ea86ea86e186e881ae86df86eb86ea86f086dd86e586ea86e186ee81ae86f086e486dd86f081ae86e486dd86e081ae86de86e186e186ea81ae86f086e486e10a86df86dd86f186ef86e181ae86eb86e281ae86f086e486e181ae86d086f186e586ea81ae86cc86dd86ea86f086e486dd81b486ef81ae86e886dd86ee86e386e181ae86ef86e586f686e181c181ae86dd86e886eb86ea86e381ae86f386e586f086e481ae86e586ea86f086e186ee86ea86dd86e881ae86f386e186dd86ec86eb86ea86ef81c181ae86f086e486e181ae86e986dd86e586ea0a86f086e486ee86f186ef86f086e186ee86ef81c181ae86ec86ee86eb86ec86e186e886e886dd86ea86f081ae86f086dd86ea86e786ef81c181ae86dd86ea86e081ae86eb86f086e486e186ee81ae86f286dd86ee86e586eb86f186ef81ae86e286f186ea86df86f086e586eb86ea86ef81ae86e586ea86f086eb81ae86e586f086ef81ae86e286eb86f186ee81ae86de86e586ea86e086e186ee86ef81c10a86e586f081ae86ef86f186df86df86e186e186e086e186e081ae86e586ea81ae86e086eb86f386ea86ef86e586f686e586ea86e381ae86f386e486e586e886e181ae86e986dd86e586ea86f086dd86e586ea86e586ea86e381ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181ae86e186ed86f186dd86e881ae86f086eb81ae86f086e486e181ae86d086f186e586ea0a86cc86dd86ea86f086e486dd81c30a814084fa86f086ef81ae86ec86e186ee86e286eb86ee86e986dd86ea86df86e181ae86e586ef81ae86e486e586e386e481c181ae86dd86ea86e081ae86df86eb86e986de86e586ea86e186e081ae86f386e586f086e481ae86f086e486e181ae86ef86e786e586e886e881ae86eb86e281ae86e586f086ef81ae86ec86e586e886eb86f081ae86cc86dd86ee86e586e086dd81c10a86f386e486e186ea81ae86e586f081ae86e286eb86f186e386e486f081ae86dd86f081ae84fa86ea86e086f186ef86f086ee86e586dd86e881ae81d381ae86e586f081ae86ef86e586ea86e386e886e181c286e486dd86ea86e086e186e086e886f581ae86ef86e486eb86f081ae86e086eb86f386ea81ae86e986f186df86e481ae86eb86e281ae86f086e486e10a86cd86dd86e486e186e881ae84f286ee86e386dd86e986dd81b486ef81ae86e986eb86de86e586e886e181ae86ef86f186e586f081ae86e286eb86ee86df86e181c30a814084f986eb86f386e186f286e186ee81c181ae86f086e486e181ae86d286e886e186e186f286e186ef81ae86e886dd86df86e781ae86f086e486e181ae86ee86e186ef86eb86f186ee86df86e186ef81ae86f086eb81ae86e986dd86ef86ef81c286ec86ee86eb86e086f186df86e181ae86f086e486e586ef81ae86f186ea86e586f081c181ae86dd86ea86e00a86df86dd86ea86ea86eb86f081ae86e186f286e186ea81ae86e286f186e886e886f581ae86ee86e186ec86dd86e586ee81ae86e586f086ef81ae86e086dd86e986dd86e386e186e081ae86ef86e186df86f086e586eb86ea86ef81c181ae86e886e186dd86f286e586ea86e381ae86e586f081ae86e186e286e286e186df86f086e586f286e186e886f581ae86dd81ae86eb86ea86e181c286eb86e286e20a86e986dd86df86e486e586ea86e181c30a814084fa86f081ae86f386dd86ef81ae86ef86e486eb86f081ae86e086eb86f386ea81ae86e586ea81ae86de86dd86f086f086e886e181ae86dd86e386dd86e586ea86ef86f081ae86f086e486e181ae86d486ea86e586df86eb86ee86ea81ae84f886f186ea86e086dd86e981b486ef81ae84f586e186ef86f086ee86eb86f581ae86cc86eb86e086e181c10a86dd86ea86e081ae86ee86e186df86eb86f286e186ee86e186e081ae86de86f581ae86f086e486e181ae86cd86dd86e486e186e881ae84f286ee86e386dd86e986dd81c30a814084f286e286f086e186ee86f386dd86ee86e081c181ae86e586f081ae86f386e186ea86f081ae86f086e486ee86eb86f186e386e481ae86f086e486e181ae86ee86e186ec86dd86e586ee81ae86df86eb86ea86e286e586e386f186ee86dd86f086e586eb86ea81ae84fc86ef86e486dd86f086ee86e586f586dd81ae84f386e186ef86ef86e186ee86f186ea86e30a86dd86ea86e081ae86f386dd86ef81ae86ee86e186e286e586f086f086e186e081ae86e586ea86f086eb81ae84fc86ef86e486dd86f086ee86e586f586dd81ae86d186e186ec86dd86e586ee86e186e081c3"
+          }
+        }
+      }
+    ],
+    "unrelated_fields_preserved": true
+  },
+  "voice": {
+    "strings": [
+      {
+        "id": "206:15589",
+        "block": 206,
+        "line_references": [
+          573
+        ],
+        "before": "「The psycoframe answers\\nmy will...!」",
+        "after": "「The Psycho-Frame answers\\nmy will...!」",
+        "encoded_hex": "817586d386e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86dd86ea86ef86f386e186ee86ef5c6e86e986f581ae86f386e586e886e881c381c381c381af8176"
+      },
+      {
+        "id": "207:15222",
+        "block": 207,
+        "line_references": [
+          577
+        ],
+        "before": "「The psycoframe answers\\nmy will...!」",
+        "after": "「The Psycho-Frame answers\\nmy will...!」",
+        "encoded_hex": "817586d386e486e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181ae86dd86ea86ef86f386e186ee86ef5c6e86e986f581ae86f386e586e886e881c381c381c381af8176"
+      },
+      {
+        "id": "279:6198",
+        "block": 279,
+        "line_references": [
+          243
+        ],
+        "before": "「I'm adding more psycoframe,\\nso why...!」",
+        "after": "「I'm adding more Psycho-Frame,\\nso why...!」",
+        "encoded_hex": "817584fa81b486e981ae86dd86e086e086e586ea86e381ae86e986eb86ee86e181ae86cf86ef86f586df86e486eb81c284f786ee86dd86e986e181c15c6e86ef86eb81ae86f386e486f581c381c381c381af8176"
+      }
+    ],
+    "blocks_verified": 368,
+    "cue_and_rule_arrays_preserved": true,
+    "readback_errors": []
+  },
+  "caption_native": [
+    {
+      "id": "206:t_1:3",
+      "quad": 28,
+      "span_units": 662,
+      "left": 350.375,
+      "center": 640,
+      "two_lines": false,
+      "steps": 2000
+    },
+    {
+      "id": "206:t_1:3",
+      "quad": 32,
+      "span_units": 662,
+      "left": 309.0,
+      "center": 640,
+      "two_lines": false,
+      "steps": 2000
+    }
+  ],
+  "caption_lines": [
+    "　",
+    "                       ～Merida Island",
+    "Mithril Western Pacific Fleet HQ / Office～"
+  ],
+  "source_review": {
+    "schema": 1,
+    "version": "0.5.58",
+    "baseline_commit": "4e67b92",
+    "changes": [
+      {
+        "file": "work/translation/en/ui/eboot.json",
+        "key": "絶対守護領域",
+        "before": "Absolute Guard Zone",
+        "after": "Absolute Defense System"
+      },
+      {
+        "file": "work/translation/en/ui/eboot.json",
+        "key": "サイコ・フレーム",
+        "before": "psycoframe",
+        "after": "Psycho-Frame"
+      },
+      {
+        "file": "work/translation/en/library/pt_062.json",
+        "psycho_frame_corrections": 1
+      },
+      {
+        "file": "work/translation/en/library/rt_086.json",
+        "psycho_frame_corrections": 2
+      },
+      {
+        "id": "206:t_1:3",
+        "before": "　\n　\n　　　～$$メリダ島$$　$$ミスリル$$ $$西太平洋戦隊$$ Headquarters　Office～",
+        "after": "　\n～$$メリダ島$$\n$$ミスリル$$ $$西太平洋戦隊$$ HQ / Office～"
+      }
+    ],
+    "clouseau": {
+      "id": "189:t_000:2",
+      "source_sha": "a1e84d7589",
+      "rows_examined": 80,
+      "rows_in_slice": 80,
+      "decision": "Accurate: keep the source descriptive fragments and generic experiencer; no correction."
+    },
+    "heading": {
+      "id": "206:t_1:3",
+      "source_sha": "a354418e14",
+      "rows_examined": 80,
+      "rows_in_slice": 80,
+      "decision": "Two portrait-safe lines; HQ preserves headquarters, with place, faction, full Fleet name and Office retained."
+    },
+    "rei": {
+      "unqualified": "Rei Ayanami",
+      "qualified": "Rei Ayanami (Tentative Name)",
+      "qualified_given": "Rei (Tentative Name)"
+    },
+    "psyco_waves_preserved": true
+  },
+  "fonts_and_advances_unchanged": true,
+  "runtime_verified": false,
+  "build_sha256": "15d020fae136620b9a8c198c7264e992f3354a5c938496f68104de46e36131db",
+  "archive_isolation": {
+    "RPW_DATA.CPK": {
+      "members": 1,
+      "replaced": 1,
+      "untouched_members_verified": 0,
+      "replaced_compressed": 0,
+      "output_bytes": 651936,
+      "source_sha256": "316757faf58175c721294893cb0d805a617a2dfd275c223e42162f4c75086868",
+      "output_sha256": "a42b2e30de8e2e868a87343e8cba47239acf66030a56826ec0f614001813a36f",
+      "byte_identical": false,
+      "independent_itoc_check": true
+    },
+    "EFFPS3.CPK": {
+      "members": 489,
+      "replaced": 1,
+      "untouched_members_verified": 488,
+      "replaced_compressed": 0,
+      "output_bytes": 274114908,
+      "source_sha256": "7dfa7239002dfdaad11a84f0497850e04cf6426d8b2f84a44868532eaff68f59",
+      "output_sha256": "29e8596941aa5fa98137f274d8cd4010a58d92e358cad700488fd1f46a1db9c4",
+      "byte_identical": false,
+      "independent_itoc_check": true
+    },
+    "STGZ3OF2.cpk": {
+      "members": 876,
+      "replaced": 26,
+      "untouched_members_verified": 850,
+      "replaced_compressed": 0,
+      "output_bytes": 21008196,
+      "source_sha256": "ac0d88b434017426819e3070ecd205b07d365cc87a1e2e485169a88d9f3b1c72",
+      "output_sha256": "2c265fa37a6beb846e844c9a8450078c06fda8bb4442b42e0822672156802557",
+      "byte_identical": false,
+      "independent_itoc_check": true
+    },
+    "MTZKN_PT.CPK": {
+      "members": 539,
+      "replaced": 5,
+      "untouched_members_verified": 534,
+      "replaced_compressed": 0,
+      "output_bytes": 1956281,
+      "source_sha256": "a19296c8906e45b9052787c6697f370e8b2fa468441cf9ef8617dcd535f526ae",
+      "output_sha256": "71a24969fb61ee93763c6dec029156ee0da83d616e139e01138e1525177eb028",
+      "byte_identical": false,
+      "independent_itoc_check": true
+    },
+    "MTZKN_RT.CPK": {
+      "members": 331,
+      "replaced": 14,
+      "untouched_members_verified": 317,
+      "replaced_compressed": 0,
+      "output_bytes": 995875,
+      "source_sha256": "4d48b75c6ba832ffe0172a599934912c8563f570c6f1d02908cedf16e5130f6d",
+      "output_sha256": "61720531daf3d06ad0e261bd13f21c045da8e30f9e22347304a23433d00f3f96",
+      "byte_identical": false,
+      "independent_itoc_check": true
+    }
+  },
+  "outputs": {
+    "EBOOT.BIN": "0ba871390944ff446fefd0ab1f03fc8a718fe927f954d1525c29674a0cc1eb97",
+    "RPW_DATA.CPK": "a42b2e30de8e2e868a87343e8cba47239acf66030a56826ec0f614001813a36f",
+    "TPACKPS3.CPK": "8eee4ff3bb9e8171baef437ddf0cd92c13d818ea695afdf5f4d310d5119e3cda",
+    "MTZKN_KW.CPK": "325680528c9cd44f7d966d84f4ed640bcbce3bd43e0073a031ddf17d2824e6c5",
+    "MTZKN_PT.CPK": "71a24969fb61ee93763c6dec029156ee0da83d616e139e01138e1525177eb028",
+    "MTZKN_RT.CPK": "61720531daf3d06ad0e261bd13f21c045da8e30f9e22347304a23433d00f3f96",
+    "STGZ3OF2.SDAT": "07909886fed7cf88dd788f98ebea30c735029edf350235147a772c901a7d53f0",
+    "SRVC.BIN": "24468624d17cd7e6d96da87c02aa6ecd6916a66ab1bcfd88b3c3f8d9d67dde63",
+    "AIDDATAPACK.CPK": "3c7c8b85e5fa43988cd67a206743cabed5bdaed639202e6a87f064acc189d6a9",
+    "CMN.CPK": "d015a601807de74c31dbfe588e5b16f41c2e2b01fb4eef4b1851c880c95b3468",
+    "EFFPS3.CPK": "29e8596941aa5fa98137f274d8cd4010a58d92e358cad700488fd1f46a1db9c4",
+    "MTV_ALL_KEYWORD_DEF.CPK": "a9ebe0bbb7a1bc235c1ddee873fe80a91890a563423190be7c15f573a78c800d",
+    "OP.CPK": "77efc4ff8f3be8c7c250bf7680e5ec0072eca6a8c1c62460dbbdb3f054155170",
+    "TROPHY.TRP": "2521580590639e78a5e8f0d9705a7cd3f8dbc3158d740748bac076b1364e805c"
+  },
+  "fresh_source_widget_comparisons": 4803,
+  "native_lookup_cases": 47,
+  "gold_cases": [
+    {
+      "amount": 1,
+      "bytes": 12,
+      "steps": 230
+    },
+    {
+      "amount": 9,
+      "bytes": 12,
+      "steps": 230
+    },
+    {
+      "amount": 10,
+      "bytes": 14,
+      "steps": 241
+    },
+    {
+      "amount": 99,
+      "bytes": 14,
+      "steps": 241
+    },
+    {
+      "amount": 100,
+      "bytes": 16,
+      "steps": 252
+    },
+    {
+      "amount": 30000,
+      "bytes": 20,
+      "steps": 274
+    },
+    {
+      "amount": 9999999,
+      "bytes": 24,
+      "steps": 296
+    },
+    {
+      "amount": 99999999,
+      "bytes": 26,
+      "steps": 307
+    }
+  ],
+  "inherited_counter_cases": [
+    {
+      "element": "0xb647c",
+      "value": 0,
+      "digits": 1,
+      "left": 277.5,
+      "gap": 46.125,
+      "steps": 22
+    },
+    {
+      "element": "0xb647c",
+      "value": 9,
+      "digits": 1,
+      "left": 277.5,
+      "gap": 46.125,
+      "steps": 29
+    },
+    {
+      "element": "0xb647c",
+      "value": 24,
+      "digits": 2,
+      "left": 262.5,
+      "gap": 31.125,
+      "steps": 36
+    },
+    {
+      "element": "0xb647c",
+      "value": 999,
+      "digits": 3,
+      "left": 247.5,
+      "gap": 16.125,
+      "steps": 43
+    },
+    {
+      "element": "0xb6488",
+      "value": 0,
+      "digits": 1,
+      "left": 166.0,
+      "gap": 23.6875,
+      "steps": 22
+    },
+    {
+      "element": "0xb6488",
+      "value": 9,
+      "digits": 1,
+      "left": 166.0,
+      "gap": 23.6875,
+      "steps": 29
+    },
+    {
+      "element": "0xb6488",
+      "value": 24,
+      "digits": 2,
+      "left": 151.0,
+      "gap": 8.6875,
+      "steps": 36
+    },
+    {
+      "element": "0xb6488",
+      "value": 99,
+      "digits": 2,
+      "left": 151.0,
+      "gap": 8.6875,
+      "steps": 36
+    },
+    {
+      "element": "0xb6494",
+      "value": 0,
+      "digits": 1,
+      "left": 296.5,
+      "gap": 25.03125,
+      "steps": 22
+    },
+    {
+      "element": "0xb6494",
+      "value": 9,
+      "digits": 1,
+      "left": 296.5,
+      "gap": 25.03125,
+      "steps": 29
+    },
+    {
+      "element": "0xb6494",
+      "value": 24,
+      "digits": 2,
+      "left": 279.5,
+      "gap": 8.03125,
+      "steps": 36
+    },
+    {
+      "element": "0xb6494",
+      "value": 99,
+      "digits": 2,
+      "left": 279.5,
+      "gap": 8.03125,
+      "steps": 36
+    }
+  ],
+  "packaged_stage_records_verified": 54,
+  "packaged_library_records_verified": 19,
+  "packaged_voice_strings_verified": 3,
+  "full_font_archive_unchanged": true,
+  "preview": {
+    "path": "work\\ui\\0.5.58\\names-heading-native-preview.png",
+    "sha256": "135d5a9feacfe836bc208515152aa371fc1585492d3b24a7297028d6edf44de6",
+    "not_live_gameplay": true
+  },
+  "screenshots": [
+    {
+      "path": "incoming\\2026-12-02-names-heading\\1.png",
+      "sha256": "d69788a37240a8a7523188cab3ebd739f3fc024f629653a93332ecef7fedbf77",
+      "platform": "RPCS3",
+      "exact_version_unconfirmed": true
+    },
+    {
+      "path": "incoming\\2026-12-02-names-heading\\2.png",
+      "sha256": "fb85432b1f853e9cf347acc743a4d93b62b0f41093d6049216e1c779aa28919f",
+      "platform": "RPCS3",
+      "exact_version_unconfirmed": true
+    },
+    {
+      "path": "incoming\\2026-12-02-names-heading\\3.png",
+      "sha256": "1a01280c77f35759f6a359789d9012ad55bacc51e7337a087a251af2869598cc",
+      "platform": "RPCS3",
+      "exact_version_unconfirmed": true
+    },
+    {
+      "path": "incoming\\2026-12-02-names-heading\\4.png",
+      "sha256": "adbd0b87cecc86351e996cd116150e83bd511bc45003a8812bf55c08a443c96a",
+      "platform": "RPCS3",
+      "exact_version_unconfirmed": true
+    }
+  ]
+}

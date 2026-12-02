@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "version": "0.5.58",
+  "baseline_commit": "4e67b92",
+  "changes": [
+    {
+      "file": "work/translation/en/ui/eboot.json",
+      "key": "絶対守護領域",
+      "before": "Absolute Guard Zone",
+      "after": "Absolute Defense System"
+    },
+    {
+      "file": "work/translation/en/ui/eboot.json",
+      "key": "サイコ・フレーム",
+      "before": "psycoframe",
+      "after": "Psycho-Frame"
+    },
+    {
+      "file": "work/translation/en/library/pt_062.json",
+      "psycho_frame_corrections": 1
+    },
+    {
+      "file": "work/translation/en/library/rt_086.json",
+      "psycho_frame_corrections": 2
+    },
+    {
+      "id": "206:t_1:3",
+      "before": "　\n　\n　　　～$$メリダ島$$　$$ミスリル$$ $$西太平洋戦隊$$ Headquarters　Office～",
+      "after": "　\n～$$メリダ島$$\n$$ミスリル$$ $$西太平洋戦隊$$ HQ / Office～"
+    }
+  ],
+  "clouseau": {
+    "id": "189:t_000:2",
+    "source_sha": "a1e84d7589",
+    "rows_examined": 80,
+    "rows_in_slice": 80,
+    "decision": "Accurate: keep the source descriptive fragments and generic experiencer; no correction."
+  },
+  "heading": {
+    "id": "206:t_1:3",
+    "source_sha": "a354418e14",
+    "rows_examined": 80,
+    "rows_in_slice": 80,
+    "decision": "Two portrait-safe lines; HQ preserves headquarters, with place, faction, full Fleet name and Office retained."
+  },
+  "rei": {
+    "unqualified": "Rei Ayanami",
+    "qualified": "Rei Ayanami (Tentative Name)",
+    "qualified_given": "Rei (Tentative Name)"
+  },
+  "psyco_waves_preserved": true
+}

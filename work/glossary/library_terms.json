@@ -2980,9 +2980,9 @@
     {
       "jp": "アヤナミレイ",
       "kind": "pilot",
-      "en": "Rei (Tentative Name)",
-      "status": "proposed",
-      "source": "CHNN of pilot 395; short form of the official 'Rei Ayanami (Tentative Name)' (https://www.goodsmile.info/en/product/13483/Rei+Ayanami+tentative+name.html); glossary pattern: CHNN = given name only (アスカ = Asuka)",
+      "en": "Rei Ayanami",
+      "status": "user",
+      "source": "User correction 2026-11-27: render the unqualified source name アヤナミレイ as Rei Ayanami in speaker labels and speech. Retain Tentative Name only for the explicitly qualified full token アヤナミレイ（仮称）.",
       "targets": [
         {
           "archive": "pilot",
@@ -39527,9 +39527,9 @@
     {
       "jp": "サイコ・フレーム",
       "kind": "keyword",
-      "en": "psycoframe",
-      "status": "official",
-      "source": "https://gundam.fandom.com/wiki/Psycho-Frame : 'Psycho-Frame (サイコフレーム), also spelled Psycoframe'; https://gundam.fandom.com/wiki/Mobile_Suit_Gundam:_Char's_Counterattack (body text 'psycoframe'); https://en.wikipedia.org/wiki/Mobile_Suit_Gundam:_Char%27s_Counterattack ('psycoframe'); Jigoku library English (Amuro/Char/Chan entries): 'Psycoframe'",
+      "en": "Psycho-Frame",
+      "status": "user",
+      "source": "User spelling correction 2026-12-02: Psycho-Frame; preserve the distinct established term Psyco Waves.",
       "targets": [],
       "token": "サイコ・フレーム",
       "profile": null
@@ -46553,6 +46553,16 @@
       "note": "alias of 貧乏くじ同盟",
       "targets": [],
       "researched_token": true
+    },
+    {
+      "jp": "絶対守護領域",
+      "kind": "keyword",
+      "en": "Absolute Defense System",
+      "status": "user",
+      "source": "User ability-name correction 2026-12-02.",
+      "targets": [],
+      "token": "絶対守護領域",
+      "profile": null
     }
   ]
 }

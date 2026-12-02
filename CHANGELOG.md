@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.58 — 2026-12-02 (scene heading and canonical names; prepared locally)
+
+- Check Clouseau's killing-intent line against 80/80 surrounding Japanese rows; its meaning and descriptive fragments are accurate, so retain the English. Review 80/80 rows around the Merida Island heading and split it into two portrait-safe centered lines, preserving Mithril, the full Western Pacific Fleet name, HQ and Office. Execute the shipped centering helper at 28px and 32px without changing ordinary glyphs.
+- Use Absolute Defense System and Psycho-Frame in the requested ability labels. Synchronize Psycho-Frame in active glossary/UI copies, 17 story records, Library prose and three battle captions. Preserve the separate canonical Psyco Waves term.
+- Compile the previously authored unqualified Rei Ayanami correction into 36 story records, the pilot display, Library short name, speaker lookup and all four numbered states of the affected mission condition. Preserve explicitly qualified full/given names, actor identities, voice cues and selection rules. Repoint the unqualified pilot field instead of overwriting a shared qualified-name payload.
+- Carry all 0.5.55–0.5.57 fixes. Pass 57 focused tests, all 4,803 fresh widget comparisons, 47 native lookup executions, 54 compiled story records, 19 Library records, three battle-caption strings and independent checks of all 368 voice banks. The stage passes a full SDAT decrypt round trip. Inspect the actual-font preview; live RPCS3 confirmation and GitHub publication remain pending.
+
 ## 0.5.57 — 2026-12-02 (compact Sub Order and Team Setup panels; prepared locally)
 
 - Separate Sub Order's total capacity and remaining count with Slots/Left captions and a source-bound capacity-number endpoint. Preserve all values, numeric styles, digit limits and row spacing; execute twelve native number-placement cases through each displayed digit range.
@@ -31,6 +38,10 @@
 ## Unreleased — Roger attack shout correction — 2026-11-30
 
 - Review the supplied `incoming/1130(1).mp4` against Roger's Moby Dick Anchor voice-bank entries. His final attack shout starts during Big O's punch and remains across the enemy camera cut until the soldier's destruction response. Roger's portrait, attack-slot binding and tester-confirmed voice agree; this clip does not establish a speaker-selection defect. Correct the misleading “Damn it!” to “Hyaah!” in stored string `300:1683`, covering its three line references. Preserve speaker selection, timing, cue/rule arrays and every other caption. Review 80/80 surrounding source entries, synchronize the English-only repository copy, and verify an isolated native-data rebuild against public PS3 0.5.51. Source correction only; no rebuilt or published release.
+
+## Rei name correction — 2026-11-27 (compiled in 0.5.58)
+
+- Correct the unqualified アヤナミレイ glossary token to Rei Ayanami, removing the added “Tentative Name” from 34 dialogue speaker labels and four spoken references, including her introduction. Preserve the explicitly qualified full name and pilot identity. Synchronize unqualified UI display-name copies, translator research and canonical naming rule. Validate all 1,267 rows in 17 affected dialogue slices and actual rendering of 36 affected records. Full-script validation retains the same pre-existing caption line-count error at dlg_2089_00.json 628:t_1:3 with both original and corrected glossaries. Initially a source-only correction; compile it into the 0.5.58 candidate with packaged readback. Publication remains pending.
 
 ## Unreleased — Vita patcher startup report — 2026-11-26
 

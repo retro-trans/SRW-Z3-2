@@ -14,10 +14,19 @@ def plan():
   a,z,p,flag=struct.unpack('>4I',source);path,folder,dest=[rd(v,150).split(b'\0')[0].decode('ascii')for v in(a,z,p)]
   if path.rsplit('/',1)[-1]!=name or folder!='/INSCO/'or dest!=filename or flag!=1:raise ValueError('Native install binding differs')
   if sha256_file(B.OUTPUT/name)!=b['outputs'][name]:raise ValueError('Prepared file changed')
-  rows.append(dict(archive=name,disc_path=path.replace('/app_home/','/PS3_GAME/USRDIR/'),
+  component='STGZ3OF2.cpk'if name=='STGZ3OF2.SDAT'else name
+  digest=sha256_file(B.OUTPUT/component)
+  if name=='STGZ3OF2.SDAT'and digest!=b['incremental_build']['archive_isolation']['STGZ3OF2.cpk']['output_sha256']:raise ValueError('Decoded stage cache target changed')
+  rows.append(dict(archive=name,disc_path=path.replace('/app_home/','/PS3_GAME/USRDIR/'),disc_bytes=(B.OUTPUT/name).stat().st_size,disc_sha256=b['outputs'][name],
    installed_relative_path='dev_hdd0/game/BLJS10299_DATA/USRDIR/INSCO/'+filename,
-   bytes=(B.OUTPUT/name).stat().st_size,sha256=b['outputs'][name],native_record_va=hex(va),native_record_sha256=sha256(source)))
- return dict(schema=1,version=B.VERSION,scope='Native install mapping and final target hashes; no installed files read or modified.',
+   installed_component=component,installed_format='decoded CPK'if name=='STGZ3OF2.SDAT'else'unchanged archive bytes',
+   bytes=(B.OUTPUT/component).stat().st_size,sha256=digest,native_record_va=hex(va),native_record_sha256=sha256(source)))
+ observed=ROOT.__class__('E:/RPCS3/dev_hdd0/game/BLJS10299_DATA/USRDIR/INSCO/DATA0150.DAT');evidence=None
+ if observed.exists():
+  with observed.open('rb')as stream:header=stream.read(16)
+  evidence=dict(path=str(observed),bytes=observed.stat().st_size,header_hex=header.hex(),read_only=True,format='CPK'if header.startswith(b'CPK ')else'unconfirmed')
+ return dict(schema=2,version=B.VERSION,scope='Native install mapping, disc and logical cache targets; no installed files modified.',
+  stage_format_evidence=evidence,
   files=rows,installed_files_changed=False,saves_trophies_dlc_and_large_audio_changed=False)
 
 def main():

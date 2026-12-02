@@ -15,7 +15,9 @@ def checked():
  cache=json.loads((ROOT/'work/ui/review56_cache_files.json').read_text('utf8'))
  if len(cache['files'])!=5 or not any(r['installed_relative_path'].endswith('/DATA0150.DAT')for r in cache['files']):raise ValueError('Stage cache retest mapping missing')
  for row in cache['files']:
-  if row['sha256']!=proof['outputs'][row['archive']]:raise ValueError('Cache guide target hash differs')
+  if row['disc_sha256']!=proof['outputs'][row['archive']]:raise ValueError('Cache guide disc target hash differs')
+  if row['sha256']!=sha256_file(B.OUTPUT/row['installed_component']):raise ValueError('Cache guide logical target hash differs')
+  if row['archive']=='STGZ3OF2.SDAT'and row['sha256']!=proof['archive_isolation']['STGZ3OF2.cpk']['output_sha256']:raise ValueError('Decoded stage target hash differs')
  path=ROOT/f'work/output/scratch/screenshot-{VERSION}-tests.log';raw=path.read_bytes();text=raw.decode('utf-16'if raw[:2]in(b'\xff\xfe',b'\xfe\xff')else'utf-8-sig')
  match=re.search(r'Ran (\d+) tests[^\r\n]*\r?\n\s*OK',text)
  if not match or int(match[1])<72:raise ValueError('72 focused passing tests required')

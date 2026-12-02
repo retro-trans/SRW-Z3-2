@@ -1,12 +1,23 @@
 {
-  "schema": 1,
+  "schema": 2,
   "version": "0.5.56",
-  "scope": "Native install mapping and final target hashes; no installed files read or modified.",
+  "scope": "Native install mapping, disc and logical cache targets; no installed files modified.",
+  "stage_format_evidence": {
+    "path": "E:\\RPCS3\\dev_hdd0\\game\\BLJS10299_DATA\\USRDIR\\INSCO\\DATA0150.DAT",
+    "bytes": 21008724,
+    "header_hex": "43504b20ff0000004003000000000000",
+    "read_only": true,
+    "format": "CPK"
+  },
   "files": [
     {
       "archive": "RPW_DATA.CPK",
       "disc_path": "/PS3_GAME/USRDIR/COMMONDATA/MTDATA/RPW_DATA.CPK",
+      "disc_bytes": 651912,
+      "disc_sha256": "316757faf58175c721294893cb0d805a617a2dfd275c223e42162f4c75086868",
       "installed_relative_path": "dev_hdd0/game/BLJS10299_DATA/USRDIR/INSCO/DATA0014.DAT",
+      "installed_component": "RPW_DATA.CPK",
+      "installed_format": "unchanged archive bytes",
       "bytes": 651912,
       "sha256": "316757faf58175c721294893cb0d805a617a2dfd275c223e42162f4c75086868",
       "native_record_va": "0xa1b224",
@@ -15,7 +26,11 @@
     {
       "archive": "AIDDATAPACK.CPK",
       "disc_path": "/PS3_GAME/USRDIR/DATA/AIDDATA/AIDDATAPACK.CPK",
+      "disc_bytes": 28816048,
+      "disc_sha256": "38db91d59c48f3b2f275de8a096037cbe79160d4cfd0dc57a066cad46ec242c9",
       "installed_relative_path": "dev_hdd0/game/BLJS10299_DATA/USRDIR/INSCO/DATA0020.DAT",
+      "installed_component": "AIDDATAPACK.CPK",
+      "installed_format": "unchanged archive bytes",
       "bytes": 28816048,
       "sha256": "38db91d59c48f3b2f275de8a096037cbe79160d4cfd0dc57a066cad46ec242c9",
       "native_record_va": "0xa1b234",
@@ -24,7 +39,11 @@
     {
       "archive": "EFFPS3.CPK",
       "disc_path": "/PS3_GAME/USRDIR/DATA/ANIME/EFFPS3.CPK",
+      "disc_bytes": 274114908,
+      "disc_sha256": "5db5ade83ec0a5cc84a58948159d2a9aa722344a23190899a42167377f9b5274",
       "installed_relative_path": "dev_hdd0/game/BLJS10299_DATA/USRDIR/INSCO/DATA0030.DAT",
+      "installed_component": "EFFPS3.CPK",
+      "installed_format": "unchanged archive bytes",
       "bytes": 274114908,
       "sha256": "5db5ade83ec0a5cc84a58948159d2a9aa722344a23190899a42167377f9b5274",
       "native_record_va": "0xa1b244",
@@ -33,7 +52,11 @@
     {
       "archive": "SRVC.BIN",
       "disc_path": "/PS3_GAME/USRDIR/DATA/BTLC/SRVC.BIN",
+      "disc_bytes": 4946624,
+      "disc_sha256": "516f87b94857be0e3a94689633b54a89ce1d3efbab8d113d5fea0d7e2e6897d0",
       "installed_relative_path": "dev_hdd0/game/BLJS10299_DATA/USRDIR/INSCO/DATA0046.DAT",
+      "installed_component": "SRVC.BIN",
+      "installed_format": "unchanged archive bytes",
       "bytes": 4946624,
       "sha256": "516f87b94857be0e3a94689633b54a89ce1d3efbab8d113d5fea0d7e2e6897d0",
       "native_record_va": "0xa1b2b4",
@@ -42,9 +65,13 @@
     {
       "archive": "STGZ3OF2.SDAT",
       "disc_path": "/PS3_GAME/USRDIR/DATA/STAGE/STGZ3OF2.SDAT",
+      "disc_bytes": 21029552,
+      "disc_sha256": "279db88ba19f0574c08efaa8de7517e95e24807df2e2fde21c33900289d839c3",
       "installed_relative_path": "dev_hdd0/game/BLJS10299_DATA/USRDIR/INSCO/DATA0150.DAT",
-      "bytes": 21029552,
-      "sha256": "279db88ba19f0574c08efaa8de7517e95e24807df2e2fde21c33900289d839c3",
+      "installed_component": "STGZ3OF2.cpk",
+      "installed_format": "decoded CPK",
+      "bytes": 21008740,
+      "sha256": "ac0d88b434017426819e3070ecd205b07d365cc87a1e2e485169a88d9f3b1c72",
       "native_record_va": "0xa1b3a4",
       "native_record_sha256": "45641a1c8d9ca35197425c3ff7f6d679aebe38e578bcdeb4de20767f48adbe04"
     }

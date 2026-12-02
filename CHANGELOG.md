@@ -8,7 +8,9 @@
 - Pass 72 focused tests, all 4,803 fresh-source widget comparisons, 36 native lookup executions, eight native Gold amount cases and eleven compiled dialogue block checks. The stage SDAT passes a full decrypt round trip. Inspect the constructed native-font preview; live RPCS3 confirmation remains pending. No emulator installation or GitHub publication is included; Retro Trans delivery validation is tracked separately.
 - Fit all 34 consumable aliases within the conservative 540px panel at a 28px quad (maximum 536.375px), using regular glyphs and no additional line breaks. Verify all 82 ISO files through both directory trees. The complete 5,289,738,240-byte image has SHA-256 `882d44b33feadc2ea93d994aa9b208a3fed1b9582732656c3ecd670b5f38d0b9`.
 - Verify all five relevant native INSCO install records and target hashes, including STGZ3OF2.SDAT→DATA0150.DAT for the dialogue changes. Document precise cache checks and backups for a future retest; no installed data is modified.
+- Confirm the existing RPCS3 stage cache has a plaintext CPK header. Distinguish its decoded 21,008,740-byte CPK target from the encrypted on-disc SDAT in the retest hashes and guide. Validate the decoded target against the independently checked stage archive and preserve installed data.
 - Refine all five AM/NT-D/microwave suffix copies for the narrow panel: use the existing font at a 20px quad and x=691.5, leaving at least 8px after a conservative two-digit number and before the right edge. Preserve the live counters and original glyph shapes.
+- Pass the official Retro Trans 0.5.4 full-image round trips from the original Japanese ISO, public 0.5.44 and public 0.5.51. All reconstruct the verified final image and preserve every input. Seal all six delivery assets in `work/ui/local_release_0.5.56.json`; the update from 0.5.51 is 21,054,137 bytes. GitHub publication and live RPCS3 confirmation remain pending.
 
 ## 0.5.55 — 2026-12-02 (UI overlap corrections; prepared locally)
 

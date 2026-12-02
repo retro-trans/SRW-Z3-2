@@ -287,6 +287,10 @@ def plan(settings,mapping):
     catalog['edits']=status_layout.merge(catalog['edits'],overlap55['edits'])
     from tools import review56_text
     catalog['edits']=status_layout.merge(catalog['edits'],review56_text.layout()['edits'])
+    from tools import review57_layout
+    compact57=json.loads(review57_layout.DEST.read_text(encoding='utf8'))
+    if compact57!=review57_layout.plan():raise ValueError('Compact Team Setup plan is stale')
+    catalog['edits']=status_layout.merge(catalog['edits'],compact57['edits'])
     art = aid_art.plan(settings)
     original = member(art['source_path'])
     if sha256(original)!=catalog['source_member_sha256']:
@@ -298,6 +302,9 @@ def plan(settings,mapping):
     if sha256(original)!=status['source_member_sha256']:
         raise ValueError('Screenshot-bound status UI source changed')
     catalog['element_edits']=menu['element_edits']+rewards['element_edits']
+    elements={e['element_offset']:e for e in catalog['element_edits']}
+    elements.update({e['element_offset']:e for e in compact57['element_edits']})
+    catalog['element_edits']=list(elements.values())
     data, report = fssa_patch(original,catalog['edits'],mapping,catalog['element_edits'])
     art['members'][0] = data
     art['sources'][0] = original

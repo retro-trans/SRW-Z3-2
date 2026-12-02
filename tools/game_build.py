@@ -27,7 +27,7 @@ from tools.library_text import GLOSSARY, load_library, load_translations, check
 from tools.source_text import library_fields
 from tools.dialogue import stage_members as dlg_stage_members
 
-VERSION = '0.5.56'
+VERSION = '0.5.57'
 LIBRARY = {kind: lc.MTDATA + 'MTZKN_%s.CPK' % code for kind, (code, _) in lc.KINDS.items()}
 
 
@@ -235,6 +235,8 @@ def plan(settings):
     hook_entries=list({e['key']:e for e in hook_entries+review48_content.hook_entries(elf,mapping)}.values())
     from tools import review56_text
     hook_entries=list({e['key']:e for e in hook_entries+review56_text.hook_entries(elf,mapping)}.values())
+    from tools import review57_layout
+    hook_entries=list({e['key']:e for e in hook_entries+review57_layout.hook_entries(elf,mapping)}.values())
     from tools import ui_description_layout
     grouped_ui, translated_ui = ui_catalog.checked()
     expanded_report['description_layout'] = ui_description_layout.report(grouped_ui,translated_ui,resolver)

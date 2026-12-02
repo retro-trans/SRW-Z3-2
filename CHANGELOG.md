@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.57 — 2026-12-02 (compact Sub Order and Team Setup panels; prepared locally)
+
+- Separate Sub Order's total capacity and remaining count with Slots/Left captions and a source-bound capacity-number endpoint. Preserve all values, numeric styles, digit limits and row spacing; execute twelve native number-placement cases through each displayed digit range.
+- Match the mini pilot cards' SKL/DEF/EVD/HIT captions to the existing one-cell CQB/RNG alphabet. Fit mini mech cards with Arm./Mob./Hit, an Upgrades heading, and MV movement captions in small caps and both footer templates. Fit the complete Mech/Wpn Upg command at a 25px quad. Preserve the already compact larger training cards.
+- Bind ten text widgets and one numeric element to their source fingerprints. Update four exact runtime card-text lookups to the same compact captions. Carry every sealed 0.5.56 correction; preserve fonts, advances, story, stage, voice data and RPW bytes. Inspect the actual-font constructed preview; live RPCS3 confirmation remains pending.
+- Pass all 4,803 fresh-source widget comparisons, 40 native lookup executions, twelve native counter cases and eight inherited Gold formatter cases. The focused regression suite reports 51 passed and one optional check skipped. Complete ISO and official Retro Trans delivery verification is tracked in the sealed local release metadata; GitHub publication requires separate consent.
+
 ## 0.5.56 — 2026-12-02 (six screenshot corrections; prepared locally)
 
 - Keep clickable terms intact during wrapping. The source names the prior conflict Time Prison War; Jeffrey's linked term no longer splits across lines. Check all 223 linked dialogue records and correct wrapping in ten records. Correct Rand's missing “L” and final period while preserving the player-name placeholder. Rebuild only eleven dialogue blocks in ten stage members; preserve unrelated compiled text and script bytes.

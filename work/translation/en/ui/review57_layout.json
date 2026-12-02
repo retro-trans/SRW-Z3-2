@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "version": "0.5.57",
+  "source_member_sha256": "2432b3425ef264a10a311a6707f7963acd1cbe802868b07b702a51d9c62e8ad0",
+  "edits": [
+    {
+      "widget_offset": 615364,
+      "source_sha256": "408bab7c02723669cbaedd56c152072c4c80b1eb8e64add38f3f4c2df8fb93e5",
+      "source_widget_sha256": "199a6018bef2186bea4b2ec5e4bf0c402ea3027dee4e67dce14e28f725bb326d",
+      "en": "Undeployed:\nSlots:",
+      "font_style": "native-label"
+    },
+    {
+      "widget_offset": 615396,
+      "source_sha256": "7bb2cd66fd168b683b079d3150b6545c1bf458452013598789a6ad1bb173d048",
+      "source_widget_sha256": "fae57873eb5084499300550e640952cc9ea2af7d18bab9df23250e743c173f34",
+      "en": "Left:",
+      "x": -0.68203125,
+      "font_style": "native-label"
+    },
+    {
+      "widget_offset": 663268,
+      "source_sha256": "2c6e2b538ba3e744c3592a989b2605082320d45f00644627d678debf4a10e3ef",
+      "source_widget_sha256": "154543b2f0d068fb9be9918d64ceb47bf76eceb9b17fcf42ae191c7a30c0cada",
+      "en": "\n"
+    },
+    {
+      "widget_offset": 663300,
+      "source_sha256": "48d191de2ec2f21be6a7d89096483763fc3f3ffeee9281f0c13877505cd2a707",
+      "source_widget_sha256": "e21ac92c2f2ba4aaf157a226a02c520e3b3fee95a04d550e2cbba070da2af97b",
+      "en": "\n"
+    },
+    {
+      "widget_offset": 663332,
+      "source_sha256": "2f81f7c23944465535a403bbc8838d13e5380c603c8b35ffc86a3426df9057d6",
+      "source_widget_sha256": "7422b5858abecf3009016b78f7608a21dee2c8534744888a10841f93136d4d26",
+      "en": "Arm.\nMob.\nHit",
+      "x": -0.02109375,
+      "y": 0.011111111111111112,
+      "font_quad": 17,
+      "font_style": "native-label"
+    },
+    {
+      "widget_offset": 663140,
+      "source_sha256": "3d8a7de1563256fc1b9220ed891dbd54f54c22e698a5f759999c619ecdcc5fe9",
+      "source_widget_sha256": "c4c73c3571c6de2de20f6c30960076a88f3b5e2e23503ea917b58a10d29d73cf",
+      "en": "Upgrades",
+      "y": -0.006944444444444444,
+      "font_quad": 18,
+      "font_style": "native-label"
+    },
+    {
+      "widget_offset": 661604,
+      "source_sha256": "1b66b55a342c8e799bd92527352044116286cd7e293e8ce35594fa60f9fbe301",
+      "source_widget_sha256": "0908e95607bd88b0a5f112af75de94082628f69753d71c0ca60421418581569f",
+      "font_quad": 25
+    },
+    {
+      "widget_offset": 661284,
+      "source_sha256": "832505c844e27acd44056575a2522eb998d370349d0be9590c3b4eb2c932067c",
+      "source_widget_sha256": "bcfda26c32524e81e3ef457dd5c756ddf12c1c54e117450f9e87475d8e76f071",
+      "en": "MV",
+      "x": -0.27265625,
+      "y": 0.6899305555555556,
+      "font_quad": 18,
+      "font_style": "native-label"
+    },
+    {
+      "widget_offset": 661476,
+      "source_sha256": "832505c844e27acd44056575a2522eb998d370349d0be9590c3b4eb2c932067c",
+      "source_widget_sha256": "26b428b4ddcf05afd3a3665410f26ad5a81016edc64d0ac40208e48002b4607c",
+      "en": "MV",
+      "x": 0.01484375,
+      "y": 0.05,
+      "font_quad": 16,
+      "font_style": "native-label"
+    },
+    {
+      "widget_offset": 674788,
+      "source_sha256": "a9ceec300f777c1725d3a68885f541544855a2771e406d326a4130ab2dc61ee7",
+      "source_widget_sha256": "7a2d0e598c9e3ac3ae60e2382177c05bdfcf009e9b27c01ab44443c318640bf2",
+      "en": "MV\nMV",
+      "x": -0.28203125,
+      "y": 0.6606770833333333,
+      "font_quad": 21,
+      "font_style": "native-label"
+    }
+  ],
+  "element_edits": [
+    {
+      "element_offset": 746632,
+      "source_element_sha256": "50bb986ddf024ff833fd64f5b1791f8efa9b1e8d1951d2667435573c3817a2e8",
+      "x": -0.69765625
+    }
+  ],
+  "bounds": [
+    {
+      "name": "Undeployed",
+      "text": "Undeployed:",
+      "left": 59.5,
+      "quad": 25,
+      "width": 171.875,
+      "limit": 247.5,
+      "gap": 16.125
+    },
+    {
+      "name": "Capacity",
+      "text": "Slots:",
+      "left": 59.5,
+      "quad": 25,
+      "width": 82.8125,
+      "limit": 151,
+      "gap": 8.6875
+    },
+    {
+      "name": "Remaining",
+      "text": "Left:",
+      "left": 203.5,
+      "quad": 25,
+      "width": 67.96875,
+      "limit": 279.5,
+      "gap": 8.03125
+    },
+    {
+      "name": "Armor",
+      "text": "Arm.",
+      "left": 626.5,
+      "quad": 17,
+      "width": 46.21875,
+      "limit": 681.5,
+      "gap": 8.78125
+    },
+    {
+      "name": "Mobility",
+      "text": "Mob.",
+      "left": 626.5,
+      "quad": 17,
+      "width": 45.15625,
+      "limit": 681.5,
+      "gap": 9.84375
+    },
+    {
+      "name": "Accuracy",
+      "text": "Hit",
+      "left": 626.5,
+      "quad": 17,
+      "width": 27.09375,
+      "limit": 681.5,
+      "gap": 27.90625
+    },
+    {
+      "name": "Upgrade heading",
+      "text": "Upgrades",
+      "left": 692.5,
+      "quad": 18,
+      "width": 96.1875,
+      "limit": 802.5,
+      "gap": 13.8125
+    },
+    {
+      "name": "Single footer",
+      "text": "MV",
+      "left": 465.5,
+      "quad": 18,
+      "width": 30.9375,
+      "limit": 504.5,
+      "gap": 8.0625
+    },
+    {
+      "name": "Double footer",
+      "text": "MV",
+      "left": 459.5,
+      "quad": 21,
+      "width": 36.09375,
+      "limit": 504.5,
+      "gap": 8.90625
+    }
+  ],
+  "mini_pilot": {
+    "labels": [
+      "SKL",
+      "DEF",
+      "EVD",
+      "HIT"
+    ],
+    "font_quads": [
+      21
+    ],
+    "one_cell": true,
+    "colons_removed": true,
+    "larger_training_family_already_compact": true
+  },
+  "menu": {
+    "text": "Mech/Wpn Upg",
+    "quad": 25,
+    "width": 186.71875,
+    "available": 200
+  },
+  "meaning_review": {
+    "reviewed_widgets": 6,
+    "adjacent_widgets": 18,
+    "decision": "Slots denotes total capacity; Left denotes remaining capacity. Arm./Mob./Hit retain stat meanings. Upgrades labels percentage/rank. One-cell pilot labels match CQB/RNG."
+  },
+  "fonts_changed": false,
+  "live_values_changed": false,
+  "runtime_verified": false
+}

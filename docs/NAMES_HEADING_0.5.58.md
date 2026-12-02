@@ -56,3 +56,15 @@ SDAT. Preserve saves, trophies and DLC. No installed data is changed here.
 Retest the Merida Island scene heading, Shinkiro/Nu Gundam ability labels,
 Rei's unqualified speaker/pilot names and the mission condition. The explicitly
 qualified full name remains a separate valid field.
+
+The complete 5,289,738,240-byte ISO passes all 82 files through both directory
+trees. SHA-256:
+`2b0ad1cfdf01a6bf25c56a2757cab0a4d693e745a513b2ea756a1c8fc587e165`.
+The patch source commit is `efe35a20e899b75489f3e6bd102f5ddec9c91a15`.
+
+Official Retro Trans 0.5.4 passes all three complete-image round trips and
+confirms that all inputs remain unchanged. The sealed artifact folder is
+`work/output/releases/0.5.58/artifacts`. Patch sizes are 204,214,973 bytes from
+the original Japanese ISO, 21,415,266 bytes from 0.5.44 and 21,056,443 bytes
+from 0.5.51. BUILD-MANIFEST.json, VALIDATION.json and SHA256SUMS.txt accompany
+the patches. Publication requires fresh explicit consent for 0.5.58.

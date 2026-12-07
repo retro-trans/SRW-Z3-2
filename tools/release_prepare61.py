@@ -1,5 +1,5 @@
 """Prepare registered original/0.5.60 Automatic routes; publication is separate."""
-import argparse,json,re,subprocess,sys
+import argparse,json,re,subprocess,sys,shutil
 from tools.common import ROOT,sha256_file,write_json
 from tools import review61_build as B,release_prepare60 as P
 VERSION=B.VERSION;FOLDER=ROOT/'work/output/releases'/VERSION
@@ -50,8 +50,24 @@ def seal():
  if json.loads(CACHE.read_text('utf8'))!=cache():raise ValueError('Installed-file evidence changed')
  return dict(schema=1,version=VERSION,publication='pending_explicit_user_consent',github_release_created=False,runtime_verified=False,platform='PS3/RPCS3',source_commit=manifest['source_commit'],iso=i,manifest=manifest,validation=json.loads((FOLDER/'artifacts/VALIDATION.json').read_text('utf8')),final_readback_sha256=sha256_file(B.PROOF),focused_tests=tests,cache_map_sha256=sha256_file(CACHE),assets=[dict(name=p.name,bytes=p.stat().st_size,sha256=sha256_file(p))for p in sorted((FOLDER/'artifacts').iterdir())])
 
+def extras(apply=False):
+ from tools.release_automatic60 import MIRRORS
+ source=ROOT/'work/output/releases/0.5.60/automatic/artifacts';dest=FOLDER/'artifacts';files=[]
+ for old,(name,digest)in MIRRORS.items():
+  path=source/name
+  if sha256_file(path)!=digest:raise ValueError('Published Vita file changed: '+name)
+  if (dest/name).exists():raise ValueError('Preserve existing Vita mirror')
+  files.append(dict(name=name,sha256=digest,bytes=path.stat().st_size))
+ print('Unchanged Vita 0.1.4 files:',[r['name']for r in files])
+ if not apply:print('DRY RUN: no Vita files or checksums written.');return
+ for row in files:shutil.copyfile(source/row['name'],dest/row['name'])
+ paths=sorted(p for p in dest.iterdir()if p.name!='SHA256SUMS.txt')
+ (dest/'SHA256SUMS.txt').write_text(''.join(sha256_file(p)+'  '+p.name+'\n'for p in paths),encoding='utf8')
+
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('action',choices=('cache','config','seal'));ap.add_argument('--apply',action='store_true');a=ap.parse_args();data=globals()[a.action]()
+ ap=argparse.ArgumentParser();ap.add_argument('action',choices=('cache','config','seal','extras'));ap.add_argument('--apply',action='store_true');a=ap.parse_args()
+ if a.action=='extras':extras(a.apply);return
+ data=globals()[a.action]()
  print(VERSION,a.action,'verified; no installation or publication.')
  if not a.apply:print('DRY RUN: no metadata written.');return
  path=CACHE if a.action=='cache'else FOLDER/'release-local.json'if a.action=='config'else READY

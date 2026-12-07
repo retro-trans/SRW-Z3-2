@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "version": "0.5.61",
+  "publication": "pending_explicit_user_consent",
+  "local_catalog_import_valid": true,
+  "automatic_plans": [
+    {
+      "source": "original",
+      "target": "0.5.61",
+      "patches": [
+        "SRW-Z3-2-PS3-English-0.5.61-from-original.xdelta"
+      ]
+    },
+    {
+      "source": "0.5.60",
+      "target": "0.5.61",
+      "patches": [
+        "SRW-Z3-2-PS3-English-0.5.61-from-0.5.60.xdelta"
+      ]
+    },
+    {
+      "source": "0.5.51",
+      "target": "0.5.61",
+      "patches": [
+        "SRW-Z3-2-PS3-English-0.5.60-from-0.5.51.xdelta",
+        "SRW-Z3-2-PS3-English-0.5.61-from-0.5.60.xdelta"
+      ]
+    }
+  ],
+  "old_0_5_44_route_absent": true,
+  "registered_package_ids_verified": true,
+  "vita_mirrors_unchanged": true,
+  "vita_automatic_retains_original_0_1_4_release": true,
+  "delivery_seal_sha256": "6e62d2a73fe0bd75cec2bfc1e5deda6a37e9acdfdce74822bf983c98c7eb395d",
+  "assets": 11,
+  "no_release_created": true
+}

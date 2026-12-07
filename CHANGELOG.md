@@ -6,6 +6,7 @@
 - Fit part carry-over headings/counters/category labels and the shared long-name list template. Separate Name/Nickname from editable input cells and replace the missing standalone separator glyph with measurable blank space. Preserve names, quantities, limits and icons.
 - Fit Maximum Break BGM choices and all four native sound-settings variants; replace unsupported bullet glyphs with measured invisible padding while retaining line spacing, detailed help and actual options.
 - Carry sealed public 0.5.60 without changing fonts, advances, stage or voice data. Compare all 4,803 fresh/packaged widgets, pass 21 focused tests, execute two separator encoding cases, 47 inherited UI lookups and 750 heading cases, and inspect four actual-font projections. Live RPCS3 confirmation and release publication remain pending.
+- Verify all 82 ISO files through both filesystem trees. Both official Retro Trans routes (original and public 0.5.60) reconstruct the same 5,290,917,888-byte image, SHA-256 `23c2e2d148b1a14fcb3455b83bfc58cffe009c1e9ce1f9e5d4fdbce6710373b7`; the 0.5.60 update is 22,054 bytes. Pass registered-package publication gates and candidate Automatic plans, including the existing 0.5.51 chain through 0.5.60. Include six unchanged Vita 0.1.4 files in the 11-file delivery; preserve the removed 0.5.44 route. Seal local metadata and nine installed-file mappings without publishing or modifying an emulator installation.
 
 ### Hardware-test evidence — 2026-12-08 (no new build)
 

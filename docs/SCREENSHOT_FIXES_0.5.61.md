@@ -41,3 +41,11 @@ upgrade is added. Original game images, installed data and saves are preserved.
 Evidence: `work/ui/review61_verified_0.5.61.json`; the final image and patch
 round-trip identities are recorded in `work/ui/local_release_0.5.61.json`
 after delivery verification. No release is created by the build tools.
+
+The final 5,290,917,888-byte ISO has SHA-256
+`23c2e2d148b1a14fcb3455b83bfc58cffe009c1e9ce1f9e5d4fdbce6710373b7`.
+All 82 files pass readback through both ISO trees. Both Retro Trans patches
+reconstruct that exact image; the update from 0.5.60 is **22,054 bytes**.
+Candidate catalog import, registered-package gates and Automatic route planning
+pass. Unchanged Vita 0.1.4 archives and profiles are included as versioned
+mirrors, preserving its existing Automatic entry.

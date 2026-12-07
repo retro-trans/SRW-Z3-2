@@ -63,6 +63,10 @@ def fssa_patch(source, edits, mapping, element_edits=(), source_decode=None):
         if 'font_quad' in edit:
             if not 16<=edit['font_quad']<=source[at+19]:raise ValueError('Invalid reduced widget glyph quad')
             out[at+grow+19]=edit['font_quad']
+        if 'line_pitch' in edit:
+            if type(edit['line_pitch']) is not int or not 16<=edit['line_pitch']<=64:
+                raise ValueError('Invalid bound widget line pitch')
+            out[at+grow+21]=edit['line_pitch']
     element_start,element_end=struct.unpack_from('>II',source,0x50)
     for edit in element_edits:
         at=edit['element_offset']
@@ -119,6 +123,9 @@ def verify_fssa(source,out,edits,mapping,element_edits=()):
         if 'font_quad' in edit:
             if out[at+grow+19]!=edit['font_quad']:raise ValueError('Widget glyph quad readback failed')
             restored[at+19]=source[at+19]
+        if 'line_pitch' in edit:
+            if out[at+grow+21]!=edit['line_pitch']:raise ValueError('Widget line pitch readback failed')
+            restored[at+21]=source[at+21]
     for edit in element_edits:
         at=edit['element_offset']
         if out[at+grow:at+grow+4]!=struct.pack('>f',edit['x']):
@@ -291,6 +298,10 @@ def plan(settings,mapping):
     compact57=json.loads(review57_layout.DEST.read_text(encoding='utf8'))
     if compact57!=review57_layout.plan():raise ValueError('Compact Team Setup plan is stale')
     catalog['edits']=status_layout.merge(catalog['edits'],compact57['edits'])
+    from tools import review61_layout
+    fitted61=json.loads(review61_layout.DEST.read_text(encoding='utf8'))
+    if fitted61!=review61_layout.plan():raise ValueError('Replay/name/settings layout plan is stale')
+    catalog['edits']=status_layout.merge(catalog['edits'],fitted61['edits'])
     art = aid_art.plan(settings)
     original = member(art['source_path'])
     if sha256(original)!=catalog['source_member_sha256']:

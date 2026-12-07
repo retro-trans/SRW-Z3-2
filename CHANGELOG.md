@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.5.61 — 2026-12-08 (four UI panels; prepared locally)
+
+- Fit both Replay Bonuses variants, preserve all explanation words and the colored 15-level phrase, separate percentages from playthrough labels, and remove duplicate highlights and literal quote/padding artifacts.
+- Fit part carry-over headings/counters/category labels and the shared long-name list template. Separate Name/Nickname from editable input cells and replace the missing standalone separator glyph with measurable blank space. Preserve names, quantities, limits and icons.
+- Fit Maximum Break BGM choices and all four native sound-settings variants; replace unsupported bullet glyphs with measured invisible padding while retaining line spacing, detailed help and actual options.
+- Carry sealed public 0.5.60 without changing fonts, advances, stage or voice data. Compare all 4,803 fresh/packaged widgets, pass 21 focused tests, execute two separator encoding cases, 47 inherited UI lookups and 750 heading cases, and inspect four actual-font projections. Live RPCS3 confirmation and release publication remain pending.
+
+### Hardware-test evidence — 2026-12-08 (no new build)
+
+- Record the user's Simon intro-demonstration photographs: two complete ordinary captions and the matching portrait. Bind them to nonempty SRVC bank 134, attack/counterattack cue 0x4826 and weapon cue 0x489B; verify their cue fields match the original in the prepared 0.5.54 data.
+- Document that the diagnostic overlay appears only on fallback captions. Preserve original photographs locally and distinguish expected file-derived numbers from hardware observations. The user confirms the prepared 0.5.54 diagnostic ISO and audible Simon speech: captions and pilot voice work in this intro sequence. Other battles and the original failure cause remain unverified; no game binary, installed data or public delivery changes.
+
 ### 0.5.60 delivery revision — 2026-12-07 (Automatic and Vita inclusion)
 
 - At the user's request, register PS3 BLJS10299 and expose the original / public 0.5.51 routes to 0.5.60 through Retro Trans Automatic. Remove the direct 0.5.44 upgrade from the current release's manifest, validation, checksums and assets; preserve historical releases and the original preparation seal.

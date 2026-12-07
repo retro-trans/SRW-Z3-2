@@ -11,6 +11,11 @@ game files and Japanese script dumps remain local.
 
 ## Current status
 
+The **0.5.61** candidate fixes the reported Replay Bonuses, part carry-over,
+name-entry and sound-settings layouts. See [the corrections and checks](docs/SCREENSHOT_FIXES_0.5.61.md).
+It is prepared locally; public 0.5.60 remains the current download pending
+separate release approval.
+
 **PS3 / RPCS3:** [0.5.60](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.5.60)
 is the latest public PS3 release. It includes all 220 Scenario Chart entries,
 complete operation-stage headings, safe battle captions and the accumulated

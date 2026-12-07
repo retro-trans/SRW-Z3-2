@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "date": "2026-12-08",
+  "source": "User-provided photographs of the physical-console intro demonstration",
+  "tested_hardware_build": "0.5.54",
+  "tested_delivery": "Prepared 0.5.54 diagnostic ISO, identified by the user",
+  "spoken_voice_audible": true,
+  "user_confirmation": "0.5.54 diagnostic iso you build, Simon’s voice was audible",
+  "demo_caption_and_voice_playback_confirmed": true,
+  "confirmation_scope": "Simon's attack sequence in the introductory demonstration on physical hardware",
+  "hardware_executable_hash_measured": false,
+  "hardware_audio_recording_available": false,
+  "user_context": "Simon attack quotes in the demonstration intro",
+  "photos": [
+    {
+      "path": "incoming/2026-12-08-ps3-simon-demo/simon-opening-01.png",
+      "sha256": "b391652c4ca25a3105e218245f9b85dcf6e1a6294642b17ad7014b8dc3c2b925",
+      "bytes": 6617554
+    },
+    {
+      "path": "incoming/2026-12-08-ps3-simon-demo/simon-opening-02.png",
+      "sha256": "b391652c4ca25a3105e218245f9b85dcf6e1a6294642b17ad7014b8dc3c2b925",
+      "bytes": 6617554
+    },
+    {
+      "path": "incoming/2026-12-08-ps3-simon-demo/simon-boomerang.png",
+      "sha256": "3da850053309f1801e1c242d1c543bb1c7ae45d7401d5815098ee83a7243882a",
+      "bytes": 6408267
+    }
+  ],
+  "unique_photos": 2,
+  "visible_speaker": "Simon",
+  "visible_quotes": [
+    "Move it, faceless freak!",
+    "Boomerang! Gooooo!!"
+  ],
+  "visible_portrait_matches_speaker": true,
+  "quote_clipping_visible": false,
+  "diagnostic_readout_visible": false,
+  "build_marker_visible": false,
+  "source_bindings": [
+    {
+      "string": "134:10807",
+      "quote": "Move it, faceless freak!",
+      "line_ids": [
+        "134:367",
+        "134:423"
+      ],
+      "native_slots": [
+        0,
+        1
+      ],
+      "cue": 8538150,
+      "cue16": 18470
+    },
+    {
+      "string": "134:16135",
+      "quote": "Boomerang! Gooooo!!",
+      "line_ids": [
+        "134:641"
+      ],
+      "native_slots": [
+        36
+      ],
+      "cue": 8538267,
+      "cue16": 18587
+    }
+  ],
+  "verified_0_5_54_build_reference": {
+    "bank": 134,
+    "version": "0.5.54",
+    "read_offset": 1687792,
+    "read_bytes": 45168,
+    "header": 3,
+    "line_count": 729,
+    "references": [
+      {
+        "id": "134:367",
+        "string": "134:10807",
+        "cue": 8538150,
+        "flag": 9,
+        "slots": [
+          [
+            0,
+            "attack",
+            "0x121",
+            40
+          ]
+        ],
+        "packaged_cue": [
+          8538150,
+          9
+        ],
+        "cue16": 18470,
+        "cue_unchanged": true
+      },
+      {
+        "id": "134:423",
+        "string": "134:10807",
+        "cue": 8538150,
+        "flag": 9,
+        "slots": [
+          [
+            1,
+            "counterattack",
+            "0x121",
+            40
+          ]
+        ],
+        "packaged_cue": [
+          8538150,
+          9
+        ],
+        "cue16": 18470,
+        "cue_unchanged": true
+      },
+      {
+        "id": "134:641",
+        "string": "134:16135",
+        "cue": 8538267,
+        "flag": 5,
+        "slots": [
+          [
+            36,
+            "weapon slot 1",
+            "0x0",
+            5
+          ]
+        ],
+        "packaged_cue": [
+          8538267,
+          5
+        ],
+        "cue16": 18587,
+        "cue_unchanged": true
+      }
+    ]
+  },
+  "cue_fields_match_original": true,
+  "interpretation": [
+    "The two normal captions and Simon portrait are visible in the supplied demo frames.",
+    "Both texts map to nonempty bank 134, unlike the earlier intentionally empty bank-7 hardware sample.",
+    "The 0.5.54 diagnostic replaces fallback captions only; normal captions can appear without its numeric overlay.",
+    "The user independently confirmed the prepared 0.5.54 diagnostic ISO and audible Simon speech for this demo sequence.",
+    "This demonstrates functioning captions and pilot speech in the reported sequence; a universal voice failure does not apply to this test.",
+    "The active executable hash was not measured on the console. Other battle sequences and the original failure cause remain unverified."
+  ],
+  "pending": [],
+  "general_voice_recovery_confirmed": false,
+  "hardware_voice_failure_cause_confirmed": false,
+  "game_binary_or_release_files_modified": false
+}

@@ -1,5 +1,34 @@
 # PS3 battle quote and voice diagnostic 0.5.54
 
+## Simon intro-demo photographs: 2026-12-08
+
+The user identified Simon's attack in the introductory demonstration and
+provided three photographs (two unique). The quote box visibly shows Simon's
+portrait/name and the complete captions **“Move it, faceless freak!”** and
+**“Boomerang! Gooooo!!”**. No diagnostic numbers or build marker are visible.
+The user subsequently confirmed the **prepared 0.5.54 diagnostic ISO** and
+**audible Simon speech**. This is a successful physical-hardware result for
+caption rendering and pilot voice playback in the reported intro sequence.
+It rules out a universal voice failure for this test. Other battles and the
+cause of the earlier missing-speech report remain unverified; the executable
+hash has not been measured on the console and no audio recording was supplied.
+
+Both captions bind to voice bank **134 / 0x086**. The first has attack and
+counterattack entries `134:367` / `134:423`, string `134:10807`, and 16-bit
+cue **0x4826**. The second is entry `134:641`, string `134:16135`, weapon
+slot 1 (native slot 36), cue **0x489B**. Their complete cue/flag fields match
+the Japanese original in the prepared 0.5.54 bank. That bank has 729 lines;
+its expected read identity is **B086 H03 N02D9 O19C0F0 S0B070**. These are
+file-derived expectations, not numbers observed on the console.
+
+The 0.5.54 overlay substitutes for fallback captions only. Normal captions
+can therefore appear without an overlay while the diagnostic is active.
+This supplies a specific nonempty-bank comparison with the earlier bank-7
+sample. Preserve the current working installed data. Evidence:
+`work/ui/ps3_voice_hardware_simon_demo_2026-12-08.json`;
+the original photographs are retained locally under
+`incoming/2026-12-08-ps3-simon-demo/`.
+
 ## First hardware readout: 2026-11-29
 
 The user's photograph under the ASI label reads
@@ -10,11 +39,12 @@ line count is expected: the complete 304-byte bank is byte-identical to the
 original Japanese empty bank. The fallback flag and cue zero therefore do
 not establish broken voice data in this frame.
 
-A representative next capture is a named voiced pilot's opening attack
-quote (for example Simon or Banagher), before the enemy response. Keep the
-same .54 image and installed data. No further audio upload or cache reset is
-justified. This is limited hardware evidence, not general voice recovery or
-full-game validation; sealed build-time reports retain their original status.
+At that point, the requested next comparison was a named voiced pilot's
+opening attack quote before the enemy response. The Simon intro-demo result
+above now provides a nonempty-bank case with user-confirmed audible speech
+on the same diagnostic version. No cache reset is justified by these results.
+This is limited hardware evidence, not full-game validation; sealed build-time
+reports retain their original status.
 See `work/ui/ps3_voice_diagnostic_hardware_2026-11-29.json`.
 
 ## Build purpose

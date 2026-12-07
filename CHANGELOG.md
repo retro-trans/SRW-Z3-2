@@ -1,5 +1,11 @@
 # Changelog
 
+### 0.5.60 delivery revision — 2026-12-07 (Automatic and Vita inclusion)
+
+- At the user's request, register PS3 BLJS10299 and expose the original / public 0.5.51 routes to 0.5.60 through Retro Trans Automatic. Remove the direct 0.5.44 upgrade from the current release's manifest, validation, checksums and assets; preserve historical releases and the original preparation seal.
+- Include unchanged Vita 0.1.4 PKG/rePatch archives, profiles, validation and instructions in the same public release, with versioned external filenames. Vita Automatic retains its established 0.1.4 entry, preserving independent platform versions and original-PKG identity.
+- Validate the revised package with the current Tools publication gate. Preserve both retained PS3 patch bytes, target ISO hash, all Vita payload bytes and the immutable game-build tag. No new game build or Tools app build.
+
 ## 0.5.60 — 2026-12-07 (six screenshot checks and all operation headings; published)
 
 - Check Riddhe's source direction against 80 story rows and ten neighbors. Use “So you're coming at me, Banagher!”; the proposed “Here I come” would reverse the approaching actor. Change only the bound story block, preserving controls and unrelated script bytes.

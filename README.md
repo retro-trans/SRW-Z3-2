@@ -15,14 +15,18 @@ game files and Japanese script dumps remain local.
 is the latest public PS3 release. It includes all 220 Scenario Chart entries,
 complete operation-stage headings, safe battle captions and the accumulated
 translation/interface corrections since public 0.5.51. Use Retro Trans
-**Apply xdelta** with the exact Japanese original, public 0.5.44 or public
-0.5.51 ISO. See [PS3 installation](docs/PS3_INSTALL_0.5.60.md).
+**Automatic** with the exact Japanese original or public 0.5.51 ISO and
+choose **0.5.60**. The direct 0.5.44 upgrade was removed at the user's request.
+See [PS3 installation](docs/PS3_INSTALL_0.5.60.md).
 The patches passed complete-image round trips; live 0.5.60 gameplay and portrait
 confirmation remain pending. This delivery targets RPCS3.
 
-**Vita / Vita3K:** [0.1.4](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.1.4)
+**Vita / Vita3K:** **0.1.4**, also included in the
+[combined release](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.5.60),
 provides separate small Retro Trans patch ZIPs for physical Vita rePatch and
 Vita3K PKG reconstruction from the original Japanese PKG and matching license.
+Automatic discovers the unchanged 0.1.4 build from the original Japanese PKG
+and matching local license through its existing registered release.
 The physical first-battle fix is user-confirmed; the Vita3K PKG passed native
 installation and all 141 file hashes. A full playthrough remains unverified.
 See [installation instructions](docs/VITA_INSTALL.md) and
@@ -31,8 +35,8 @@ See [installation instructions](docs/VITA_INSTALL.md) and
 The earlier PS3 public release [**0.5.44**](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.5.44)
 includes the accumulated keyword-popup, deployment and news corrections,
 plus the phase/map-panel fixes and [latest reward/menu corrections](docs/REWARD_MENUS_0.5.44.md).
-Its existing Automatic routes remain available. For PS3 0.5.60, use
-Apply xdelta with the downloads and instructions above.
+Its existing Automatic routes remain available. For PS3 0.5.60, start from
+the original or public 0.5.51 ISO using the instructions above.
 
 The **0.5.45** corrections address four additional text-fitting reports and
 include Chaos Caper. They are carried in 0.5.51; see

@@ -2,15 +2,23 @@
 
 Download from [0.5.60](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.5.60).
 This delivery targets RPCS3 and Japanese BLJS10299. The physical-console CFW
-test builds are separate. Vita / Vita3K remains on the existing
-[0.1.4 release](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.1.4).
+test builds are separate. Unchanged Vita / Vita3K **0.1.4** files are also
+included; use the [Vita instructions](VITA_INSTALL.md) for that platform.
 
-## Apply the matching patch
+## Automatic mode
+
+In [Retro Trans Tools](https://github.com/retro-trans/retro-trans-tools), open
+**Automatic**, select the original Japanese BLJS10299 ISO or public English
+0.5.51 ISO and scan it. Choose **0.5.60** or **Latest available**, then write
+a new output ISO. The online catalog supplies the matching verified patch.
+The direct **0.5.44 → 0.5.60** route was removed at the user's request; use
+the original or 0.5.51 for this update. Preserve your input and saved games.
+
+## Manual download fallback
 
 | Exact source ISO | Patch | Size |
 | --- | --- | --- |
 | Original Japanese BLJS10299 | `SRW-Z3-2-PS3-English-0.5.60-from-original.xdelta` | 205,107,893 bytes |
-| Public English 0.5.44 | `SRW-Z3-2-PS3-English-0.5.60-from-0.5.44.xdelta` | 22,581,493 bytes |
 | Public English 0.5.51 | `SRW-Z3-2-PS3-English-0.5.60-from-0.5.51.xdelta` | 22,232,942 bytes |
 
 Download one patch. In [Retro Trans Tools](https://github.com/retro-trans/retro-trans-tools),
@@ -25,13 +33,12 @@ contains project sources, not an installable game patch.
 | Image | Bytes | SHA-256 |
 | --- | --- | --- |
 | Japanese original | 4,888,199,168 | `803df496be059d43a6045bd06e31a7def0d96f721ef8147e0d6efff81d125b99` |
-| Public 0.5.44 | 5,289,607,168 | `80d6b7f92ae584ecd78994bc1ab7c83abef0d3a302ee826d2b770cd61101c9dd` |
 | Public 0.5.51 | 5,289,738,240 | `ece8ec2f3ba945329d13bbf8170703f55b9896622990a04a99437698765fb0f9` |
 | Output 0.5.60 | 5,290,917,888 | `6d528c1d795add32d1413a59b79578a5d0d2edb8e4531729310e46f1ddf83afa` |
 
-`BUILD-MANIFEST.json` records all three patch identities and the build-source
+`BUILD-MANIFEST.json` records both patch identities and the build-source
 commit. `VALIDATION.json` records successful complete-image round trips.
-`SHA256SUMS.txt` verifies the downloads. All three routes produce the same ISO.
+`SHA256SUMS.txt` verifies the downloads. Both routes produce the same ISO.
 
 ## Launch in RPCS3
 

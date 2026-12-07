@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "audit": "review60_monica_identity",
+  "date": "2026-12-07",
+  "mode": "read-only identity and label-source audit",
+  "reported": {
+    "portrait": "Monica Lange of Macross Frontier, as identified in the task brief",
+    "visible_name": "A single unexpected Japanese glyph",
+    "caption": "Captain! Battle Frontier, fused with the Vajra Queen, is in range!",
+    "screenshot_independently_viewed": false
+  },
+  "conclusion": {
+    "intended_short_label": "Monica",
+    "full_name": "Monica Lange",
+    "change_spelling_to_monika": false,
+    "identity_confidence": "high",
+    "reason": "Existing glossary, RPW display name, static executable display table and character references agree. Monika Rangu is a transliteration of the Japanese name, not the selected English display name.",
+    "runtime_fix_status": "Orchestrator owns the runtime correction; no active source or glossary changed.",
+    "cause_limit": "The native sources already have complete Monica entries. This audit does not prove which live pointer, encoding conversion or state handoff produced the reported single glyph."
+  },
+  "voice": {
+    "sid": "128:6282",
+    "group": "g128",
+    "source_sha256": "067b1e0b9fd016c0f9c421dc170b74fec9a03bdf003cb1b250f3ac66dd4ab5e6",
+    "cue_decimal": 9784980,
+    "cue_hex": "0x954e94",
+    "cue_flag": 0,
+    "records": [
+      {
+        "id": "128:302",
+        "slot": 0,
+        "situation": "attack",
+        "condition": "0x116",
+        "weight": 120
+      },
+      {
+        "id": "128:318",
+        "slot": 1,
+        "situation": "counterattack",
+        "condition": "0x116",
+        "weight": 120
+      },
+      {
+        "id": "128:338",
+        "slot": 0,
+        "situation": "attack",
+        "condition": "0x100",
+        "weight": 261
+      }
+    ],
+    "bank_source_base": 1125408,
+    "bank_source_size": 14240,
+    "english_source_file": "work/translation/en/voice_text/voice_new/v_g128_00.json",
+    "native_bindings_file": "work/tengoku/voice/lines.json",
+    "caution": "g128 includes Jeffrey and other bridge crew. Its Jeffrey speaker token is a bank-level main-speaker lead, not a per-line runtime label."
+  },
+  "native_label_sources": {
+    "rpw": {
+      "file": "/PS3_GAME/USRDIR/DATA/RPW_DATA.CPK",
+      "display_slot": "pilot-nw:531:0",
+      "given_slot": "pilot-nw:531:2",
+      "family_slot": "pilot-nw:531:1",
+      "display_pointer_offset": 209448,
+      "j_string_offset": 71680,
+      "source_cp932_hex": "8382836a834a",
+      "display_translation": "Monica",
+      "family_translation": "Lange",
+      "translation_file": "work/translation/en/ui/rpw_names.json"
+    },
+    "elf": {
+      "prepared_file": "work/tengoku/prepared/EBOOT.elf",
+      "prepared_sha256": "2f43cfc45bcc68de6605bd46c1539830370a330cc1fd97db229379ea6524fac6",
+      "display_utf8_va": "0x88df18",
+      "display_file_offset": "0x87df18",
+      "source_utf8_hex": "e383a2e3838be382ab",
+      "display_table_va": "0xa19700",
+      "display_table_index": 531,
+      "display_table_cell_va": "0xa19f4c",
+      "toc_table_pointer_va": "0x999e44",
+      "toc_displacement": "-0x602c",
+      "table_load_va": "0x12bf90",
+      "table_load_word": "0x81e29fd4",
+      "indexed_pointer_load_va": "0x12c0a0",
+      "indexed_pointer_store_va": "0x12c0a4",
+      "indexed_pointer_store_description": "The static name-table pointer is stored at +0x24 of the returned actor record; this was inspected in decoded native instructions, not executed as an end-to-end live case.",
+      "neighbor_indices": {
+        "528": "Jeffrey",
+        "529": "Bobby",
+        "530": "Cathy",
+        "531": "Monica",
+        "532": "Mina",
+        "533": "Mina",
+        "534": "Ram"
+      },
+      "current_translation": "Monica",
+      "translation_file": "work/translation/en/ui/eboot.json",
+      "separate_lookup_key_utf8_va": "0x8cb600",
+      "lookup_key_warning": "The second identical string is catalogued as a non-displayed id_key. Preserve internal identity keys; do not rename or repurpose this row."
+    },
+    "mapping_limit": "The static table index is independently corroborated by RPW record 531. This pass did not execute cue 0x954e94 through the full live actor selection path; that runtime check remains with the orchestrator."
+  },
+  "glossary": {
+    "file": "work/glossary/library_terms.json",
+    "short_token": "Macross Monica",
+    "short_value": "Monica",
+    "full_value": "Monica Lange",
+    "tengoku_library_id": 250,
+    "jigoku_source_pilot": 181,
+    "status": "Existing official entries",
+    "library_id_warning": "Library pilot 250 and RPW pilot-nw 531 are different index spaces.",
+    "distinct_character": "The VOTOMS Monica token is deliberately separate and is not the character in this report."
+  },
+  "review": {
+    "rows_in_slice": 1,
+    "rows_examined": 3,
+    "target_sid": "128:6282",
+    "context_sids": [
+      "128:5028",
+      "128:5091"
+    ],
+    "result": "The target English faithfully carries the captain address, Battle Frontier, fusion with the Vajra Queen and entry into firing range. No meaning edit proposed.",
+    "new_uncertainties": [
+      "The single glyph's exact runtime cause was not reproduced.",
+      "No direct reading of the legacy official character page succeeded; reference corroboration is distinguished from primary-source verification."
+    ]
+  },
+  "references": [
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_Macross_Frontier_characters#Private_Military_Provider_S.M.S._(Strategic_Military_Services)",
+      "type": "reference page checked",
+      "supports": "English heading Monica Lange, parenthetical transliteration Monika Rangu, Macross Quarter bridge/radar role and Rie Tanaka voice credit",
+      "quote": "Monica Lange",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://sdfyodogawa.mywebcommunity.org/MCRglossary/Glossary25a.php",
+      "type": "reference translation of Macross Chronicle Revised Edition, search excerpt checked; direct page open failed",
+      "supports": "Uses Monica Lange for the Macross Quarter radar operator",
+      "accessed": "2026-12-07"
+    },
+    {
+      "url": "https://www.macrossf.com/movie/tv/character/chara12.html",
+      "type": "legacy official character page",
+      "status": "Direct open failed; linked as the primary character reference by Wikipedia. Not claimed to have independently read its contents."
+    },
+    {
+      "url": "https://web.archive.org/web/20130208081408/http%3A/www.macrossf.com/movie/tv/character/chara12.html",
+      "type": "archived legacy official page",
+      "status": "Direct open failed."
+    }
+  ],
+  "mutations": {
+    "active_translation": false,
+    "glossary": false,
+    "tools": false,
+    "audit_file_only": true
+  }
+}

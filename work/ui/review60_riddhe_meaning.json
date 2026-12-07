@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-07",
+  "scope": "Meaning and speaker/addressee direction of the reported Riddhe story line.",
+  "active_translation_file": "work/translation/en/dialogue/dlg_2084_04.json",
+  "id": "593:t_011:2",
+  "source_sha1_10": "4254324c37",
+  "source_sha256_utf8": "a70746dee48ed11a7bd76c2e8870c90e00700458edd4170a7cd4d4a6fc3fbbe3",
+  "source_sha256_cp932": "b3c9e3351fbafb211d63f99c4a41269875785f9034e01283d05699582a97eb40",
+  "source_member": 593,
+  "stage": "2084",
+  "native_speaker_pid": "pid_CHAR",
+  "speaker": "Riddhe",
+  "addressee": "Banagher",
+  "current_english": "Here you come, Banagher!",
+  "requested_english": "Here I come, Banagher!",
+  "recommended_english": "So you're coming at me, Banagher!",
+  "short_alternative_english": "So you're coming, Banagher!",
+  "preserve_existing_speaker_and_name_tokens": true,
+  "finding": "The requested first-person change would reverse the original direction. The original is a challenge or response to Banagher coming toward Riddhe. The existing English retains that direction but sounds unnatural.",
+  "source_utterance_explanation": "The source uses the verb come with a question/challenge particle while addressing Banagher by name.",
+  "context": [
+    {
+      "id": "593:t_010:15",
+      "detail": "Shinn warns that Riddhe is focused only on Banagher and will be assimilated if he is not stopped."
+    },
+    {
+      "id": "593:t_010:16",
+      "detail": "Kira tells Banagher to stop Riddhe before that happens."
+    },
+    {
+      "id": "593:t_011:0",
+      "detail": "Kamille tells Banagher he is counting on him."
+    },
+    {
+      "id": "593:t_011:1",
+      "detail": "Char orders all units to keep the ELS away from the Banshee."
+    },
+    {
+      "id": "593:t_011:3",
+      "detail": "Banagher reminds Riddhe that he too fought for Audrey."
+    },
+    {
+      "id": "593:t_011:4",
+      "detail": "Banagher states that he will stop Riddhe as a comrade."
+    }
+  ],
+  "review": {
+    "rows_in_slice": 80,
+    "rows_examined": 80,
+    "first_slice_id": "593:t_009:6",
+    "last_slice_id": "593:t_017:3",
+    "adjacent_rows_examined": 10,
+    "adjacent_source_ids": [
+      "593:t_009:1",
+      "593:t_009:2",
+      "593:t_009:3",
+      "593:t_009:4",
+      "593:t_009:5",
+      "593:t_018:0",
+      "593:t_018:1",
+      "593:t_019:0",
+      "593:t_019:1",
+      "593:t_020:0"
+    ],
+    "complete_native_event_inspected": "t_011",
+    "confidence": "high",
+    "uncertainties": [],
+    "omitted_subject_restored": "you, referring to Banagher; Riddhe is the destination/opponent",
+    "active_dialogue_changed": false,
+    "build_performed": false
+  }
+}

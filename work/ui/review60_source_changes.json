@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "version": "0.5.60",
+  "baseline_commit": "7f8eea1",
+  "changes": [
+    {
+      "id": "593:t_011:2",
+      "before": "$$リディ$$\n「Here you come, $$バナージ$$!」",
+      "after": "$$リディ$$\n「So you're coming at me, $$バナージ$$!」"
+    },
+    {
+      "id": "177:2637",
+      "before": "「There is no future beyond the flames that felled $$バアル$$...!」",
+      "after": "「There is no future beyond the flames\\nthat felled $$バアル$$...!」"
+    },
+    {
+      "id": "heading-field:ガイダンスシナリオ",
+      "after": "Tutorial Scenario"
+    },
+    {
+      "id": "heading-field:デバグ面",
+      "after": "Debug Stage"
+    },
+    {
+      "id": "heading-field:予備",
+      "after": "Reserved"
+    },
+    {
+      "id": "heading-field:エーストークデータ",
+      "after": "Ace Talk Data"
+    },
+    {
+      "id": "heading-field:終了メッセージデータ",
+      "after": "Ending Message Data"
+    },
+    {
+      "id": "heading-field:デバグステージ",
+      "after": "Debug Stage"
+    },
+    {
+      "id": "heading-field:マップデバグステージ",
+      "after": "Map Debug Stage"
+    },
+    {
+      "id": "heading-field:デバグステージ（企画）",
+      "after": "Debug Stage (Planning)"
+    }
+  ],
+  "riddhe_meaning_review": "work/ui/review60_riddhe_meaning.json",
+  "doctrine_meaning_review": "work/ui/review60_doctrine_meaning.json",
+  "monica_identity_review": "work/ui/review60_monica_identity.json",
+  "monica_canonical_name_unchanged": "Monica",
+  "doctrine_name_correct": true,
+  "all_words_and_voice_cues_preserved": true
+}

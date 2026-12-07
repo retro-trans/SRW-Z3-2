@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.60 — 2026-12-07 (six screenshot checks and all operation headings; prepared locally)
+
+- Check Riddhe's source direction against 80 story rows and ten neighbors. Use “So you're coming at me, Banagher!”; the proposed “Here I come” would reverse the approaching actor. Change only the bound story block, preserving controls and unrelated script bytes.
+- Keep canonical Monica / Monica Lange. Reproduce the name-encoding flag overwrite from her 135-byte caption; the inherited relocation restores the correct name lookup. Confirm Doctrine's reported caption and label belong together, while the long caption corrupts the portrait identity. Verify the inherited fix for the complete “beasts!” ending with native name/identity/audio-state cases.
+- Wrap Doctrine's flames/Baal caption into two complete control-safe lines, preserving all words and native voice cues. Synchronize the active source, worksheet and English-only repository copies.
+- Translate every assembled operation-stage heading from all 375 native records in both text encodings: 750 native formatter/lookup cases, 320 distinct draw keys. Cover final episodes, prologues, epilogues, branches, DLC and special stages; add eight missing auxiliary display labels without changing game identifiers or native title tables. Carry all 220 translated chart entries and sealed 0.5.59 fixes.
+- Pass 50 focused SRVC, hook, dialogue and mission tests. Independent packaged readback, actual-font preview, native cases, ISO verification and official Retro Trans delivery are tracked in the release evidence. Live RPCS3 confirmation and GitHub publication remain pending; no installed game data changes.
+
 ### 0.5.59 follow-up verification — 2026-12-07 (no new game build)
 
 - Investigate the public 0.5.51 screenshot showing Holy Advent's name/voice with Hibiki's previous portrait. Reproduce the exact visible cutoff at “... and” for source-bound battle string `33:3753`. Its 147-byte displayed caption overruns the 134-byte native field, corrupting the speaker identity at context+0x103c after the audio cue is submitted.

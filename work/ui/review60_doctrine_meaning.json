@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "date": "2026-12-07",
+  "scope": "Source identity and meaning audit of the two reported public 0.5.51 Doctrine captions; no active translation or technical-tool edits.",
+  "source": {
+    "original_asset": "/PS3_GAME/USRDIR/DATA/BTLC/SRVC.BIN",
+    "original_srvc_sha256": "8736ee4a52cf931e909b95f3a007ce6ee8d9db258f0ce44b73bd89ce36263ffc",
+    "method": "Read the bounded native bank using tools.srvc.load_prepared, read_table, parse and string_at; compared the original CP932 text with active voice/g177.json and the English-only repository copy.",
+    "active_translation": "work/translation/en/voice/g177.json",
+    "repository_translation": "work/translation/en/voice_text/voice/g177.json",
+    "native_bank": 177,
+    "native_bank_base": "0x18c220",
+    "native_bank_end": "0x190440",
+    "native_pool_base": "0x18df74",
+    "native_line_references": 355,
+    "distinct_strings": 219,
+    "weapon_owner_lead": "Prodikium",
+    "bank_identity_caution": "The bank contains both Doctrine and Tempty. The weapon-owner lead and bank-level speaker label alone do not prove the speaker of an individual line."
+  },
+  "review": {
+    "rows_in_slice": 80,
+    "rows_examined": 85,
+    "slice_basis": "Consecutive distinct bank-177 source strings in ascending native pool-offset order; zero-based ordinals 58 through 137 inclusive.",
+    "slice_first_sid": "177:2600",
+    "slice_last_sid": "177:5629",
+    "adjacent_context_sids": ["177:2549", "177:5664"],
+    "additional_identity_anchors": ["177:95", "177:8195", "177:8301"],
+    "target_meaning_fixes_required": 0,
+    "active_edits_made": 0
+  },
+  "reported_captions": [
+    {
+      "sid": "177:2637",
+      "source_utf8_sha256": "00b229a69f53373fd0ce96b19bad392cc33b8fde1e961b3f3b2414f8703ddf3e",
+      "native_line_indices": [72, 117],
+      "native_sound_cue": 13923636,
+      "native_sound_flag": 1,
+      "native_situations": ["attack", "counterattack"],
+      "native_rule_condition": "0x11d",
+      "active_english_expanded": "There is no future beyond the flames that felled Baal...!",
+      "native_literal_breaks": 0,
+      "meaning_verdict": "Faithful. The flames defeated Baal; the speaker asserts that no future lies beyond those flames. The existing wording preserves both the agent of defeat and the denial of a future.",
+      "speaker_verdict": "Doctrine",
+      "required_action": "Layout/wrapping assessment only; no meaning rewrite needed."
+    },
+    {
+      "sid": "177:5543",
+      "source_utf8_sha256": "3f99ac8793b4c490b6ffe7e5e3e98f1d655988001142fda85880a6eb01978995",
+      "native_line_indices": [251],
+      "native_sound_cue": 13923714,
+      "native_sound_flag": 1,
+      "native_situations": ["hit: moderate damage"],
+      "native_rule_condition": "0x0",
+      "active_english_expanded": "A power that fears not even gods...!\nYou are no different from beasts!",
+      "native_literal_breaks": 1,
+      "meaning_verdict": "Faithful. The first clause describes power lacking even fear or reverence toward gods; the second addresses the opponents as no better than beasts. The accusation is directed at the opponents, not the speaker or an ally.",
+      "source_omission_retained": "The first clause is deliberately nominal in the source, so its matching English fragment is intentional. The second restores the explicit English subject 'You'.",
+      "speaker_verdict": "Doctrine",
+      "required_action": "Investigate caption truncation and displayed portrait state; no meaning rewrite or speaker-label replacement is supported by the source."
+    }
+  ],
+  "speaker_evidence": [
+    {
+      "sid": "177:95",
+      "native_line_indices": [3, 135],
+      "source_utf8_sha256": "873bc2c1be20a02adaf129037f014b0af23ccaeb41c55c1f0806f4a3a825c44b",
+      "evidence": "The formal speaker explicitly identifies himself as Doctrine and declares the opponents' fate."
+    },
+    {
+      "sid": "177:8195",
+      "evidence": "The same bank includes the full self-introduction Doctrine of Anger."
+    },
+    {
+      "sid": "177:8301",
+      "evidence": "The same bank also contains Tempty of Pleasure's introduction, confirming a shared bank rather than an exclusive bank-level speaker identity."
+    },
+    {
+      "sid": "177:5596",
+      "native_line_indices": [253],
+      "evidence": "A neighboring formal reaction line directly tells Tempty to mind her place. Together with the surrounding register and self-identification anchors, this supports Doctrine as the speaker of 177:5543."
+    },
+    {
+      "sid": "177:5543",
+      "evidence": "The source phrase occurs only at native line 177:251 in the extracted voice-line inventory. No separate Suzune source record carries this phrase."
+    }
+  ],
+  "portrait_conclusion": {
+    "textual_source_identity": "Doctrine, not Suzune",
+    "doctrine_display_name_correct_for_targets": true,
+    "suzune_portrait_supported_by_source": false,
+    "runtime_verified": false,
+    "limitation": "This audit establishes source text and cue identity. It does not execute the public 0.5.51 constructor or verify a live portrait. The observed Suzune portrait cannot justify changing the faithful Doctrine label; the root agent is checking overflow/layout and speaker-state handling."
+  },
+  "other_slice_findings_no_edits": [
+    {
+      "sid": "177:2678",
+      "finding": "The existing 'such power' drops the source's explicit characterization of the opponents' power as paltry. This is outside the two screenshot captions.",
+      "suggested_full_meaning": "You dare challenge us with such paltry power...!"
+    },
+    {
+      "sid": "177:3694",
+      "finding": "The source is an invitation to jointly make God's will known; the current declarative 'Together, we proclaim God's will' weakens that exhortative direction.",
+      "suggested_full_meaning": "Together, let us make God's will known."
+    },
+    {
+      "sid": "177:4614",
+      "finding": "The source explicitly calls this the opponents' vaunted attack that has slain countless enemies. The existing translation retains the slain enemies but omits the boast qualifier.",
+      "suggested_full_meaning": "Is that your vaunted attack that felled countless foes?"
+    },
+    {
+      "sid": "177:5500",
+      "finding": "The existing 'Shinka is not for the power-only' is unclear English. The source denies Shinka to the opponents because their power alone has developed.",
+      "suggested_full_meaning": "You have developed only your power! Shinka will not be granted to you!"
+    }
+  ],
+  "uncertainties": [
+    {
+      "sid": "177:2774",
+      "issue": "The existing translation retains 'Tengen' as a romanized term. It may be an intentional Gurren Lagann reference or an untranslated common expression for the heavens; the source slice alone cannot establish the preferred established rendering. No change made."
+    }
+  ]
+}

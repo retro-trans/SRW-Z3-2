@@ -1,5 +1,11 @@
 # Changelog
 
+### 0.5.59 follow-up verification — 2026-12-07 (no new game build)
+
+- Investigate the public 0.5.51 screenshot showing Holy Advent's name/voice with Hibiki's previous portrait. Reproduce the exact visible cutoff at “... and” for source-bound battle string `33:3753`. Its 147-byte displayed caption overruns the 134-byte native field, corrupting the speaker identity at context+0x103c after the audio cue is submitted.
+- Execute the unchanged native identity handoff at 0x14884c/0x148858. Confirm corrupt identities in 32 original cases and correct fixture identities/full text in 32 packaged 0.5.59 cases across four channels and eight prepared speaker slots. Recheck all 339 relocated captions and the existing three Retro Trans artifacts. Actual portrait retention/rendering remains a live RPCS3 check; this is a native-state reproduction, not a gameplay capture.
+- Preserve the sealed ISO, patches and release metadata. Add the reported screenshot and a separate reproducible regression audit; no new release or emulator installation is created.
+
 ## 0.5.59 — 2026-12-02 (complete Scenario Chart and safe battle captions; prepared locally)
 
 - Translate all 220 Scenario Chart entries across Jigoku-hen and Tengoku-hen, including 206 recaps and all 14 route choices. Independently review three source-bound batches and preserve every stage/branch binding, title and semantic paragraph. Add researched glossary terms and translate the native prologue prefixes.

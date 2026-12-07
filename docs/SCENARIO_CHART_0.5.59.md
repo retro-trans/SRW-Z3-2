@@ -25,3 +25,11 @@ For an RPCS3 retest, close the game and back up installed game data before reque
 The 5,290,917,888-byte ISO passes all 82 files through both directory trees. SHA-256: `b46d34e88fb012d5743ab18586c8819726f8d935b559b522b9a0f461eb906471`.
 
 Official Retro Trans 0.5.4 verifies all three complete-image round trips and confirms that every input remains unchanged. Patch sizes: 205,099,883 bytes from the original Japanese ISO, 22,577,222 bytes from public 0.5.44 and 22,225,410 bytes from public 0.5.51. The six sealed files are in `work/output/releases/0.5.59/artifacts`, with BUILD-MANIFEST.json, VALIDATION.json and SHA256SUMS.txt. Source identity is recorded in the manifest; publication still requires fresh explicit consent for 0.5.59.
+
+## Holy Advent portrait report — 2026-12-07
+
+The tester confirms public 0.5.51 and Holy Advent's voice while the previous attacker Hibiki's portrait remains. The visible line is `33:3753`: “You were the Reactor meant to be the / core of the Supreme God... and yet.” Its 147 displayed bytes exceed the 134-byte native caption field. The native constructor reproduces the screenshot's exact cutoff after “and” and corrupts the speaker identity at context+0x103c. The audio cue is submitted before the copy, explaining why it can remain correct.
+
+`python -m tools.battle_portrait_check` executes the original constructor and the native identity handoff at 0x14884c/0x148858 against the actual packaged strings in both versions. Four channels and eight prepared speaker slots produce 32 corrupt old identities and 32 correctly preserved 0.5.59 identities; full fixed text and unchanged cue calls also pass. The separate audit is `work/ui/battle_portrait_0.5.51_to_0.5.59.json`. Upstream actor slots and C/audio boundaries are modeled; the renderer is not simulated. This verifies the speaker-state overwrite and its existing fix, while the actual corrected portrait still requires live RPCS3 playback.
+
+This exact line is already one of 0.5.59's relocated captions. All 339 relocated payloads and all three existing Retro Trans artifacts were rechecked. No ISO, patch or original seal changes are needed. For public testing, publication of the already prepared 0.5.59 still requires explicit consent.

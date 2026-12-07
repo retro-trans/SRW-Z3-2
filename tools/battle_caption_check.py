@@ -10,9 +10,13 @@ class Constructor:
   self.h.mem.write(C.ENGINE+0x21c,struct.pack('>H',100))
   self.h.put(self.h.toc(-0x6014)+0x88,C.STRINGS)
   self.h.mem.write(C.STRINGS,b'Riddhe\0')
- def run(self,quote,channel=0,flag=0):
+ def run(self,quote,channel=0,flag=0,speaker=None):
   h=self.h;h.mem.write(self.shared,self.initial);h.prepare(flag=flag,cue=7,version=3,lines=214,cached=False,channel=channel)
   h.mem.write(C.STRINGS+0x100,quote+b'\0')
+  if speaker is not None:
+   if not 0<=speaker<8:raise ValueError('Fixture speaker outside its eight prepared slots')
+   h.mem.write(C.CTX+0x80+channel*0xec+0xc8,bytes([speaker]))
+   h.put(h.toc(-0x6014)+0x88+4*speaker,C.STRINGS)
   for slot in range(4):h.put(C.CTX+slot*32+0x1c,C.STRINGS+0x100)
   h.mem.write(C.CTX+0x1040,b'CAPTION-CANARY!!')
   calls=[]

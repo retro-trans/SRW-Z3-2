@@ -18,3 +18,7 @@ Build with `python -m tools.review60_build` and inspect the dry run before `--ap
 Use the official Retro Trans whole-image patch for the exact original Japanese ISO, public 0.5.44 or public 0.5.51. Final identities and SDK round trips are recorded in `work/ui/local_release_0.5.60.json` once sealing completes. GitHub publication requires fresh explicit consent for 0.5.60.
 
 For an RPCS3 retest, close the game and back up installed game data before requesting a reinstall. Compare the nine targets in `work/ui/review60_cache_files.json`; old installed files can hide disc changes. The wrapped caption uses DATA0046.DAT, the corrected story uses the decoded stage CPK in DATA0150.DAT, and the chart remains DATA0091.DAT. Preserve saves, trophies, DLC and unrelated large audio archives. These tools change no installed files.
+
+The complete 5,290,917,888-byte ISO passes all 82 files through both directory trees. SHA-256: `6d528c1d795add32d1413a59b79578a5d0d2edb8e4531729310e46f1ddf83afa`.
+
+Official Retro Trans 0.5.4 verifies all three complete-image round trips and confirms unchanged inputs. Patch sizes are 205,107,893 bytes from the original Japanese ISO, 22,581,493 bytes from public 0.5.44 and 22,232,942 bytes from public 0.5.51. The six sealed delivery files are in `work/output/releases/0.5.60/artifacts`, including BUILD-MANIFEST.json, VALIDATION.json and SHA256SUMS.txt. No GitHub release or draft has been created.

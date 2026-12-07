@@ -7,6 +7,7 @@
 - Wrap Doctrine's flames/Baal caption into two complete control-safe lines, preserving all words and native voice cues. Synchronize the active source, worksheet and English-only repository copies.
 - Translate every assembled operation-stage heading from all 375 native records in both text encodings: 750 native formatter/lookup cases, 320 distinct draw keys. Cover final episodes, prologues, epilogues, branches, DLC and special stages; add eight missing auxiliary display labels without changing game identifiers or native title tables. Carry all 220 translated chart entries and sealed 0.5.59 fixes.
 - Pass 50 focused SRVC, hook, dialogue and mission tests. Independent packaged readback, actual-font preview, native cases, ISO verification and official Retro Trans delivery are tracked in the release evidence. Live RPCS3 confirmation and GitHub publication remain pending; no installed game data changes.
+- Verify all 82 files through both ISO directory trees. The 5,290,917,888-byte target has SHA-256 `6d528c1d795add32d1413a59b79578a5d0d2edb8e4531729310e46f1ddf83afa`. All three official Retro Trans 0.5.4 routes from the original, 0.5.44 and 0.5.51 reconstruct the same image and preserve inputs. Seal six delivery files and nine native cache mappings; the update from 0.5.51 is 22,232,942 bytes. No emulator installation, GitHub release or draft is created.
 
 ### 0.5.59 follow-up verification — 2026-12-07 (no new game build)
 

@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "version": "0.5.60",
+  "publication": "pending_explicit_user_consent",
+  "github_release_created": false,
+  "runtime_verified": false,
+  "source_commit": "d29b1260e6196ce64f3300c5145499abfe585230",
+  "platform": "PS3/RPCS3",
+  "iso": {
+    "image": "E:\\Projects\\SRW Z3 2\\work\\output\\iso\\0.5.60\\Tengoku-hen-English-0.5.60.iso",
+    "bytes": 5290917888,
+    "sectors": 2583456,
+    "files_verified_each_tree": 82,
+    "udf": "absent",
+    "plaintext_regions": 1,
+    "sha256": "6d528c1d795add32d1413a59b79578a5d0d2edb8e4531729310e46f1ddf83afa",
+    "version": "0.5.60",
+    "build": "E:\\Projects\\SRW Z3 2\\work\\output\\builds\\0.5.60",
+    "replaced": {
+      "/PS3_GAME/USRDIR/EBOOT.BIN": "EBOOT.BIN",
+      "/PS3_GAME/USRDIR/COMMONDATA/MTDATA/RPW_DATA.CPK": "RPW_DATA.CPK",
+      "/PS3_GAME/USRDIR/DATA/TABATA/TPACKPS3.CPK": "TPACKPS3.CPK",
+      "/PS3_GAME/USRDIR/COMMONDATA/MTDATA/MTZKN_KW.CPK": "MTZKN_KW.CPK",
+      "/PS3_GAME/USRDIR/COMMONDATA/MTDATA/MTZKN_PT.CPK": "MTZKN_PT.CPK",
+      "/PS3_GAME/USRDIR/COMMONDATA/MTDATA/MTZKN_RT.CPK": "MTZKN_RT.CPK",
+      "/PS3_GAME/USRDIR/DATA/STAGE/STGZ3OF2.SDAT": "STGZ3OF2.SDAT",
+      "/PS3_GAME/USRDIR/DATA/BTLC/SRVC.BIN": "SRVC.BIN",
+      "/PS3_GAME/USRDIR/DATA/BTLC/CMN.CPK": "CMN.CPK",
+      "/PS3_GAME/USRDIR/DATA/BTLC/OP.CPK": "OP.CPK",
+      "/PS3_GAME/USRDIR/DATA/AIDDATA/AIDDATAPACK.CPK": "AIDDATAPACK.CPK",
+      "/PS3_GAME/USRDIR/DATA/ANIME/EFFPS3.CPK": "EFFPS3.CPK",
+      "/PS3_GAME/USRDIR/COMMONDATA/MTDATA/MTV_ALL_KEYWORD_DEF.CPK": "MTV_ALL_KEYWORD_DEF.CPK",
+      "/PS3_GAME/TROPDIR/NPWR07804_00/TROPHY.TRP": "TROPHY.TRP",
+      "/PS3_GAME/USRDIR/DATA/KURODATA/KDATAPS3.CPK": "KDATAPS3.CPK"
+    },
+    "source_iso_sha256": "803df496be059d43a6045bd06e31a7def0d96f721ef8147e0d6efff81d125b99",
+    "rpcs3_only": true,
+    "runtime_verified": false
+  },
+  "manifest": {
+    "game_id": "srw-z3-tengoku-ps3",
+    "game_name": "Super Robot Taisen Z3: Tengoku-hen (PS3)",
+    "platform": "PS3",
+    "version": "0.5.60",
+    "source_commit": "d29b1260e6196ce64f3300c5145499abfe585230",
+    "schema_version": 1,
+    "patches": [
+      {
+        "patch": "SRW-Z3-2-PS3-English-0.5.60-from-original.xdelta",
+        "edition": "jp-bljs10299",
+        "language": "en",
+        "source_version": "original",
+        "source_format": "iso",
+        "target_format": "iso",
+        "source_sha256": "803df496be059d43a6045bd06e31a7def0d96f721ef8147e0d6efff81d125b99",
+        "source_bytes": 4888199168,
+        "target_sha256": "6d528c1d795add32d1413a59b79578a5d0d2edb8e4531729310e46f1ddf83afa",
+        "target_bytes": 5290917888,
+        "patch_sha256": "39caa0836387b7cbdde26dfbadec2acd5f59205965d79404ddf9c1d98d61643d",
+        "patch_bytes": 205107893
+      },
+      {
+        "patch": "SRW-Z3-2-PS3-English-0.5.60-from-0.5.44.xdelta",
+        "edition": "jp-bljs10299",
+        "language": "en",
+        "source_version": "0.5.44",
+        "source_format": "iso",
+        "target_format": "iso",
+        "source_sha256": "80d6b7f92ae584ecd78994bc1ab7c83abef0d3a302ee826d2b770cd61101c9dd",
+        "source_bytes": 5289607168,
+        "target_sha256": "6d528c1d795add32d1413a59b79578a5d0d2edb8e4531729310e46f1ddf83afa",
+        "target_bytes": 5290917888,
+        "patch_sha256": "f84fd863ba239464f3e682a08dfc9e3cd2e11c1366a449d4bb43633850f720db",
+        "patch_bytes": 22581493
+      },
+      {
+        "patch": "SRW-Z3-2-PS3-English-0.5.60-from-0.5.51.xdelta",
+        "edition": "jp-bljs10299",
+        "language": "en",
+        "source_version": "0.5.51",
+        "source_format": "iso",
+        "target_format": "iso",
+        "source_sha256": "ece8ec2f3ba945329d13bbf8170703f55b9896622990a04a99437698765fb0f9",
+        "source_bytes": 5289738240,
+        "target_sha256": "6d528c1d795add32d1413a59b79578a5d0d2edb8e4531729310e46f1ddf83afa",
+        "target_bytes": 5290917888,
+        "patch_sha256": "f2d8e70942e6901a17743937a0df2ee778601d4e8ad6203dcc1109534e47d933",
+        "patch_bytes": 22232942
+      }
+    ]
+  },
+  "validation": {
+    "schema_version": 1,
+    "manifest_sha256": "09908907ecbee471de82939b2ee0310bf8658bd537342436d2a23d5bfe7a5dfe",
+    "patches": [
+      {
+        "patch": "SRW-Z3-2-PS3-English-0.5.60-from-original.xdelta",
+        "roundtrip_verified": true,
+        "target_sha256": "6d528c1d795add32d1413a59b79578a5d0d2edb8e4531729310e46f1ddf83afa"
+      },
+      {
+        "patch": "SRW-Z3-2-PS3-English-0.5.60-from-0.5.44.xdelta",
+        "roundtrip_verified": true,
+        "target_sha256": "6d528c1d795add32d1413a59b79578a5d0d2edb8e4531729310e46f1ddf83afa"
+      },
+      {
+        "patch": "SRW-Z3-2-PS3-English-0.5.60-from-0.5.51.xdelta",
+        "roundtrip_verified": true,
+        "target_sha256": "6d528c1d795add32d1413a59b79578a5d0d2edb8e4531729310e46f1ddf83afa"
+      }
+    ]
+  },
+  "focused_tests": {
+    "run": 50,
+    "passed": 50,
+    "log_sha256": "87bfbfafedf69f38aabb7b19602ca3edf6298f212d62f6599baa4b607a9fd71a"
+  },
+  "final_readback_sha256": "73d10a76c89eedd3d017056be25d174aebdbf7a0cdfeab3c78b22d04aec2e58f",
+  "release_tool_version": "0.5.4",
+  "cache_map_sha256": "9d1312c3b18cf5568e4ca15273b92bbc0e58bc4b65b434390850ad3ae7a39c3a",
+  "inherited_seal_sha256": "8d1dc32a9f05a37a072b0e3ae146783ddd1b467a1ca32b1a0fe79e3fca37620c",
+  "install_guide": "docs/SCREENSHOT_FIXES_0.5.60.md",
+  "assets": [
+    {
+      "name": "BUILD-MANIFEST.json",
+      "bytes": 2048,
+      "sha256": "09908907ecbee471de82939b2ee0310bf8658bd537342436d2a23d5bfe7a5dfe"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 514,
+      "sha256": "0e90d54cb1167dd86e9ca54206e552d0e37d1aa6d903063425eacc0d08103a65"
+    },
+    {
+      "name": "SRW-Z3-2-PS3-English-0.5.60-from-0.5.44.xdelta",
+      "bytes": 22581493,
+      "sha256": "f84fd863ba239464f3e682a08dfc9e3cd2e11c1366a449d4bb43633850f720db"
+    },
+    {
+      "name": "SRW-Z3-2-PS3-English-0.5.60-from-0.5.51.xdelta",
+      "bytes": 22232942,
+      "sha256": "f2d8e70942e6901a17743937a0df2ee778601d4e8ad6203dcc1109534e47d933"
+    },
+    {
+      "name": "SRW-Z3-2-PS3-English-0.5.60-from-original.xdelta",
+      "bytes": 205107893,
+      "sha256": "39caa0836387b7cbdde26dfbadec2acd5f59205965d79404ddf9c1d98d61643d"
+    },
+    {
+      "name": "VALIDATION.json",
+      "bytes": 742,
+      "sha256": "014da4ff940c904340d00b86c872b2472b91f8bfb8a5f9895168a62536654b38"
+    }
+  ]
+}

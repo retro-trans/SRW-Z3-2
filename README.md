@@ -11,11 +11,14 @@ game files and Japanese script dumps remain local.
 
 ## Current status
 
-The [combined download release](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.1.4)
-also includes **PS3 0.5.51 for RPCS3**, from the exact original Japanese ISO
-or public English 0.5.44. Use Retro Trans **Apply xdelta** with those PS3
-downloads. See [PS3 installation](docs/PS3_INSTALL_0.5.51.md). Each platform
-keeps its own build number; physical PS3 support is not claimed for 0.5.51.
+**PS3 / RPCS3:** [0.5.60](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.5.60)
+is the latest public PS3 release. It includes all 220 Scenario Chart entries,
+complete operation-stage headings, safe battle captions and the accumulated
+translation/interface corrections since public 0.5.51. Use Retro Trans
+**Apply xdelta** with the exact Japanese original, public 0.5.44 or public
+0.5.51 ISO. See [PS3 installation](docs/PS3_INSTALL_0.5.60.md).
+The patches passed complete-image round trips; live 0.5.60 gameplay and portrait
+confirmation remain pending. This delivery targets RPCS3.
 
 **Vita / Vita3K:** [0.1.4](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.1.4)
 provides separate small Retro Trans patch ZIPs for physical Vita rePatch and
@@ -28,14 +31,14 @@ See [installation instructions](docs/VITA_INSTALL.md) and
 The earlier PS3 public release [**0.5.44**](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.5.44)
 includes the accumulated keyword-popup, deployment and news corrections,
 plus the phase/map-panel fixes and [latest reward/menu corrections](docs/REWARD_MENUS_0.5.44.md).
-Its existing Automatic routes remain available. For the newly added PS3
-0.5.51, use Apply xdelta with the downloads and instructions above.
+Its existing Automatic routes remain available. For PS3 0.5.60, use
+Apply xdelta with the downloads and instructions above.
 
 The **0.5.45** corrections address four additional text-fitting reports and
 include Chaos Caper. They are carried in 0.5.51; see
 [the corrections](docs/SCREEN_FITTING_0.5.45.md).
 
-The included PS3 **0.5.51** build translates the complete DLC menu text category and
+The earlier public PS3 **0.5.51** build translates the complete DLC menu text category and
 fixes its label overlaps, summary width and native confirmation text. It
 carries 0.5.50 and works with DLC 0.5.49. See [DLC menu corrections](docs/DLC_MENU_0.5.51.md).
 It is included in the combined release at the user's explicit request.

@@ -5,6 +5,7 @@
 - At the user's request, register PS3 BLJS10299 and expose the original / public 0.5.51 routes to 0.5.60 through Retro Trans Automatic. Remove the direct 0.5.44 upgrade from the current release's manifest, validation, checksums and assets; preserve historical releases and the original preparation seal.
 - Include unchanged Vita 0.1.4 PKG/rePatch archives, profiles, validation and instructions in the same public release, with versioned external filenames. Vita Automatic retains its established 0.1.4 entry, preserving independent platform versions and original-PKG identity.
 - Validate the revised package with the current Tools publication gate. Preserve both retained PS3 patch bytes, target ISO hash, all Vita payload bytes and the immutable game-build tag. No new game build or Tools app build.
+- Verify all 11 public asset sizes/digests, re-download the hosted release through the current catalog importer, and pass the public catalog workflow. Exercise the actual client refresh against the published catalog: both supported PS3 inputs select 0.5.60, while Vita PKG/rePatch selects 0.1.4. Record `work/ui/public_release_0.5.60_automatic.json` and preserve the initial publication record separately.
 
 ## 0.5.60 — 2026-12-07 (six screenshot checks and all operation headings; published)
 

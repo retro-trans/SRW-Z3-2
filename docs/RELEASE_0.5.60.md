@@ -7,7 +7,7 @@ prepared after public PS3 0.5.51. No intermediate build is required.
 ## Download and apply
 
 Use [Retro Trans Tools](https://github.com/retro-trans/retro-trans-tools)
-**Automatic**. Select your exact Japanese original or public English 0.5.51
+**Refresh catalog**, then **Automatic**. Select your exact Japanese original or public English 0.5.51
 ISO, scan it, choose **0.5.60** (or **Latest available**) and write a new output
 ISO. Keep verification enabled and preserve your input. The shared online
 catalog supplies the matching patch. **Apply xdelta** remains available for

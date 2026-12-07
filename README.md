@@ -15,7 +15,7 @@ game files and Japanese script dumps remain local.
 is the latest public PS3 release. It includes all 220 Scenario Chart entries,
 complete operation-stage headings, safe battle captions and the accumulated
 translation/interface corrections since public 0.5.51. Use Retro Trans
-**Automatic** with the exact Japanese original or public 0.5.51 ISO and
+**Refresh catalog**, then **Automatic** with the exact Japanese original or public 0.5.51 ISO and
 choose **0.5.60**. The direct 0.5.44 upgrade was removed at the user's request.
 See [PS3 installation](docs/PS3_INSTALL_0.5.60.md).
 The patches passed complete-image round trips; live 0.5.60 gameplay and portrait

@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "delivery_revision": "automatic-vita-2026-12-07",
+  "ps3_version": "0.5.60",
+  "vita_version": "0.1.4",
+  "release_url": "https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.5.60",
+  "release_id": 472481835,
+  "tag": "v0.5.60",
+  "tag_commit": "d2cc9f11e737f81511c2dc1eb436f5df64979806",
+  "is_latest": true,
+  "user_request": [
+    "need to support the tools Automatic mode",
+    "remove upgrade from 0.5.44 (corrected from 0.5.54)",
+    "also include Vita version in release"
+  ],
+  "initial_publication_record": "work/ui/public_release_0.5.60.json",
+  "initial_publication_record_sha256": "dd2d997a9b670f841f33eaf72c147d059b63f5ec0d713d63cbedabadaa65484a",
+  "game_build_unchanged": true,
+  "target_iso_sha256": "6d528c1d795add32d1413a59b79578a5d0d2edb8e4531729310e46f1ddf83afa",
+  "registry_commit": "071caa2ef92773698d6a75b94fd2365a86ebaac2",
+  "catalog_commit": "51def65138d83face4fad5e66c0d692bbd9fad38",
+  "catalog_workflow": {
+    "conclusion": "success",
+    "status": "completed",
+    "url": "https://github.com/retro-trans/retro-trans-tools/actions/runs/47855556754"
+  },
+  "default_readme_commit": "a452b35d04b1d25d7e809bf7c0fd760d26c0b6f5",
+  "publication_gates": {
+    "catalog_release_valid": true,
+    "automatic_plans": [
+      {
+        "source": "original",
+        "target": "0.5.60",
+        "patch": "SRW-Z3-2-PS3-English-0.5.60-from-original.xdelta"
+      },
+      {
+        "source": "0.5.51",
+        "target": "0.5.60",
+        "patch": "SRW-Z3-2-PS3-English-0.5.60-from-0.5.51.xdelta"
+      }
+    ],
+    "vita_archives_valid": true,
+    "vita_automatic_preserves_version": "0.1.4",
+    "publication_gates": 3
+  },
+  "client_checks": {
+    "automatic_refresh_passed": true,
+    "ps3_plans": [
+      {
+        "source": "original",
+        "target": "0.5.60",
+        "patch": "SRW-Z3-2-PS3-English-0.5.60-from-original.xdelta"
+      },
+      {
+        "source": "0.5.51",
+        "target": "0.5.60",
+        "patch": "SRW-Z3-2-PS3-English-0.5.60-from-0.5.51.xdelta"
+      }
+    ],
+    "vita_routes": [
+      {
+        "game_id": "srw-z3-tengoku-vita",
+        "repo": "retro-trans/SRW-Z3-2",
+        "version": "0.1.4",
+        "mode": "pkg",
+        "content_id": "JP0700-PCSG00494_00-SRWZ3OF2DLGPKG00",
+        "package": {
+          "bytes": 2926199744,
+          "sha256": "009833f3ecb46da08e50ad9d3cfc9772a2d74499f29960a6645d88235e78e7b0"
+        },
+        "profile": {
+          "id": 789501187,
+          "name": "VITA-PKG.json",
+          "bytes": 32859,
+          "sha256": "83932045c3979232f269ef19860d207284a727bee39458bb501a1f585c8b7574"
+        },
+        "archive": {
+          "id": 789501192,
+          "name": "SRW-Z3-Tengoku-v0.1.4-Vita-PKG-patches.zip",
+          "bytes": 24262717,
+          "sha256": "64ac439338d6b4418ef1d06e382a7b0fa767700e2d78967d245aa84f0d52ef16"
+        }
+      },
+      {
+        "game_id": "srw-z3-tengoku-vita",
+        "repo": "retro-trans/SRW-Z3-2",
+        "version": "0.1.4",
+        "mode": "repatch",
+        "content_id": "JP0700-PCSG00494_00-SRWZ3OF2DLGPKG00",
+        "package": {
+          "bytes": 2926199744,
+          "sha256": "009833f3ecb46da08e50ad9d3cfc9772a2d74499f29960a6645d88235e78e7b0"
+        },
+        "profile": {
+          "id": 789501190,
+          "name": "VITA-REPATCH.json",
+          "bytes": 8048,
+          "sha256": "602675c6c3930b36e11c89c955272793d6c2ac5c49c222ec902d3efd749fafc2"
+        },
+        "archive": {
+          "id": 789501185,
+          "name": "SRW-Z3-Tengoku-v0.1.4-Vita-rePatch-patches.zip",
+          "bytes": 22297091,
+          "sha256": "6573a29ddfb288f483c6fa741fcf816ee388f4084d4cecb1849612c0fe76a179"
+        }
+      }
+    ],
+    "historical_catalog_preserved": true,
+    "removed_0_5_44_upgrade_unavailable": true
+  },
+  "hosted_import_validated": true,
+  "removed_asset": {
+    "id": 846108972,
+    "name": "SRW-Z3-2-PS3-English-0.5.60-from-0.5.44.xdelta",
+    "sha256": "f84fd863ba239464f3e682a08dfc9e3cd2e11c1366a449d4bb43633850f720db"
+  },
+  "retained_ps3_assets_unchanged": true,
+  "vita_source_release": "https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.1.4",
+  "vita_unchanged_mirrors": [
+    {
+      "original": "SRW-Z3-Tengoku-v0.1.4-Vita-PKG-patches.zip",
+      "included": "SRW-Z3-Tengoku-Vita-PKG-0.1.4.zip",
+      "sha256": "64ac439338d6b4418ef1d06e382a7b0fa767700e2d78967d245aa84f0d52ef16"
+    },
+    {
+      "original": "SRW-Z3-Tengoku-v0.1.4-Vita-rePatch-patches.zip",
+      "included": "SRW-Z3-Tengoku-Vita-rePatch-0.1.4.zip",
+      "sha256": "6573a29ddfb288f483c6fa741fcf816ee388f4084d4cecb1849612c0fe76a179"
+    },
+    {
+      "original": "VITA-PKG.json",
+      "included": "VITA-0.1.4-PKG.json",
+      "sha256": "83932045c3979232f269ef19860d207284a727bee39458bb501a1f585c8b7574"
+    },
+    {
+      "original": "VITA-REPATCH.json",
+      "included": "VITA-0.1.4-REPATCH.json",
+      "sha256": "602675c6c3930b36e11c89c955272793d6c2ac5c49c222ec902d3efd749fafc2"
+    },
+    {
+      "original": "VALIDATION.json",
+      "included": "VITA-0.1.4-VALIDATION.json",
+      "sha256": "41cc08198be46f7f9b6e0d1f038477948e1e921cb5bac5739f0c3f4e64baf82b"
+    },
+    {
+      "original": "README-VITA.txt",
+      "included": "README-VITA-0.1.4.txt",
+      "sha256": "e65ddc9175a9d169a5ea0967b1dce5be457f1343c8e89b394596f9c35a5df7e0"
+    }
+  ],
+  "assets": [
+    {
+      "id": 846181581,
+      "name": "BUILD-MANIFEST.json",
+      "bytes": 1605,
+      "sha256": "e6f252191ed8ab2b46207ab35f8f7eb51e081f0abf562227a3b369b9fafd9f8e",
+      "url": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.60/BUILD-MANIFEST.json"
+    },
+    {
+      "id": 846181150,
+      "name": "README-VITA-0.1.4.txt",
+      "bytes": 3888,
+      "sha256": "e65ddc9175a9d169a5ea0967b1dce5be457f1343c8e89b394596f9c35a5df7e0",
+      "url": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.60/README-VITA-0.1.4.txt"
+    },
+    {
+      "id": 846181584,
+      "name": "SHA256SUMS.txt",
+      "bytes": 967,
+      "sha256": "ddc55875e3d2a806402755fc70dd4c53d33ab868d5f7add522098c588f16caf2",
+      "url": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.60/SHA256SUMS.txt"
+    },
+    {
+      "id": 846109070,
+      "name": "SRW-Z3-2-PS3-English-0.5.60-from-0.5.51.xdelta",
+      "bytes": 22232942,
+      "sha256": "f2d8e70942e6901a17743937a0df2ee778601d4e8ad6203dcc1109534e47d933",
+      "url": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.60/SRW-Z3-2-PS3-English-0.5.60-from-0.5.51.xdelta"
+    },
+    {
+      "id": 846108963,
+      "name": "SRW-Z3-2-PS3-English-0.5.60-from-original.xdelta",
+      "bytes": 205107893,
+      "sha256": "39caa0836387b7cbdde26dfbadec2acd5f59205965d79404ddf9c1d98d61643d",
+      "url": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.60/SRW-Z3-2-PS3-English-0.5.60-from-original.xdelta"
+    },
+    {
+      "id": 846181143,
+      "name": "SRW-Z3-Tengoku-Vita-PKG-0.1.4.zip",
+      "bytes": 24262717,
+      "sha256": "64ac439338d6b4418ef1d06e382a7b0fa767700e2d78967d245aa84f0d52ef16",
+      "url": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.60/SRW-Z3-Tengoku-Vita-PKG-0.1.4.zip"
+    },
+    {
+      "id": 846181138,
+      "name": "SRW-Z3-Tengoku-Vita-rePatch-0.1.4.zip",
+      "bytes": 22297091,
+      "sha256": "6573a29ddfb288f483c6fa741fcf816ee388f4084d4cecb1849612c0fe76a179",
+      "url": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.60/SRW-Z3-Tengoku-Vita-rePatch-0.1.4.zip"
+    },
+    {
+      "id": 846181585,
+      "name": "VALIDATION.json",
+      "bytes": 556,
+      "sha256": "0f15ba5baa401b25ee030d1d3efde670e3b48084dd454785692c9aedc8b1c2d1",
+      "url": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.60/VALIDATION.json"
+    },
+    {
+      "id": 846181145,
+      "name": "VITA-0.1.4-PKG.json",
+      "bytes": 32859,
+      "sha256": "83932045c3979232f269ef19860d207284a727bee39458bb501a1f585c8b7574",
+      "url": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.60/VITA-0.1.4-PKG.json"
+    },
+    {
+      "id": 846181146,
+      "name": "VITA-0.1.4-REPATCH.json",
+      "bytes": 8048,
+      "sha256": "602675c6c3930b36e11c89c955272793d6c2ac5c49c222ec902d3efd749fafc2",
+      "url": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.60/VITA-0.1.4-REPATCH.json"
+    },
+    {
+      "id": 846181235,
+      "name": "VITA-0.1.4-VALIDATION.json",
+      "bytes": 3497,
+      "sha256": "41cc08198be46f7f9b6e0d1f038477948e1e921cb5bac5739f0c3f4e64baf82b",
+      "url": "https://github.com/retro-trans/SRW-Z3-2/releases/download/v0.5.60/VITA-0.1.4-VALIDATION.json"
+    }
+  ],
+  "live_gameplay_retested": false
+}

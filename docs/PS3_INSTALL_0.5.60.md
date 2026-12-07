@@ -7,8 +7,8 @@ included; use the [Vita instructions](VITA_INSTALL.md) for that platform.
 
 ## Automatic mode
 
-In [Retro Trans Tools](https://github.com/retro-trans/retro-trans-tools), open
-**Automatic**, select the original Japanese BLJS10299 ISO or public English
+In [Retro Trans Tools](https://github.com/retro-trans/retro-trans-tools), click
+**Refresh catalog**, then open **Automatic**. Select the original Japanese BLJS10299 ISO or public English
 0.5.51 ISO and scan it. Choose **0.5.60** or **Latest available**, then write
 a new output ISO. The online catalog supplies the matching verified patch.
 The direct **0.5.44 → 0.5.60** route was removed at the user's request; use

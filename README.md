@@ -15,18 +15,22 @@ game files and Japanese script dumps remain local.
 is the latest public PS3 release. It includes all 220 Scenario Chart entries,
 complete operation-stage headings, safe battle captions and the accumulated
 translation/interface corrections since public 0.5.51. Use Retro Trans
-**Apply xdelta** with the exact Japanese original, public 0.5.44 or public
-0.5.51 ISO. See [installation and input hashes](https://github.com/retro-trans/SRW-Z3-2/blob/v0.5.60/docs/PS3_INSTALL_0.5.60.md).
+**Refresh catalog**, then **Automatic** with the exact Japanese original or public
+0.5.51 ISO and choose **0.5.60**. The direct 0.5.44 upgrade was removed at the
+user's request. See [installation and input hashes](https://github.com/retro-trans/SRW-Z3-2/blob/codex/vita-release-0.1.4/docs/PS3_INSTALL_0.5.60.md).
 The patches passed complete-image round trips; live 0.5.60 gameplay and portrait
 confirmation remain pending. This delivery targets RPCS3.
 
 **Vita / Vita3K:** [0.1.4](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.1.4)
-remains the current Vita release, with separate physical rePatch and Vita3K
-patch ZIPs. Its published assets are unchanged by the PS3 update.
+remains the current Vita build. Its unchanged physical rePatch and Vita3K
+patch ZIPs are also included in the [combined release](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.5.60).
+Automatic discovers 0.1.4 through its existing registered release from the
+original Japanese PKG and matching local license. The PS3 update does not
+change the Vita build.
 
 Earlier PS3 [0.5.44](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.5.44)
 downloads and their existing Automatic routes remain available. For 0.5.60,
-use the named xdelta downloads and installation guide above.
+start from the original or public 0.5.51 ISO using Automatic as described above.
 
 Fresh dialogue drafts cover **63,553 records in 857 slices across 12 batches**,
 including alternate routes, endings, ace talks and previews.

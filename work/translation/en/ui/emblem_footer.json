@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "version": "0.5.62",
+  "source": "Native Combat Record emblem requirement/effect tables",
+  "emblems": [
+    {
+      "index": 0,
+      "name": "Iron",
+      "need": {
+        "source_sha256": "2a231a5b9c1a7a0274abd2b1ae89e547aaf49f53946e0b7d49f21c3dd39ce650",
+        "en": "Iron Emblem: raise 15 Ace Pilots"
+      },
+      "effect": {
+        "source_sha256": "e0864539afaec851c8a232cb449460d37f5349c3ed9c686d9432794464442247",
+        "en": "Battle EXP x2. Stacks with the Gain Spirit Command."
+      }
+    },
+    {
+      "index": 1,
+      "name": "Bronze",
+      "need": {
+        "source_sha256": "45d2a2eb2f2721e6305258a0fa2788a746ab01a9e6aa8881bfa2499a01ad2e99",
+        "en": "Bronze Emblem: a pilot passes 120 kills"
+      },
+      "effect": {
+        "source_sha256": "ada2c25473a57cb2ff95b1b5983e4beeac65e5e7d0c19d73c7082569dd148507",
+        "en": "The main pilot recovers 15 SP every turn."
+      }
+    },
+    {
+      "index": 2,
+      "name": "Silver",
+      "need": {
+        "source_sha256": "eda67f4343c47d82a158c66e5e2e8bc68f46905332fb19915f4bf3169eb0da46",
+        "en": "Silver Emblem: a pilot passes 2000 total PP"
+      },
+      "effect": {
+        "source_sha256": "035b341201f1d45f18f7c3678de47ca73d9e067249dfba29f48af2782695e42c",
+        "en": "PP from kills x2. Does not stack with other Power Parts."
+      }
+    },
+    {
+      "index": 3,
+      "name": "Gold",
+      "need": {
+        "source_sha256": "2950bbb803a5d4d7e159a801e568d3252ce6fd53495820afb81841068ba120fe",
+        "en": "Gold Emblem: total funds pass 18,000,000"
+      },
+      "effect": {
+        "source_sha256": "611a1efbe95f91d6a648bfd0f82c3e15e4180cf98079d9a96c34738575abad0e",
+        "en": "Funds from kills x2. Stacks with the Luck Spirit Command."
+      }
+    },
+    {
+      "index": 4,
+      "name": "Platinum",
+      "need": {
+        "source_sha256": "c8fa54488ae4d9431912590005db24c7a00245f5b37bb35ef2560e5291012d8f",
+        "en": "Platinum Emblem: earn 55 or more SR Points"
+      },
+      "effect": {
+        "source_sha256": "cbe5a86c4cd9a23e962951a617b71a580c4e55ef41fb042b5798972b78430fec",
+        "en": "Own team's actions per turn +1."
+      }
+    }
+  ]
+}

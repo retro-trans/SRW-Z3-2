@@ -7,7 +7,9 @@ IMAGE=ROOT/f'work/output/iso/{VERSION}/Tengoku-hen-English-{VERSION}.iso'
 READY=ROOT/f'work/ui/local_release_{VERSION}.json';CACHE=ROOT/'work/ui/review62_cache_files.json'
 
 def checked():
+ from tools import emblem_footer
  r=json.loads(B.PROOF.read_text('utf8'));i=json.loads(IMAGE.with_suffix('.json').read_text('utf8'))
+ if r['emblem_catalog_sha256']!=sha256_file(emblem_footer.DEST):raise ValueError('Contextual translations changed after readback')
  if r['build_sha256']!=sha256_file(B.OUTPUT/'build.json')or i['version']!=VERSION or i['files_verified_each_tree']!=82:raise ValueError('Incomplete build/image proof')
  if (r['fresh_source_widget_comparisons'],r['inherited_lookup_cases'],r['inherited_heading_cases'],r['emblems']['native_draw_cases'])!=(4803,47,750,20):raise ValueError('Readback incomplete')
  if len(r.get('screenshots',[]))!=2 or not r.get('preview'):raise ValueError('Screenshot evidence missing')

@@ -1,8 +1,8 @@
 """Translate the native assembled Combat Record emblem footer as one string."""
-import struct
+import struct,json
 from functools import lru_cache
 from tools import ui_hook as H,eboot_text as E,library_build as L
-from tools.common import sha256
+from tools.common import ROOT,sha256
 from tools.review19_layout import width
 
 NEED=0xa2c788
@@ -10,10 +10,13 @@ EFFECT=0xa2c79c
 BUILDER=0x31e200
 NAMES=('Iron','Bronze','Silver','Gold','Platinum')
 AVAILABLE=860
+DEST=ROOT/'work/translation/en/ui/emblem_footer.json'
 
 @lru_cache(None)
 def rows():
  source=H.PREPARED.read_bytes();read=H._reader(source,H._headers(source)[2]);values=E.load()['strings'];res=E.resolver();result=[]
+ catalog=json.loads(DEST.read_text('utf8'))
+ if catalog['schema']!=1 or catalog['version']!='0.5.62' or [(r['index'],r['name'])for r in catalog['emblems']]!=list(enumerate(NAMES)):raise ValueError('Emblem translation inventory changed')
  for index,name in enumerate(NAMES):
   fields=[]
   for table in (NEED,EFFECT):
@@ -23,10 +26,13 @@ def rows():
    fields.append(dict(pointer=pointer,jp=jp,en=en,source_sha256=sha256(raw)))
   if not fields[0]['en'].startswith(name+' Emblem:'):raise ValueError('Native emblem order changed')
   original_effect=fields[1]['en']
-  # Context-specific synonyms retain every condition while fitting the original
-  # single effect row. Existing full descriptions elsewhere remain untouched.
-  if index==2:fields[1]['en']='PP from kills x2. Does not stack with other Power Parts.'
-  if index==3:fields[1]['en']='Funds from kills x2. Stacks with the Luck Spirit Command.'
+  # Context-specific wording fits each original single effect row.
+  for field,kind in zip(fields,('need','effect')):
+   row=catalog['emblems'][index][kind]
+   if row['source_sha256']!=field['source_sha256']:raise ValueError('Native emblem translation binding changed')
+   en=row['en']
+   if not en or not en.isascii()or '\n'in en:raise ValueError('Emblem field must be complete single-line English')
+   field['en']=en
   spans=[width(f['en'],28)for f in fields]
   if any(span>AVAILABLE for span in spans):raise ValueError('Emblem text exceeds footer')
   result.append(dict(index=index,name=name,need=fields[0],effect=fields[1],original_effect_english=original_effect,

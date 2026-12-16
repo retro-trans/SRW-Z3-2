@@ -24,7 +24,7 @@ def verify():
   ptr,_=runner.run(c['key']+b'\0')
   if ptr is None or rd(ptr,len(c['english'])+1)!=c['english']+b'\0':raise ValueError('Name-entry separator regressed')
  heading=C.headings(elf,b)
- r.update(emblems=emblems,inherited_lookup_cases=count,inherited_heading_cases=heading['native_encoding_cases'],
+ r.update(emblems=emblems,emblem_catalog_sha256=sha256_file(T.DEST),inherited_lookup_cases=count,inherited_heading_cases=heading['native_encoding_cases'],
   fresh_source_widget_comparisons=json.loads(B.P.PROOF.read_text('utf8'))['fresh_source_widget_comparisons'],
   inherited_ui_archive_unchanged=True,full_font_archive_unchanged=True,stage_and_voices_unchanged=True,runtime_verified=False)
  return b,r

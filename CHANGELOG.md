@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.62 — 2026-12-16 (complete emblem footers; prepared locally)
+
+- Reproduce the untranslated Combat Record footer: the native menu constructs a requirement/newline/effect string, while the existing dictionary covers only individual fields. Translate all five emblem combinations for obtained/unobtained states and both drawer input encodings.
+- Preserve the project's established requirements and effects, including Silver's non-stacking rule and Gold's Luck stacking rule. Use complete footer-specific “kills” phrasing to fit the two longer effects in one row at the original 28px size; the longest measures 798px within the 860px budget. Keep the native constructor, tables, ownership rules, thresholds, font and panel geometry unchanged.
+- Carry all prepared 0.5.61 fixes and preserve its UI archive byte-for-byte. Pass 25 focused tests, 20 native emblem construction/draw cases, two invalid-selector checks, 47 inherited UI lookups and 750 heading cases. Inspect the five-emblem actual-font projection. Live RPCS3 confirmation and publication remain pending.
+
 ## 0.5.61 — 2026-12-08 (four UI panels; prepared locally)
 
 - Fit both Replay Bonuses variants, preserve all explanation words and the colored 15-level phrase, separate percentages from playthrough labels, and remove duplicate highlights and literal quote/padding artifacts.

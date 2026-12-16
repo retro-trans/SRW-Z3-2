@@ -11,8 +11,10 @@ game files and Japanese script dumps remain local.
 
 ## Current status
 
-The **0.5.61** candidate fixes the reported Replay Bonuses, part carry-over,
-name-entry and sound-settings layouts. See [the corrections and checks](docs/SCREENSHOT_FIXES_0.5.61.md).
+The **0.5.62** candidate translates all five Combat Record emblem footers;
+see [the emblem corrections and checks](docs/EMBLEM_FOOTERS_0.5.62.md).
+It carries the prepared **0.5.61** Replay Bonuses, part carry-over,
+name-entry and sound-settings fixes; see [those corrections](docs/SCREENSHOT_FIXES_0.5.61.md).
 It is prepared locally; public 0.5.60 remains the current download pending
 separate release approval.
 

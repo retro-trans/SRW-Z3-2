@@ -1,0 +1,464 @@
+{
+  "version": "0.5.62",
+  "parent_version": "0.5.61",
+  "hook": {
+    "cases": [
+      {
+        "id": "emblem:Iron:False:utf8",
+        "pointer": 19372208,
+        "encoded_bytes": 64
+      },
+      {
+        "id": "emblem:Iron:True:utf8",
+        "pointer": 19372379,
+        "encoded_bytes": 167
+      },
+      {
+        "id": "emblem:Bronze:False:utf8",
+        "pointer": 19372547,
+        "encoded_bytes": 78
+      },
+      {
+        "id": "emblem:Bronze:True:utf8",
+        "pointer": 19372722,
+        "encoded_bytes": 161
+      },
+      {
+        "id": "emblem:Silver:False:utf8",
+        "pointer": 19372884,
+        "encoded_bytes": 86
+      },
+      {
+        "id": "emblem:Silver:True:utf8",
+        "pointer": 19373081,
+        "encoded_bytes": 199
+      },
+      {
+        "id": "emblem:Gold:False:utf8",
+        "pointer": 19373281,
+        "encoded_bytes": 80
+      },
+      {
+        "id": "emblem:Gold:True:utf8",
+        "pointer": 19373468,
+        "encoded_bytes": 195
+      },
+      {
+        "id": "emblem:Platinum:False:utf8",
+        "pointer": 19373664,
+        "encoded_bytes": 84
+      },
+      {
+        "id": "emblem:Platinum:True:utf8",
+        "pointer": 19373821,
+        "encoded_bytes": 147
+      }
+    ],
+    "entries": 21035,
+    "added_keys": 5,
+    "used_bytes": 3645329,
+    "ext_size": 3735552,
+    "headroom_bytes": 90223,
+    "data_growth": 0,
+    "original_payloads_preserved": true,
+    "existing_load_vas_and_contents_preserved": true,
+    "elf_tail_relocated": true,
+    "modified_data_ranges": [
+      [
+        19306672,
+        19306737
+      ],
+      [
+        15769096,
+        15769100
+      ],
+      [
+        19306737,
+        19306843
+      ],
+      [
+        16125312,
+        16125328
+      ],
+      [
+        19306843,
+        19307011
+      ],
+      [
+        16125320,
+        16125324
+      ],
+      [
+        19307011,
+        19307090
+      ],
+      [
+        16562568,
+        16562572
+      ],
+      [
+        19307090,
+        19307186
+      ],
+      [
+        16711088,
+        16711104
+      ],
+      [
+        19307186,
+        19307348
+      ],
+      [
+        16711096,
+        16711100
+      ],
+      [
+        19307348,
+        19307435
+      ],
+      [
+        16624168,
+        16624172
+      ],
+      [
+        19307435,
+        19307545
+      ],
+      [
+        16024576,
+        16024592
+      ],
+      [
+        19307545,
+        19307745
+      ],
+      [
+        16024584,
+        16024588
+      ],
+      [
+        19307745,
+        19307826
+      ],
+      [
+        16661528,
+        16661532
+      ],
+      [
+        19307826,
+        19307932
+      ],
+      [
+        16500336,
+        16500352
+      ],
+      [
+        19307932,
+        19308128
+      ],
+      [
+        16500344,
+        16500348
+      ],
+      [
+        19308128,
+        19308213
+      ],
+      [
+        15885240,
+        15885244
+      ],
+      [
+        19308213,
+        19308285
+      ],
+      [
+        16431840,
+        16431856
+      ],
+      [
+        19308285,
+        19308433
+      ],
+      [
+        16431848,
+        16431852
+      ]
+    ]
+  },
+  "emblems": {
+    "cases": [
+      {
+        "index": 0,
+        "emblem": "Iron",
+        "owned": false,
+        "mode": "cp932",
+        "english": "Iron Emblem: raise 15 Ace Pilots",
+        "constructor_steps": 41,
+        "lookup_steps": 828
+      },
+      {
+        "index": 0,
+        "emblem": "Iron",
+        "owned": false,
+        "mode": "utf8",
+        "english": "Iron Emblem: raise 15 Ace Pilots",
+        "constructor_steps": 41,
+        "lookup_steps": 828
+      },
+      {
+        "index": 0,
+        "emblem": "Iron",
+        "owned": true,
+        "mode": "cp932",
+        "english": "Iron Emblem: raise 15 Ace Pilots\nBattle EXP x2. Stacks with the Gain Spirit Command.",
+        "constructor_steps": 53,
+        "lookup_steps": 1802
+      },
+      {
+        "index": 0,
+        "emblem": "Iron",
+        "owned": true,
+        "mode": "utf8",
+        "english": "Iron Emblem: raise 15 Ace Pilots\nBattle EXP x2. Stacks with the Gain Spirit Command.",
+        "constructor_steps": 53,
+        "lookup_steps": 1802
+      },
+      {
+        "index": 1,
+        "emblem": "Bronze",
+        "owned": false,
+        "mode": "cp932",
+        "english": "Bronze Emblem: a pilot passes 120 kills",
+        "constructor_steps": 41,
+        "lookup_steps": 795
+      },
+      {
+        "index": 1,
+        "emblem": "Bronze",
+        "owned": false,
+        "mode": "utf8",
+        "english": "Bronze Emblem: a pilot passes 120 kills",
+        "constructor_steps": 41,
+        "lookup_steps": 795
+      },
+      {
+        "index": 1,
+        "emblem": "Bronze",
+        "owned": true,
+        "mode": "cp932",
+        "english": "Bronze Emblem: a pilot passes 120 kills\nThe main pilot recovers 15 SP every turn.",
+        "constructor_steps": 53,
+        "lookup_steps": 1659
+      },
+      {
+        "index": 1,
+        "emblem": "Bronze",
+        "owned": true,
+        "mode": "utf8",
+        "english": "Bronze Emblem: a pilot passes 120 kills\nThe main pilot recovers 15 SP every turn.",
+        "constructor_steps": 53,
+        "lookup_steps": 1659
+      },
+      {
+        "index": 2,
+        "emblem": "Silver",
+        "owned": false,
+        "mode": "cp932",
+        "english": "Silver Emblem: a pilot passes 2000 total PP",
+        "constructor_steps": 41,
+        "lookup_steps": 861
+      },
+      {
+        "index": 2,
+        "emblem": "Silver",
+        "owned": false,
+        "mode": "utf8",
+        "english": "Silver Emblem: a pilot passes 2000 total PP",
+        "constructor_steps": 41,
+        "lookup_steps": 861
+      },
+      {
+        "index": 2,
+        "emblem": "Silver",
+        "owned": true,
+        "mode": "cp932",
+        "english": "Silver Emblem: a pilot passes 2000 total PP\nPP from kills x2. Does not stack with other Power Parts.",
+        "constructor_steps": 53,
+        "lookup_steps": 1879
+      },
+      {
+        "index": 2,
+        "emblem": "Silver",
+        "owned": true,
+        "mode": "utf8",
+        "english": "Silver Emblem: a pilot passes 2000 total PP\nPP from kills x2. Does not stack with other Power Parts.",
+        "constructor_steps": 53,
+        "lookup_steps": 1879
+      },
+      {
+        "index": 3,
+        "emblem": "Gold",
+        "owned": false,
+        "mode": "cp932",
+        "english": "Gold Emblem: total funds pass 18,000,000",
+        "constructor_steps": 41,
+        "lookup_steps": 828
+      },
+      {
+        "index": 3,
+        "emblem": "Gold",
+        "owned": false,
+        "mode": "utf8",
+        "english": "Gold Emblem: total funds pass 18,000,000",
+        "constructor_steps": 41,
+        "lookup_steps": 828
+      },
+      {
+        "index": 3,
+        "emblem": "Gold",
+        "owned": true,
+        "mode": "cp932",
+        "english": "Gold Emblem: total funds pass 18,000,000\nFunds from kills x2. Stacks with the Luck Spirit Command.",
+        "constructor_steps": 53,
+        "lookup_steps": 1813
+      },
+      {
+        "index": 3,
+        "emblem": "Gold",
+        "owned": true,
+        "mode": "utf8",
+        "english": "Gold Emblem: total funds pass 18,000,000\nFunds from kills x2. Stacks with the Luck Spirit Command.",
+        "constructor_steps": 53,
+        "lookup_steps": 1813
+      },
+      {
+        "index": 4,
+        "emblem": "Platinum",
+        "owned": false,
+        "mode": "cp932",
+        "english": "Platinum Emblem: earn 55 or more SR Points",
+        "constructor_steps": 41,
+        "lookup_steps": 795
+      },
+      {
+        "index": 4,
+        "emblem": "Platinum",
+        "owned": false,
+        "mode": "utf8",
+        "english": "Platinum Emblem: earn 55 or more SR Points",
+        "constructor_steps": 41,
+        "lookup_steps": 795
+      },
+      {
+        "index": 4,
+        "emblem": "Platinum",
+        "owned": true,
+        "mode": "cp932",
+        "english": "Platinum Emblem: earn 55 or more SR Points\nOwn team's actions per turn +1.",
+        "constructor_steps": 53,
+        "lookup_steps": 1241
+      },
+      {
+        "index": 4,
+        "emblem": "Platinum",
+        "owned": true,
+        "mode": "utf8",
+        "english": "Platinum Emblem: earn 55 or more SR Points\nOwn team's actions per turn +1.",
+        "constructor_steps": 53,
+        "lookup_steps": 1241
+      }
+    ],
+    "native_draw_cases": 20,
+    "emblems": 5,
+    "invalid_indices_preserved": 2,
+    "original_constructor_and_tables_preserved": true,
+    "modeled_boundaries": [
+      "ownership state",
+      "libc string helpers"
+    ],
+    "live_ui_verified": false
+  },
+  "scope": "All five Combat Record emblem requirements/effects, obtained and unobtained, both drawer input encodings.",
+  "widths": [
+    {
+      "emblem": "Iron",
+      "need": 451.5,
+      "effect": 717.5,
+      "available": 860
+    },
+    {
+      "emblem": "Bronze",
+      "need": 550.375,
+      "effect": 572.25,
+      "available": 860
+    },
+    {
+      "emblem": "Silver",
+      "need": 601.125,
+      "effect": 765.625,
+      "available": 860
+    },
+    {
+      "emblem": "Gold",
+      "need": 594.125,
+      "effect": 798.0,
+      "available": 860
+    },
+    {
+      "emblem": "Platinum",
+      "need": 619.5,
+      "effect": 441.0,
+      "available": 860
+    }
+  ],
+  "reused_project_translations": true,
+  "footer_only_effect_synonyms": [
+    "kills replaces shooting down enemies",
+    "Power Parts retains the full item category"
+  ],
+  "gameplay_thresholds_and_ownership_preserved": true,
+  "fonts_and_advances_unchanged": true,
+  "runtime_verified": false,
+  "build_sha256": "4cd146e8ecb4ddaf150cc61e2d5bcf05fd294e94a8e51cc0d83a968b669bd741",
+  "outputs": {
+    "EBOOT.BIN": "a3fb0d44e9ae19a8f1ef0cd10a27bc0f0253273ef1e77792c8f583a59d108ccd",
+    "RPW_DATA.CPK": "a42b2e30de8e2e868a87343e8cba47239acf66030a56826ec0f614001813a36f",
+    "TPACKPS3.CPK": "8eee4ff3bb9e8171baef437ddf0cd92c13d818ea695afdf5f4d310d5119e3cda",
+    "MTZKN_KW.CPK": "325680528c9cd44f7d966d84f4ed640bcbce3bd43e0073a031ddf17d2824e6c5",
+    "MTZKN_PT.CPK": "71a24969fb61ee93763c6dec029156ee0da83d616e139e01138e1525177eb028",
+    "MTZKN_RT.CPK": "61720531daf3d06ad0e261bd13f21c045da8e30f9e22347304a23433d00f3f96",
+    "STGZ3OF2.SDAT": "8e198f08d5a59b217d0a335ea286640cf418d08712841110e51a447728d375b2",
+    "SRVC.BIN": "cd254bc6edc34d3dbf9dfd12f4f4192252c0edfd0bcfae0b83519405f1d3aba5",
+    "AIDDATAPACK.CPK": "0c86bd8e9caefa75874f567d8f6b36dff1a31502185b83c8976acd7220f9d91b",
+    "CMN.CPK": "d015a601807de74c31dbfe588e5b16f41c2e2b01fb4eef4b1851c880c95b3468",
+    "EFFPS3.CPK": "26ff221720ef3a46b180d6e4330e73bf6a568d44f4a50eaf0f680d3942d9d41e",
+    "MTV_ALL_KEYWORD_DEF.CPK": "a9ebe0bbb7a1bc235c1ddee873fe80a91890a563423190be7c15f573a78c800d",
+    "OP.CPK": "77efc4ff8f3be8c7c250bf7680e5ec0072eca6a8c1c62460dbbdb3f054155170",
+    "TROPHY.TRP": "2521580590639e78a5e8f0d9705a7cd3f8dbc3158d740748bac076b1364e805c",
+    "KDATAPS3.CPK": "9d4647e63cf1b0f130170391c274f164b0370e82269abac66e1939aa40991bdf"
+  },
+  "inherited_lookup_cases": 47,
+  "inherited_heading_cases": 750,
+  "fresh_source_widget_comparisons": 4803,
+  "inherited_ui_archive_unchanged": true,
+  "full_font_archive_unchanged": true,
+  "stage_and_voices_unchanged": true,
+  "preview": {
+    "path": "work\\ui\\0.5.62\\emblem-footers-native-preview.png",
+    "sha256": "4066022a4893e18fbc8f30eaff68b73865662606fa52cc2829731f281e57ded1",
+    "not_live_gameplay": true
+  },
+  "screenshots": [
+    {
+      "label": "silver",
+      "path": "incoming\\2026-12-16-emblem-footers\\silver.png",
+      "sha256": "889e173a90ae3696cc9573a32caed66f7e3db15df0042d345037be3557978485"
+    },
+    {
+      "label": "gold",
+      "path": "incoming\\2026-12-16-emblem-footers\\gold.png",
+      "sha256": "6f8ab30d0b8bb0beb5ac9535c96c83ea31451dc0c696e6d6736ebda383956275"
+    }
+  ]
+}

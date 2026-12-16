@@ -27,7 +27,7 @@ from tools.library_text import GLOSSARY, load_library, load_translations, check
 from tools.source_text import library_fields
 from tools.dialogue import stage_members as dlg_stage_members
 
-VERSION = '0.5.61'
+VERSION = '0.5.62'
 LIBRARY = {kind: lc.MTDATA + 'MTZKN_%s.CPK' % code for kind, (code, _) in lc.KINDS.items()}
 
 
@@ -241,6 +241,8 @@ def plan(settings):
     hook_entries=list({e['key']:e for e in hook_entries+review57_layout.hook_entries(elf,mapping)}.values())
     from tools import review61_layout
     hook_entries=list({e['key']:e for e in hook_entries+review61_layout.hook_entries(elf,mapping)}.values())
+    from tools import emblem_footer
+    hook_entries=list({e['key']:e for e in hook_entries+emblem_footer.hook_entries(elf,mapping)}.values())
     from tools import review58_text
     hook_entries=list({e['key']:e for e in hook_entries+review58_text.hook_entries(elf,mapping)}.values())
     hook_entries=list({e['key']:e for e in hook_entries+battle_caption.hook_entries(elf,mapping)+scenario_chart.hook_entries(elf,mapping)}.values())

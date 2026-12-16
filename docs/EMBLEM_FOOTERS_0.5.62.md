@@ -41,6 +41,15 @@ unchanged. The actual-font five-emblem projection and source screenshots
 are recorded in `work/ui/review62_verified_0.5.62.json`.
 
 0.5.62 is a cumulative PS3/RPCS3 candidate. It carries the prepared 0.5.61
-fixes and is being prepared for registered Retro Trans Automatic delivery.
+fixes and has passed registered Retro Trans Automatic delivery checks.
 Vita remains at 0.1.4 with its existing separate build identity. Public
 release creation and publication require explicit approval for 0.5.62.
+
+Both official patches round-trip to the verified image. The update from
+public 0.5.60 is 22,569 bytes; the original-ISO patch is 205,099,219 bytes.
+The eleven-file delivery includes all six unchanged Vita mirrors. Local
+catalog import and candidate plans pass for original, 0.5.60 and the existing
+0.5.51 chain through 0.5.60; 0.5.44 remains unavailable. Evidence is sealed in
+`work/ui/local_release_0.5.62.json` and
+`work/ui/review62_delivery_verified.json`. No public catalog entry or GitHub
+release has been created.

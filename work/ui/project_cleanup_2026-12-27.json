@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "date": "2026-12-27",
+  "files_removed": 79160,
+  "bytes_removed": 100448046043,
+  "categories": {
+    "Old crash dump": 1729,
+    "Python bytecode cache": 16169058,
+    "Superseded PS3 build binaries": 27104374724,
+    "Obsolete full-game UI staging copies": 9808865796,
+    "Superseded release payloads; metadata retained": 9124041677,
+    "Abandoned release verification staging": 5493372517,
+    "Obsolete pre-Automatic 0.5.60 delivery copy": 249922328,
+    "Superseded experiments and test images": 30668354751,
+    "Superseded Vita build components": 174717852,
+    "Regenerable complete Vita packages and obsolete direct delta": 11772711796,
+    "Superseded Vita hardware staging": 694440908,
+    "Superseded Vita release payloads": 146693480,
+    "Regenerable PS3 archive-member cache": 2285226343,
+    "Obsolete installed game copy in project test runtime": 2909153084
+  },
+  "empty_directories_removed": 437,
+  "baseline_non_git_bytes": 133283830839,
+  "remaining_baseline_non_git_bytes": 32835784796,
+  "plan": "work\\output\\cleanup\\2026-12-27\\plan.json",
+  "plan_sha256": "ceb5e82fab3fbf46538ba818471b1a4505e7691b47c9304db5a5b1cb1d111600",
+  "retains": [
+    "Authored source, translations, glossary, screenshots and Git history",
+    "Original PS3 and Vita inputs, local credentials and decrypted source",
+    "PS3 current/parent builds and Vita 0.1.1/0.1.4 components",
+    "PS3 0.5.60 Automatic and 0.5.62 delivery packages",
+    "Vita 0.1.4 delivery and both PS3 hardware-test ISOs",
+    "Historical JSON/log/image evidence and emulator saves",
+    "Independent 0.5.49 DLC delivery"
+  ],
+  "tracked_files_deleted": 0,
+  "external_files_changed": false,
+  "release_created": false,
+  "measured_after": {
+    "bytes": 33067794926,
+    "gib": 30.797,
+    "files": 24996,
+    "includes_git": true,
+    "inventory": "work/output/cleanup/2026-12-27/size-after.json"
+  },
+  "verification": {
+    "focused_tests_passed": 25,
+    "test_log": "work/output/cleanup/2026-12-27/tests.log",
+    "native_emblem_cases": 20,
+    "inherited_ui_lookups": 47,
+    "native_heading_cases": 750,
+    "candidate_release_assets_verified": 11,
+    "candidate_automatic_import_passed": true,
+    "public_0_5_60_automatic_package_valid": true,
+    "vita_0_1_4_mirror_hashes_unchanged": true
+  }
+}

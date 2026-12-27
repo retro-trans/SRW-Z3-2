@@ -1,5 +1,11 @@
 # Changelog
 
+### Project storage maintenance — 2026-12-27 (no game build)
+
+- Remove 79,160 generated files and 437 empty directories, freeing 93.55 GiB. Prune superseded builds, scratch ISOs, unfinished verification staging, obsolete UI/game copies, generated Vita packages, old release payloads and archive caches. A fresh scan measures 30.80 GiB including Git.
+- Retain authored source/translations/glossary, all screenshots and metadata, original PS3/Vita inputs and local credentials, required working builds, both hardware-test ISOs, the 0.5.60 Automatic and 0.5.62 deliveries, independent Vita 0.1.4 and DLC delivery, and saved data. Preserve all tracked files and Git history; no external installation or public release changes.
+- Repeat the 25 focused tests and native 0.5.62 verification after cleanup. Record the exact local deletion plan and compact storage report; document retained dependencies and regeneration in `docs/PROJECT_STORAGE.md`.
+
 ## 0.5.62 — 2026-12-16 (complete emblem footers; prepared locally)
 
 - Reproduce the untranslated Combat Record footer: the native menu constructs a requirement/newline/effect string, while the existing dictionary covers only individual fields. Translate all five emblem combinations for obtained/unobtained states and both drawer input encodings.

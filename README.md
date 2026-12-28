@@ -11,25 +11,18 @@ game files and Japanese script dumps remain local.
 
 ## Current status
 
-The **0.5.62** candidate translates all five Combat Record emblem footers;
-see [the emblem corrections and checks](docs/EMBLEM_FOOTERS_0.5.62.md).
-It carries the prepared **0.5.61** Replay Bonuses, part carry-over,
-name-entry and sound-settings fixes; see [those corrections](docs/SCREENSHOT_FIXES_0.5.61.md).
-It is prepared locally; public 0.5.60 remains the current download pending
-separate release approval.
+**PS3 / RPCS3** — [English 0.5.62 with DLC](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.5.62)
+includes 24 bonus scenarios, eight gifts, all five Combat Record emblem footers
+and layout fixes for Replay Bonuses, parts carry-over, name entry and audio settings.
 
-**PS3 / RPCS3:** [0.5.60](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.5.60)
-is the latest public PS3 release. It includes all 220 Scenario Chart entries,
-complete operation-stage headings, safe battle captions and the accumulated
-translation/interface corrections since public 0.5.51. Use Retro Trans
-**Refresh catalog**, then **Automatic** with the exact Japanese original or public 0.5.51 ISO and
-choose **0.5.60**. The direct 0.5.44 upgrade was removed at the user's request.
-See [PS3 installation](docs/PS3_INSTALL_0.5.60.md).
-The patches passed complete-image round trips; live 0.5.60 gameplay and portrait
-confirmation remain pending. This delivery targets RPCS3.
+Use [Retro Trans Tools 0.5.30](https://github.com/retro-trans/retro-trans-tools/releases/tag/v0.5.30)
+and refresh the catalog. In Automatic, patch the original Japanese ISO or the
+public 0.5.60 image first. Then choose **Automatic → Folder** for the installed
+NPJB00692 DLC folder. See the [installation guide and checks](docs/RELEASE_0.5.62.md).
+The 0.5.51 upgrade goes through 0.5.60. There is no upgrade from 0.5.44.
 
 **Vita / Vita3K:** **0.1.4**, also included in the
-[combined release](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.5.60),
+[combined release](https://github.com/retro-trans/SRW-Z3-2/releases/tag/v0.5.62),
 provides separate small Retro Trans patch ZIPs for physical Vita rePatch and
 Vita3K PKG reconstruction from the original Japanese PKG and matching license.
 Automatic discovers the unchanged 0.1.4 build from the original Japanese PKG

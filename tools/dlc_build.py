@@ -77,14 +77,14 @@ def english_sfo(raw):
   if k not in ('TITLE','TITLE_00')and new[k]!=v:raise ValueError('DLC install identity changed')
  return bytes(out)
 
-def plan():
+def plan(public_version='0.5.44'):
  rendered,coverage=T.check()
  if coverage['errors']or coverage['missing']:raise ValueError(coverage['errors'][:10])
  ui=json.loads(U.DEST.read_text('utf8'))
  if ui!=U.plan():raise ValueError('DLC UI catalog is stale')
  build=json.loads((BASE/'build.json').read_text('utf8'));mapping=build['mapping'];res=Resolver(json.loads(GLOSSARY.read_text('utf8'))['terms'])
  # Both the public patch and the prepared build must interpret these glyphs identically.
- public=ROOT/'work/output/builds/0.5.44';pb=json.loads((public/'build.json').read_text('utf8'))
+ public=ROOT/'work/output/builds'/public_version;pb=json.loads((public/'build.json').read_text('utf8'))
  if mapping!=pb['mapping']or build['outputs']['TPACKPS3.CPK']!=pb['outputs']['TPACKPS3.CPK']:raise ValueError('Required English font versions differ')
  elf=(public/'EBOOT.BIN').read_bytes();rd=H._reader(elf,H._headers(elf)[2]);slots=H.slot_map(rd);packages=[]
  for p in sorted(T.inventory()['packages'],key=lambda p:p['code']):
@@ -105,13 +105,13 @@ def plan():
   sfo=english_sfo((folder/'package/PARAM.SFO').read_bytes())
   packages.append(dict(source=p,originals=originals,members=members,member_reports=reports,sfo=sfo))
  return dict(packages=packages,coverage=coverage,font_sha256=build['outputs']['TPACKPS3.CPK'],mapping=mapping,
-  supported_base_versions=['0.5.44','0.5.48'],condensed_profile=dict(id=T.CONDENSED_ID,source_sha=T.CONDENSED_SHA,scale=.85,existing_glyphs_only=True))
+  supported_base_versions=[public_version,'0.5.48'],condensed_profile=dict(id=T.CONDENSED_ID,source_sha=T.CONDENSED_SHA,scale=.85,existing_glyphs_only=True))
 
-def build(plan):
- if OUTPUT.exists():raise ValueError('Preserve immutable DLC candidate; choose a new version')
- OUTPUT.mkdir(parents=True);report={k:v for k,v in plan.items()if k not in ('packages','mapping')};report.update(schema=1,version=dlc.VERSION,packages=[],runtime_verified=False)
+def build(plan, destination=OUTPUT, version=dlc.VERSION):
+ if destination.exists():raise ValueError('Preserve immutable DLC candidate; choose a new version')
+ destination.mkdir(parents=True);report={k:v for k,v in plan.items()if k not in ('packages','mapping')};report.update(schema=1,version=version,packages=[],runtime_verified=False)
  for item in plan['packages']:
-  p=item['source'];code=p['code'];source=dlc.WORK/code;folder=OUTPUT/code;folder.mkdir()
+  p=item['source'];code=p['code'];source=dlc.WORK/code;folder=destination/code;folder.mkdir()
   cpk=folder/(code+'.cpk');build_cpk(source/(code+'.cpk'),cpk,item['members'],compress=True)
   isolation=compare(source/(code+'.cpk'),cpk,item['members']);name=code+'.EDAT';original=(source/'package/USRDIR/DLC'/name).read_bytes();rap=(source/'license.rap').read_bytes()
   output,auth=ED.rebuild(original,cpk.read_bytes(),rap,name);edat=folder/name;edat.write_bytes(output)
@@ -126,7 +126,7 @@ def build(plan):
    edat_sha256=sha256(output),edat_bytes=len(output),cpk_sha256=sha256(plain),sfo_sha256=sha256(item['sfo']),
    changed_members=sorted(item['members']),members=item['member_reports'],archive_isolation=isolation,authentication=auth))
   print(code,'verified',len(output),'bytes',flush=True)
- write_json(OUTPUT/'build.json',report)
+ write_json(destination/'build.json',report)
 
 def main():
  p=argparse.ArgumentParser();p.add_argument('--apply',action='store_true');a=p.parse_args();data=plan()

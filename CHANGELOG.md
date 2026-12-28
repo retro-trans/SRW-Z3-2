@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.5.62 combined release — 2026-12-28
+
+- Combine the verified PS3 original and 0.5.60 patches with all 32 PS3 DLC patches and the unchanged Vita 0.1.4 deliveries. Retro Trans Tools 0.5.30 adds folder recognition for NPJB00692. See [the release instructions](docs/RELEASE_0.5.62.md).
+
+### Tengoku PS3 DLC Automatic mode — 2026-12-28
+
+- Added installed-folder detection and registered all 32 packs in the Retro Trans Tools development branch. Automatic opens PS3 DLC for NPJB00692 and searches retro-trans/SRW-Z3-2 for the matching English base.
+- Tested with local release metadata and catalog pins for 0.5.60 and 0.5.62. All 64 files matched the prepared English copies byte for byte. Public Tools users still need the matching local ZIP until the app update and DLC assets are published.
+
+### Tengoku PS3 DLC for 0.5.60 and 0.5.62 — 2026-12-28
+
+- Matched all 32 incoming ZIPs by SHA-256 against the translated workset. Rebuilt 24 scenarios and eight gifts with 4,666 dialogue and narration records, 32 titles, 16 conditions and 146 team names. Applied current Rei Ayanami wording in DLC2313 and DLC2320. Preserved Premium Present for DLC2334 when resolving its placeholder.
+- Prepared separate local Retro Trans PS3 DLC bundles under `work/output/english-dlc/<base version>/`. Select the matching ZIP in the PS3 DLC tab with the original installed EDAT folder and English base. The English subfolder contains the verified output for all packs. Only replace corresponding installed EDAT files after backup.
+- Verified 32 full round trips per version using extracted base files, mixed original/current subsets and wrong-base rejection. Local ZIP selection is required because the checked Tools build limits online DLC discovery to Jigoku. No installation, publication or gameplay test.
+
 ### Project storage maintenance — 2026-12-27 (no game build)
 
 - Remove 79,160 generated files and 437 empty directories, freeing 93.55 GiB. Prune superseded builds, scratch ISOs, unfinished verification staging, obsolete UI/game copies, generated Vita packages, old release payloads and archive caches. A fresh scan measures 30.80 GiB including Git.

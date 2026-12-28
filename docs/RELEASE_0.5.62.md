@@ -1,73 +1,45 @@
-# PS3 0.5.62 / Vita 0.1.4 — English translation
+This English update for **Super Robot Taisen Z3 Tengoku-hen** includes PS3/RPCS3 0.5.62, translations for 32 PS3 DLC packs and the unchanged Vita and Vita3K 0.1.4 patches.
 
-Prepared release notes; publication is pending explicit approval.
+## Apply
 
-This cumulative **PS3/RPCS3 BLJS10299** update translates the complete
-Combat Record emblem footer category: **Iron, Bronze, Silver, Gold and
-Platinum**, including requirements and effects. It covers obtained and
-unobtained states, preserves Silver's non-stacking rule and Gold's Luck
-stacking rule, and fits the original two-line panel at the existing font size.
+In [Retro Trans Tools 0.5.30](https://github.com/retro-trans/retro-trans-tools/releases/tag/v0.5.30), refresh the catalog. Open **Automatic**, select the Japanese PS3 ISO or exact English 0.5.60 ISO and choose **0.5.62**. Save to a new file. Version 0.5.51 can update through 0.5.60. There is no upgrade from 0.5.44.
 
-The update also includes the prepared 0.5.61 corrections:
+**Install the base first.** Back up saves and game installation data. For RPCS3, move any old `dev_hdd0/game/BLJS10299_DATA` outside the game directory and let the game reinstall. Keep savedata, trophies, licenses and DLC. Boot fresh and check the title screen for 0.5.62.
 
-- Replay Bonuses explanations, percentage labels and duplicate highlights.
-- Power Parts carry-over headings, counters, category label and long names.
-- Name/Nickname field overlaps and the missing separator glyph.
-- Sound-settings bullet boxes and Maximum Break BGM choice overlaps.
+**PS3 DLC** — In **Automatic → Folder**, select your installed `NPJB00692` folder or its `USRDIR/DLC` folder. On **PS3 DLC**, select the English 0.5.62 ISO or extracted game and choose a new output folder. Leave Local patch blank for discovery. Only supported packs you own are processed. Close the game, back up your originals and follow the generated INSTALL.txt to copy the translated EDATs.
 
-All public 0.5.60 fixes are retained. Font shapes/advances, stage and voice
-data, gameplay thresholds and ownership rules are preserved. Live confirmation
-of these new UI paths remains pending. This continues the RPCS3 public line;
-the 0.5.54 physical-console diagnostic remains a separate test build.
+**Vita** — If you already use 0.1.4, no update is needed. For Vita3K, choose your original Japanese PKG in Automatic and provide its matching local work.bin or RIF. For physical Vita use **Vita → Hardware rePatch**. Follow README-VITA-0.1.4.txt using the equivalent ZIP names below. Vita DLC is outside this release.
 
-## Delivery
+For manual installation, choose **Apply xdelta** for the base or select the intact ZIP in the corresponding **Local patch** field.
 
-After publication, click **Refresh catalog** in
-[Retro Trans Tools](https://github.com/retro-trans/retro-trans-tools), open
-**Automatic**, select the original Japanese ISO or exact public 0.5.60 ISO,
-and choose **0.5.62** / **Latest available**. Write a new output image.
-Public 0.5.51 can follow its existing route through 0.5.60. There is no direct
-0.5.44 upgrade.
+| Platform | Edition or DLC | Required input | Patch |
+|---|---|---|---|
+| PS3 | BLJS10299 full | Original Japanese ISO | `SRW-Z3-2-PS3-English-0.5.62-from-original.xdelta` |
+| PS3 | BLJS10299 upgrade | Public 0.5.60 ISO | `SRW-Z3-2-PS3-English-0.5.62-from-0.5.60.xdelta` |
+| PS3 | NPJB00692 DLC | Original installed EDATs and English 0.5.62 base | `SRW-Z3-2-v0.5.62-PS3-DLC-patches.zip` |
+| Vita | PCSG00494 rePatch | Japanese 01.00 PKG and license | `SRW-Z3-Tengoku-Vita-rePatch-0.1.4.zip` |
+| Vita3K | PCSG00494 PKG | Japanese 01.00 PKG and license | `SRW-Z3-Tengoku-Vita-PKG-0.1.4.zip` |
 
-For manual **Apply xdelta**, use the matching file:
+Check downloads against SHA256SUMS.txt and ISO identities against BUILD-MANIFEST.json. Example with xdelta3 and a clean Japanese ISO
 
-- `SRW-Z3-2-PS3-English-0.5.62-from-original.xdelta`
-- `SRW-Z3-2-PS3-English-0.5.62-from-0.5.60.xdelta`
+```
+xdelta3 -d -s original.iso SRW-Z3-2-PS3-English-0.5.62-from-original.xdelta Tengoku-English.iso
+```
 
-The 5,290,917,888-byte output ISO has SHA-256
-`dd4ed255043b0d4be49047f1bd29394bf1fcf0c4a9a30f71f3696b45bc214208`.
-The manifest, validation report and SHA256SUMS accompany the patches.
+## What changed since v0.5.60
 
-Back up RPCS3 game installation data and saves before updating. An older
-`dev_hdd0/game/BLJS10299_DATA` installation can hide disc changes. Move that
-game's installation-data folder to a backup outside `dev_hdd0/game` and let
-the updated game reinstall its assets. Preserve savedata, trophies, licenses
-and other games. Fresh-boot the new ISO and confirm **0.5.62** on the title
-screen; an emulator state can retain older code and text.
+- Added English patches for 24 bonus scenarios and eight gifts, including 4,666 dialogue and narration entries, titles, conditions and team names.
+- Translated the requirements and effects for all five Combat Record emblems, including the rules for stacking Silver and Gold effects.
+- Fixed overlapping Replay Bonuses and Power Parts carry-over text, name-entry labels and separator, sound settings and Maximum Break music choices.
 
-## Vita 0.1.4 included
+## Validation and testing status
 
-The unchanged `SRW-Z3-Tengoku-Vita-PKG-0.1.4.zip` and
-`SRW-Z3-Tengoku-Vita-rePatch-0.1.4.zip` are included with versioned profiles,
-instructions and validation. Vita remains at **0.1.4**; these new PS3 fixes
-are not a new Vita build. Automatic retains the existing 0.1.4 entry.
+Both PS3 patch routes reproduce the same 5,290,917,888-byte ISO. All 32 DLC patches passed round-trip checks. Tests covered partial collections, already translated packs and incorrect base rejection. Vita 0.1.4 passed native Vita3K installation and 141 file checks. A physical Vita tester confirmed the first-battle fix.
 
-Supply the original Japanese PCSG00494 PKG and its matching local work.bin /
-RIF. Use the Vita tab for hardware rePatch or a local ZIP override. Game
-images, licenses and separate DLC packages are not included.
+Live checks of the new PS3 menus, DLC gameplay and a full playthrough remain pending. The PS3 release targets RPCS3. The separate 0.5.54 hardware diagnostic is excluded.
 
-## Checks
+## Translation and acknowledgements
 
-All 25 focused tests pass, including reproduction of the previous untranslated
-emblem combinations. Native execution covers 20 emblem construction/draw
-cases and two invalid selectors, plus 47 inherited UI lookups and 750 native
-stage-heading cases. The inherited UI archive is byte-identical to the
-verified 0.5.61 archive, preserving its 4,803-widget fresh-source comparison.
-All 82 ISO files pass verification through both filesystem trees.
+Retro Trans uses AI-assisted drafts, glossary checks, editing and playtester feedback. Thanks to the players who supplied screenshots and hardware reports. This release contains patches and metadata only. Supply your own game and DLC.
 
-Both official Retro Trans patches reconstruct that exact ISO: the original
-patch is 205,099,219 bytes and the public 0.5.60 update is 22,569 bytes.
-Registered-package publication checks and local candidate catalog import
-pass, including Automatic plans from original, 0.5.60 and 0.5.51 through
-0.5.60. All eleven delivery files are sealed; the public catalog and release
-remain unchanged pending approval.
+Please share feedback in the [Retro Trans Discord](https://discord.gg/nZBZfTDfCP) or [report an issue](https://github.com/retro-trans/SRW-Z3-2/issues) with your platform, build, stage and screenshot.

@@ -37,7 +37,7 @@ def plan():
    if m['id']==0:
     jp=raw[40:168].split(b'\0')[0].decode('cp932');utf8=raw[168:296].split(b'\0')[0].decode('utf8')
     if jp!=utf8:raise ValueError('DLC title encoding variants disagree')
-    en=eboot[jp]['en']if jp in eboot else 'Premium Present'if p['code']=='DLC2334'and jp=='予備'else None
+    en='Premium Present'if p['code']=='DLC2334'and jp=='予備'else eboot.get(jp,{}).get('en')
     if not en:raise ValueError('Untranslated DLC title')
     titles[p['code']]=dict(jp=jp,en=L.expand(en,res),utf8_source='プレミアム・プレゼント'if p['code']=='DLC2334'else jp,
      reason='Replace reserved placeholder with supplied Premium Present package title.'if p['code']=='DLC2334'else'Existing canonical stage title.')
